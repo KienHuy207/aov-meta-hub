@@ -85,7 +85,8 @@ select, textarea { width: 100%; padding: 10px 11px; background: #0d121d; border:
 .hero-card { display: flex; align-items: center; text-align: left; width: 100%; min-width: 0; gap: 7px; background: #151d2b; padding: 6px; border: 1px solid #283447; border-radius: 9px; margin-bottom: 5px; transition: border-color .15s,background .15s; }
 .hero-card:last-child { margin-bottom: 0; }
 .hero-card:hover { border-color: #66a99e; background: #1c2f39; }
-.asset { object-fit: cover; flex: none; background: #202a36; border-radius: 7px; border: 1px solid #546178; }
+.asset { display: block; flex: none; overflow: hidden; background: #202a36; border-radius: 7px; border: 1px solid #546178; }
+.ai-badge { display: inline-block; color: #c8b8ff; background: #30274a; border-radius: 5px; padding: 1px 5px; font-size: 10px; }
 .portrait { border-radius: 9px; }
 .hero-card-label { flex: 1; min-width: 0; }
 .hero-card-label strong { display: block; font-size: 13px; overflow-wrap: anywhere; }

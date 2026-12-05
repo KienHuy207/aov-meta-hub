@@ -25,9 +25,9 @@ Script thử lần lượt các URL ảnh đã đối chiếu trong từng mục
 
 `scripts/channels.json` liệt kê các kênh đã xác minh và ba trang tin Garena. Script thử tải phụ đề video mới nhất bằng `yt-dlp` mà không tải video (dùng Node.js 22 để hỗ trợ bộ trích xuất YouTube). Nếu không đọc được phụ đề, script ghi rõ trạng thái và tiếp tục với tiêu đề/mô tả và tin cập nhật chính thức. Mẹo tuyển thủ cần trích dẫn phụ đề.
 
-Chạy `python scripts/update_meta.py` để lấy tối đa bốn tướng mỗi đường từ Tier Liên Quân, đối chiếu giáo án và khắc chế từ AOV Builds, đọc thống kê Thái Lan từ RoVGuide và bổ sung ghi chú cập nhật Garena Việt Nam. `data/meta_latest.json` lưu trích dẫn cho từng nhóm dữ liệu; thông tin chưa có nguồn được để trống. Tướng chỉ có ghi chú cân bằng không được tự gán đường hoặc tier. Thống kê Thái Lan không đồng nghĩa với một xu hướng mới.
+Chạy `python scripts/update_meta.py` để nạp toàn bộ tướng trong từ điển, đọc bảng Tier Liên Quân, đối chiếu giáo án và khắc chế từ AOV Builds, lấy thống kê RoVGuide, tier Thái Lan từ RoV Meta và đọc tin Garena Việt Nam, Thái Lan, Đài Loan. Bậc C/D được gom vào B và vẫn lưu bậc gốc; khi không có hạng Tier Liên Quân, ưu tiên quy đổi từ thứ hạng tỷ lệ thắng theo đường có nguồn. Bộ lọc Thái Lan ưu tiên tier RoV Meta; hồ sơ chưa có hạng riêng và bộ lọc Đài Loan dùng bảng tham chiếu chung.
 
-Nếu có phụ đề và đặt biến môi trường `GEMINI_API_KEY`, script có thể bổ sung mẹo tuyển thủ bằng `gemini-3-flash-preview`, với `gemini-flash-latest` dự phòng khi HTTP 503 và Structured Output giới hạn ID từ từ điển. Không có phụ đề hoặc Gemini không khả dụng không ngăn lưu dữ liệu văn bản công khai.
+Nếu có `GEMINI_API_KEY`, script dùng `gemini-3-flash-preview` theo lô 16 tướng, nghỉ hai giây giữa các lô, với `gemini-flash-latest` dự phòng khi HTTP 503. Structured Output được kiểm tra lại bằng schema ID từ từ điển trước khi nhập. `provenance` phân biệt trường có nguồn và gợi ý AI; trường không đủ căn cứ để trống. Không có phụ đề hoặc Gemini không khả dụng không ngăn lưu dữ liệu công khai.
 
 Trên GitHub, thêm repository secret `GEMINI_API_KEY` trong **Settings → Secrets and variables → Actions**. Workflow **Update AOV meta** chạy mỗi 3 giờ hoặc chạy thủ công từ tab **Actions**, và chỉ commit khi file meta thay đổi.
 
@@ -35,4 +35,4 @@ Trên GitHub, thêm repository secret `GEMINI_API_KEY` trong **Settings → Secr
 
 Với Node.js 22 trở lên, chạy `npm ci` rồi `npm run dev`. Kiểm tra bằng `npm run lint` và `npm run build`. Next.js App Router dựng trang tĩnh từ JSON tại thời điểm build và xuất thư mục `out/`; chọn preset **Next.js** khi triển khai trên Vercel. Không cần API hay khóa Gemini để dựng giao diện.
 
-Giao diện dùng icon PNG cục bộ; các mục chưa xác minh hiển thị trạng thái trống. Tab **Giáo án dị** chỉ hiển thị quan sát nguồn Thái Lan/Đài Loan không quá 48 giờ. Tab **Ghi chú đội** lưu trên trình duyệt hiện tại.
+Giao diện dùng icon PNG cục bộ; các mục chưa có dữ liệu hiển thị trạng thái trống. Tab **Giáo án dị** phân biệt lượt đổi đường có nguồn trong 48 giờ và gợi ý đổi đồ khắc chế từ bài hướng dẫn cập nhật trong 14 ngày. Không dùng các mục này làm số liệu mức độ phổ biến. Tab **Ghi chú đội** lưu trên trình duyệt hiện tại.

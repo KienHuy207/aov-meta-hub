@@ -80,6 +80,34 @@ class UpdateMetaTest(unittest.TestCase):
         self.assertIn("dao-truy-hon", {entry["id"] for entry in candidates["items"]})
         self.assertEqual(candidates["spells"], dictionary["spells"])
 
+    def test_batched_enrichment_preserves_sources_and_rejects_unknown_ids(self):
+        from guide_sources import empty_hero
+
+        dictionary = update_meta.read_json(update_meta.ROOT / "data/master_dictionary.json")
+        hero = empty_hero("airi", "top")
+        hero["tier"] = "S"
+        hero["provenance"] = {"tier": "source"}
+        schema = update_meta.batch_schema([hero], dictionary)
+        row = {"hero_id": "airi", "tier": "A", "items": [], "swap": [],
+               "spells": ["toc-bien"], "hard_counters": ["invalid-id"], "matchups": [],
+               "lane_tips": ["Giữ chiêu để rút lui."], "advanced_tip": "Đợi đối thủ dùng chiêu."}
+        context = {"airi": [{"text": "Lời khuyên có căn cứ"}]}
+        lanes = {"airi": "top"}
+        self.assertEqual(update_meta.apply_enrichment([hero], {"heroes": [row]}, schema, context, lanes), set())
+        row["hard_counters"] = []
+        self.assertEqual(update_meta.apply_enrichment([hero], {"heroes": [row]}, schema, context, lanes), {"airi"})
+        self.assertEqual((hero["tier"], hero["provenance"]["tier"]), ("S", "source"))
+        self.assertEqual(hero["provenance"]["lane_tips"], "ai")
+        self.assertEqual(hero["spells"][0]["spell_id"], "toc-bien")
+
+    def test_region_catalog_links_are_not_independent_rankings(self):
+        dictionary = update_meta.read_json(update_meta.ROOT / "data/master_dictionary.json")
+        hero = {"hero_id": "airi"}
+        update_meta.assign_regions([hero], dictionary)
+        self.assertEqual(set(hero["regions"]), {"VN", "TH", "TW"})
+        self.assertTrue(all(region["coverage"] == "source" for region in hero["regions"].values()))
+        self.assertNotIn("tier", hero)
+
     @patch.object(update_meta, "sleep")
     def test_overload_uses_fallback_after_backoff(self, pause):
         models = Mock()

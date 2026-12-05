@@ -8,6 +8,21 @@ import update_meta
 
 
 class GuideSourcesTest(unittest.TestCase):
+    def test_thai_tier_source_preserves_original_tier_and_distinguishes_forms(self):
+        html = """
+          <main><div class="contents"><div><div>
+            <span class="font-display font-black">C</span></div>
+            <a href="/heroes/flowborn">Flowborn Carry</a>
+          </div></div></main>
+        """.encode()
+        tiers, source = g.thai_tiers(
+            [{"id": "flowborn-archer"}, {"id": "flowborn-mage"}], lambda _: html)
+        self.assertEqual(set(tiers), {"flowborn-archer"})
+        self.assertEqual(tiers["flowborn-archer"]["tier"], "B")
+        self.assertEqual(tiers["flowborn-archer"]["source_tier"], "C")
+        self.assertTrue(all(entry["quote"] in source["content"]
+                            for entry in tiers["flowborn-archer"]["evidence"]))
+
     def test_trending_requires_a_fresh_explicit_off_lane_observation(self):
         dictionary = {"heroes": [{"id": "violet", "lane": "adc", "name_th": "Violet"}]}
         now = datetime(2026, 12, 5, 14, tzinfo=timezone.utc)
@@ -26,14 +41,15 @@ class GuideSourcesTest(unittest.TestCase):
         )).encode("utf8")
         names, items, spells = (g.lookup(dictionary[key]) for key in ("heroes", "items", "spells"))
         rows, index = g.ranking("top", names, fetch)
-        hero, sources, _ = g.load_hero("top", rows[0], index, names, items, spells, fetch)
+        record = next(record for record in dictionary["heroes"] if record["id"] == "airi")
+        hero, sources, counter, _ = g.load_hero(record, ("top", rows[0], index), names, items, spells, fetch)
         self.assertEqual(hero["tier"], "S")
         self.assertEqual(hero["builds"]["standard"], {"items": [], "emblem": None})
         self.assertEqual(hero["spells"][0]["spell_id"], "toc-bien")
-        update_meta.validate_snapshot([hero], dictionary, [index, *sources])
+        update_meta.validate_snapshot([hero], dictionary, [index, *sources, counter])
         hero["field_evidence"].pop("spells")
         with self.assertRaisesRegex(ValueError, "missing source"):
-            update_meta.validate_snapshot([hero], dictionary, [index, *sources])
+            update_meta.validate_snapshot([hero], dictionary, [index, *sources, counter])
 
     def test_situational_item_pair_is_lane_specific(self):
         hero = g.empty_hero("airi", "top")

@@ -12,7 +12,9 @@ const NOTE_KEY = "aov-meta-hub:team-notes:v1";
 export function Asset({ group, id, size = 40, catalog }) {
   const name = catalog[group]?.[id];
   if (!name) return null;
-  return <Image className={group === "heroes" ? "asset portrait" : "asset"} src={`/assets/${group}/${id}.png`} title={name} alt={name} width={size} height={size} />;
+  return <span className={group === "heroes" ? "asset portrait" : "asset"} style={{ width: size, height: size }}>
+    <Image className="object-cover w-full h-full" src={`/assets/${group}/${id}.png`} title={name} alt="" width={size} height={size} loading={group === "items" ? "eager" : undefined} />
+  </span>;
 }
 
 export function Empty({ children }) {
@@ -22,6 +24,15 @@ export function Empty({ children }) {
 function Sources({ links = [] }) {
   if (!links.length) return null;
   return <div className="source-links">{links.map((url) => <a key={url} href={url} target="_blank" rel="noreferrer"><ExternalLink size={13} /> {new URL(url).hostname.replace(/^www\./, "")}</a>)}</div>;
+}
+
+export function AiBadge({ active }) {
+  return active ? <span className="ai-badge">AI tổng hợp</span> : null;
+}
+
+function Provenance({ hero, fields }) {
+  return <><AiBadge active={fields.some(field => hero.provenance?.[field] === "ai")} />
+    <Sources links={[...new Set(fields.flatMap(field => hero.links[field] ?? []))]} /></>;
 }
 
 function Item({ group = "items", id, catalog }) {
@@ -57,12 +68,12 @@ export function Matchup({ rows, catalog }) {
     {own && foe ? <div className="match-result" aria-live="polite">
       <div className="flex items-center gap-3"><Asset group="heroes" id={own.hero_id} size={37} catalog={catalog} /><h3>{catalog.heroes[own.hero_id]} vs {catalog.heroes[foe.hero_id]}</h3><Asset group="heroes" id={foe.hero_id} size={37} catalog={catalog} /></div>
       <div className="recommendations">
-        <div><p>Phép bổ trợ</p>{spell ? <Item id={spell} group="spells" catalog={catalog} /> : <span>Chưa có dữ liệu</span>}</div>
-        <div><p>Món đầu trong giáo án</p>{first ? <Item id={first} catalog={catalog} /> : <span>Chưa có dữ liệu</span>}</div>
+        <div><p>Phép bổ trợ</p>{spell ? <Item id={spell} group="spells" catalog={catalog} /> : <span>Chưa có dữ liệu</span>}<Provenance hero={own} fields={["spells"]} /></div>
+        <div><p>Món đầu trong giáo án</p>{first ? <Item id={first} catalog={catalog} /> : <span>Chưa có dữ liệu</span>}<Provenance hero={own} fields={[guide?.early_item_priority.length ? "matchups.lane_guides" : "builds.standard.items"]} /></div>
       </div>
       <h4>{guide ? "Mẹo đối đầu với tướng địch" : "Mẹo đi đường chung"}</h4>
       {tips.length ? <ul className="bullets">{tips.slice(0, 3).map((tip, index) => <li key={index}>{tip}</li>)}</ul> : <Empty>Chưa có hướng dẫn đi đường.</Empty>}
-      <Sources links={guide ? own.links["matchups.lane_guides"] : own.links.lane_tips} />
+      <Provenance hero={own} fields={[guide ? "matchups.lane_guides" : "lane_tips"]} />
     </div> : <p className="quick-hint">{own && !opponents.length ? "Chưa có đối thủ cùng đường trong khu vực này." : "Chọn hai tướng cùng đường để xem phép, món đồ đầu tiên và mẹo đi đường."}</p>}
   </section>;
 }
@@ -73,13 +84,13 @@ function Lists({ hero, catalog }) {
     <h3>Trang bị chuẩn</h3>
     {standard.items.length ? <div className="equipment">{standard.items.map((id, index) => <Item key={`${id}-${index}`} id={id} catalog={catalog} />)}</div> : <Empty>Chưa có bộ trang bị đủ sáu món.</Empty>}
     {standard.emblem && <p className="muted"><strong>Phù hiệu:</strong> {standard.emblem}</p>}
-    <Sources links={hero.links["builds.standard.items"] ?? hero.links["builds.standard.emblem"]} />
+    <Provenance hero={hero} fields={["builds.standard.items", "builds.standard.emblem"]} />
     <h3>Đổi đồ tình huống</h3>
     {situational.length ? <ul className="detail-list">{situational.map((entry, index) => <li key={index}><strong>{entry.condition}</strong><div className="flex flex-wrap items-center gap-2"><Item id={entry.replace_item} catalog={catalog} /><ArrowRight size={16} /><Item id={entry.with_item} catalog={catalog} /></div>{standard.items.length > 0 && !standard.items.includes(entry.replace_item) && <p>Áp dụng khi bộ đồ đang dùng có {catalog.items[entry.replace_item]}.</p>}<p>{entry.reason}</p></li>)}</ul> : <Empty>Chưa có gợi ý đổi đồ đã xác minh.</Empty>}
-    <Sources links={hero.links["builds.situational"]} />
+    <Provenance hero={hero} fields={["builds.situational"]} />
     <h3>Phép bổ trợ</h3>
     {hero.spells.length ? <div className="equipment">{hero.spells.map((spell) => <div key={spell.spell_id}><Item id={spell.spell_id} group="spells" catalog={catalog} />{(spell.playstyle || spell.when_to_pick) && <p className="muted">{[spell.playstyle, spell.when_to_pick].filter(Boolean).join(" · ")}</p>}</div>)}</div> : <Empty>Chưa có phép bổ trợ được dẫn nguồn.</Empty>}
-    <Sources links={hero.links.spells} />
+    <Provenance hero={hero} fields={["spells"]} />
   </>;
 }
 
@@ -88,30 +99,30 @@ function CounterPanel({ hero, catalog }) {
   return <>
     <h3>Bị khắc chế bởi</h3>
     {hard_counters.length ? <div className="equipment">{hard_counters.map((id) => <Item key={id} id={id} group="heroes" catalog={catalog} />)}</div> : <Empty>Chưa có danh sách tướng khắc chế.</Empty>}
-    <Sources links={hero.links["matchups.hard_counters"]} />
+    <Provenance hero={hero} fields={["matchups.hard_counters"]} />
     <h3>Có lợi thế trước</h3>
     {favorable_against.length ? <div className="equipment">{favorable_against.map((id) => <Item key={id} id={id} group="heroes" catalog={catalog} />)}</div> : <Empty>Chưa có kèo thuận lợi được dẫn nguồn.</Empty>}
     <Sources links={hero.links["matchups.favorable_against"]} />
     <h3>Cách đi đường</h3>
     {hero.lane_tips.length ? <ul className="bullets">{hero.lane_tips.map((tip, index) => <li key={index}>{tip}</li>)}</ul> : <Empty>Chưa có hướng dẫn đi đường chung.</Empty>}
-    <Sources links={hero.links.lane_tips} />
+    <Provenance hero={hero} fields={["lane_tips"]} />
     <h3>Hướng dẫn từng đối thủ</h3>
     {lane_guides.length ? <ul className="detail-list">{lane_guides.map((entry) => <li key={entry.enemy_id}><strong>Gặp {catalog.heroes[entry.enemy_id]}</strong><ul className="bullets">{entry.laning_phase.map((tip, index) => <li key={index}>{tip}</li>)}</ul></li>)}</ul> : <Empty>Chưa có mẹo theo đối thủ.</Empty>}
-    <Sources links={hero.links["matchups.lane_guides"]} />
+    <Provenance hero={hero} fields={["matchups.lane_guides"]} />
   </>;
 }
 
 function ProPanel({ hero }) {
   return <>
-    <h3>Mẹo tuyển thủ</h3>
-    {hero.pro_tips.length ? <ul className="detail-list">{hero.pro_tips.map((entry, index) => <li key={index}><strong>{REGION[entry.region]}</strong><p>{entry.tip}</p><Sources links={[entry.evidence.source_url]} /></li>)}</ul> : <Empty>Chưa có mẹo tuyển thủ xác minh từ phụ đề.</Empty>}
+    <h3>Mẹo nâng cao</h3>
+    {hero.pro_tips.length ? <ul className="detail-list">{hero.pro_tips.map((entry, index) => <li key={index}>{entry.region && <strong>{REGION[entry.region]}</strong>}<AiBadge active={entry.provenance === "ai"} /><p>{entry.tip}</p>{entry.evidence && <Sources links={[entry.evidence.source_url]} />}</li>)}</ul> : <Empty>Chưa có mẹo nâng cao đủ căn cứ.</Empty>}
     <h3>Ghi chú bản cập nhật</h3>
     {hero.patch_notes?.length ? <ul className="detail-list">{hero.patch_notes.map((entry, index) => <li key={index}><strong>{REGION[entry.region]}</strong><p>{entry.text}</p><Sources links={[entry.evidence.source_url]} /></li>)}</ul> : <Empty>Chưa có điều chỉnh được ghi nhận cho tướng này.</Empty>}
     {hero.regional_stats?.TH && <><h3>Thống kê rank Thái Lan</h3><p className="muted">Thắng {hero.regional_stats.TH.win} · Chọn {hero.regional_stats.TH.pick} · Cấm {hero.regional_stats.TH.ban}</p><Sources links={hero.links.regional_stats} /></>}
   </>;
 }
 
-export function HeroDialog({ hero, catalog, onClose }) {
+export function HeroDialog({ hero, region, catalog, onClose }) {
   const [tab, setTab] = useState(0);
   const dialog = useRef(null);
   useEffect(() => { dialog.current.showModal(); }, []);
@@ -122,6 +133,10 @@ export function HeroDialog({ hero, catalog, onClose }) {
         {["Trang bị & Phép", "Khắc chế & Đi đường", "Giáo án Pro"].map((label, index) => <button key={label} type="button" aria-pressed={tab === index} onClick={() => setTab(index)}>{label}</button>)}
       </div>
       <div className="dialog-body">
+        <Provenance hero={hero} fields={["tier"]} />
+        {hero.source_tier && hero.source_tier !== hero.tier && <p className="muted">Tier gốc {hero.source_tier} được gom vào bậc B trên thang bốn bậc.</p>}
+        {hero.tier_method === "th_win_rank" && <p className="muted">Bậc tham chiếu quy đổi từ thứ hạng tỷ lệ thắng theo đường tại Thái Lan, không phải tier riêng của Garena.</p>}
+        {region !== "all" && hero.regions?.[region]?.source_url && <Sources links={[hero.regions[region].source_url]} />}
         {tab === 0 ? <Lists hero={hero} catalog={catalog} /> : tab === 1 ? <CounterPanel hero={hero} catalog={catalog} /> : <ProPanel hero={hero} />}
       </div>
     </div>
@@ -130,12 +145,18 @@ export function HeroDialog({ hero, catalog, onClose }) {
 
 export function Trends({ rows, region, catalog }) {
   const [now] = useState(() => Date.now());
-  const visible = rows.filter((row) => (region === "all" || row.region === region) && now - Date.parse(row.published_at) <= 48 * 3600 * 1000);
+  const visible = rows.filter((row) => {
+    const age = now - Date.parse(row.published_at);
+    return (region === "all" || row.region === region) && age >= 0 &&
+      age <= (row.kind === "build_advice" ? 14 * 24 : 48) * 3600 * 1000;
+  });
   return <section aria-labelledby="trends-heading">
-    <div className="section-head"><div><p className="eyebrow"><Flame size={15} /> QUAN SÁT 48 GIỜ</p><h2 id="trends-heading">Bắt bài giáo án dị</h2><p>Cách chơi hoặc vị trí khác thường được ghi nhận ở Thái Lan và Đài Loan.</p></div></div>
+    <div className="section-head"><div><p className="eyebrow"><Flame size={15} /> ĐỔI ĐỒ & ĐỔI ĐƯỜNG</p><h2 id="trends-heading">Bắt bài giáo án dị</h2><p>Gợi ý khắc chế từ bài cập nhật trong 14 ngày và lượt đổi đường quan sát trong 48 giờ. Không phải số liệu về mức độ phổ biến.</p></div></div>
     {visible.length ? <div className="trend-grid">{visible.map((row) => <article className="trend-card" key={`${row.region}:${row.hero_id}:${row.lane}`}>
-      <Asset group="heroes" id={row.hero_id} size={76} catalog={catalog} /><div><p className="eyebrow">{REGION[row.region]} · VỊ TRÍ KHÁC THƯỜNG</p><h3>{catalog.heroes[row.hero_id]} đi {LANE[row.lane]}</h3><p>Vị trí chính trong từ điển: {LANE[row.usual_lane]}. Đây là một lượt chơi được ghi nhận, không phải số liệu phổ biến.</p><Sources links={[row.evidence.source_url]} /></div>
-    </article>)}</div> : <Empty>Chưa có giáo án dị được xác minh trong 48 giờ qua ở khu vực này.</Empty>}
+      <Asset group="heroes" id={row.hero_id} size={76} catalog={catalog} /><div><p className="eyebrow">{REGION[row.region]} · {row.swap ? "ĐỔI ĐỒ KHẮC CHẾ" : "VỊ TRÍ KHÁC THƯỜNG"}</p><h3>{catalog.heroes[row.hero_id]} đi {LANE[row.lane]}</h3>
+        {row.swap ? <><strong>{row.swap.condition}</strong><div className="flex flex-wrap items-center gap-2"><Item id={row.swap.replace_item} catalog={catalog} /><ArrowRight size={16} /><Item id={row.swap.with_item} catalog={catalog} /></div><p>{row.swap.reason}</p></> : <p>Vị trí chính trong từ điển: {LANE[row.usual_lane]}. Đây là một lượt chơi được ghi nhận.</p>}
+        <Sources links={[row.evidence.source_url]} /></div>
+    </article>)}</div> : <Empty>Chưa có giáo án dị đủ căn cứ cho khu vực này.</Empty>}
   </section>;
 }
 
