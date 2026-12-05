@@ -1,5 +1,5 @@
 {
-  "schema_version": 3,
+  "schema_version": 4,
   "model": null,
   "models": [],
   "sources": [
@@ -4438,6 +4438,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -4966,6 +4977,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -5365,6 +5387,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -6245,6 +6278,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -6755,6 +6799,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -7102,6 +7157,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -7579,6 +7645,17 @@
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source",
         "patch_notes": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -7808,6 +7885,17 @@
         "builds.situational": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -8365,6 +8453,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -8676,6 +8775,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -8964,6 +9074,17 @@
         "lane_tips": "source",
         "regional_stats": "source",
         "matchups.hard_counters": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -9271,6 +9392,17 @@
         "regional_stats": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -9598,6 +9730,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -9957,6 +10100,17 @@
         "regional_stats": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -10366,6 +10520,17 @@
         "regional_stats": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -10854,6 +11019,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -11328,6 +11504,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -11863,6 +12050,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -12593,6 +12791,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -12853,6 +13062,17 @@
         "lane_tips": "source",
         "regional_stats": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -13158,6 +13378,17 @@
         "lane_tips": "source",
         "regional_stats": "source",
         "matchups.hard_counters": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -13542,6 +13773,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -14087,6 +14329,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -14418,6 +14671,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -14915,6 +15179,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -15295,6 +15570,17 @@
         "regional_stats": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -15497,6 +15783,17 @@
         "builds.standard.emblem": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -15966,6 +16263,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -16254,6 +16562,17 @@
         "builds.situational": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -16755,6 +17074,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -17306,6 +17636,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -17517,6 +17858,17 @@
         "builds.standard.emblem": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -17774,6 +18126,17 @@
         "builds.situational": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -18276,6 +18639,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -18829,6 +19203,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -19475,6 +19860,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -20050,6 +20446,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -20445,6 +20852,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -20922,6 +21340,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -21270,6 +21699,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -21708,6 +22148,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -22725,6 +23176,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -23104,6 +23566,17 @@
         "tier": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -23471,6 +23944,17 @@
         "tier": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -23903,6 +24387,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -24255,6 +24750,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -24542,6 +25048,17 @@
         "lane_tips": "source",
         "regional_stats": "source",
         "matchups.hard_counters": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -25050,6 +25567,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -25379,6 +25907,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -25594,6 +26133,17 @@
         "builds.standard.emblem": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -26073,6 +26623,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -26487,6 +27048,17 @@
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source",
         "patch_notes": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -26900,6 +27472,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -27286,6 +27869,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -27629,6 +28223,17 @@
         "lane_tips": "source",
         "regional_stats": "source",
         "matchups.hard_counters": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -28174,6 +28779,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -28574,6 +29190,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -28964,6 +29591,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -29473,6 +30111,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -29982,6 +30631,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -30433,6 +31093,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -30644,6 +31315,17 @@
         "builds.standard.emblem": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -31390,6 +32072,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -31813,6 +32506,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -32362,6 +33066,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -32707,6 +33422,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -33165,6 +33891,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -33601,6 +34338,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -33844,6 +34592,17 @@
         "builds.situational": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -34376,6 +35135,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -35036,6 +35806,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -35344,6 +36125,17 @@
         "regional_stats": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -35751,6 +36543,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -35971,6 +36774,17 @@
         "builds.situational": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -36182,6 +36996,17 @@
         "builds.standard.emblem": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -36578,6 +37403,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -37166,6 +38002,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -37737,6 +38584,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -38170,6 +39028,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -38735,6 +39604,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -38969,6 +39849,17 @@
         "builds.situational": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -39661,6 +40552,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -39890,6 +40792,17 @@
         "builds.situational": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -40317,6 +41230,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -40724,6 +41648,17 @@
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source",
         "patch_notes": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -41281,6 +42216,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -41676,6 +42622,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -42177,6 +43134,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -42512,6 +43480,17 @@
         "regional_stats": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -42762,6 +43741,17 @@
         "lane_tips": "source",
         "regional_stats": "source",
         "patch_notes": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -43094,6 +44084,17 @@
         "regional_stats": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -43469,6 +44470,17 @@
         "regional_stats": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -44099,6 +45111,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -44406,6 +45429,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -44749,6 +45783,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -45248,6 +46293,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -45519,6 +46575,17 @@
         "regional_stats": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -46293,6 +47360,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -46544,6 +47622,17 @@
         "builds.standard.emblem": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -46969,6 +48058,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -47361,6 +48461,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -47779,6 +48890,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -48022,6 +49144,17 @@
         "builds.situational": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -48251,6 +49384,17 @@
         "builds.situational": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -48750,6 +49894,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -48974,6 +50129,17 @@
         "lane_tips": "source",
         "regional_stats": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -49217,6 +50383,17 @@
         "builds.situational": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -49477,6 +50654,17 @@
         "lane_tips": "source",
         "regional_stats": "source",
         "matchups.hard_counters": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -49822,6 +51010,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -50454,6 +51653,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -50930,6 +52140,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -51469,6 +52690,17 @@
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source",
         "patch_notes": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -51935,6 +53167,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -52399,6 +53642,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -53002,6 +54256,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -53483,6 +54748,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -53726,6 +55002,17 @@
         "builds.situational": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -53937,6 +55224,17 @@
         "builds.standard.emblem": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -54277,6 +55575,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -54564,6 +55873,17 @@
         "builds.situational": "source",
         "lane_tips": "source",
         "regional_stats": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -54905,6 +56225,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -55161,6 +56492,17 @@
         "lane_tips": "source",
         "regional_stats": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -55666,6 +57008,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "patch_notes": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -56059,6 +57412,17 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -56558,6 +57922,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -57240,6 +58615,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -57630,6 +59016,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -58054,6 +59451,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -58406,6 +59814,17 @@
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
         "matchups.lane_guides": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     },
     {
@@ -58953,6 +60372,17 @@
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
         "matchups.favorable_against": "source"
+      },
+      "esports_stats": {
+        "pick_rate": null,
+        "ban_rate": null,
+        "win_rate": null,
+        "pro_presence": null,
+        "recent_tournaments": null,
+        "pro_builds": null,
+        "sample_games": null,
+        "source_urls": null,
+        "tournaments": null
       }
     }
   ],
@@ -59060,5 +60490,6 @@
       }
     }
   ],
+  "esports_tournaments": [],
   "updated_at": "2026-12-05T15:34:26+00:00"
 }

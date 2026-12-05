@@ -846,6 +846,11 @@ def recent_build_advice(heroes, sources, now, limit):
     return sorted(advice, key=lambda row: row["published_at"], reverse=True)[:limit]
 
 
+def empty_esports_stats():
+    return dict.fromkeys(("pick_rate", "ban_rate", "win_rate", "pro_presence", "recent_tournaments",
+                          "pro_builds", "sample_games", "source_urls", "tournaments"))
+
+
 def main():
     api_key = os.environ.get("GEMINI_API_KEY")
     dictionary = read_json(ROOT / "data/master_dictionary.json")
@@ -860,6 +865,7 @@ def main():
     assign_regions(heroes, dictionary, thai)
     for hero in heroes:
         hero["provenance"] = classify_fields(hero)
+        hero["esports_stats"] = empty_esports_stats()
     manifest = [{key: value for key, value in source.items()
                  if key not in {"content", "transcript", "patch_sections"}}
                 for source in sources]
@@ -881,9 +887,9 @@ def main():
         return 0
     trending = select_trending(recent_off_lane_picks(dictionary, regional, now), ideas,
                                recent_build_advice(heroes, guides, now, 10))
-    payload = {"schema_version": 3, "model": models[0] if len(models) == 1 else None,
+    payload = {"schema_version": 4, "model": models[0] if len(models) == 1 else None,
                "models": models, "sources": manifest, "heroes": heroes,
-               "trending": trending}
+               "trending": trending, "esports_tournaments": []}
     previous.pop("updated_at", None)
     if previous != payload:
         write_meta(output, dict(payload, updated_at=now.isoformat(timespec="seconds")))

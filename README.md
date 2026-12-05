@@ -36,3 +36,9 @@ Trên GitHub, thêm repository secret `GEMINI_API_KEY` trong **Settings → Secr
 Với Node.js 22 trở lên, chạy `npm ci` rồi `npm run dev`. Kiểm tra bằng `npm run lint` và `npm run build`. Next.js App Router dựng trang tĩnh từ JSON tại thời điểm build và xuất thư mục `out/`; chọn preset **Next.js** khi triển khai trên Vercel. Không cần API hay khóa Gemini để dựng giao diện.
 
 Giao diện dùng icon PNG cục bộ; các mục chưa có dữ liệu hiển thị trạng thái trống. Tab **Giáo án dị** phân biệt lượt đổi đường có nguồn trong 48 giờ và gợi ý đổi đồ khắc chế từ bài hướng dẫn cập nhật trong 14 ngày. Không dùng các mục này làm số liệu mức độ phổ biến. Tab **Ghi chú đội** lưu trên trình duyệt hiện tại.
+
+### Rank Analytics & Esports Analytics
+
+Chế độ **Meta Leo Rank** giữ nguyên bảng tier và gắn nhãn chỉ số leo rank Thái Lan từ RoVGuide. Chế độ **Meta Giải Đấu** ưu tiên tỷ lệ hiện diện (Cấm/Chọn), sau đó đến tỷ lệ thắng, không dùng tier hoặc số liệu leo rank thay cho số liệu giải đấu. Cả hai giữ đủ danh sách tướng; ô không có mẫu hiển thị dấu gạch ngang, không phải 0%.
+
+Snapshot v4 có `esports_stats` trên từng tướng và danh mục `esports_tournaments` ở cấp cao nhất. Các trường Esports hiện để `null` cho tới khi có nguồn được phép sử dụng. Chỉ số là số từ 0 đến 100 và có thể kèm `sample_games`, `source_urls` và `tournaments` (cùng các chỉ số nhưng theo `tournament_id`). Danh mục giải dùng `id`, `name`, `source_url` và số `games` nếu xác minh được. Mỗi mục `pro_builds` dùng `item_ids` từ từ điển, `source_url` và có thể kèm `tournament_id`, `tournament`, `player`, `team`, `played_at` và `game`. Giao diện không lấy dữ liệu ở thời điểm chạy.

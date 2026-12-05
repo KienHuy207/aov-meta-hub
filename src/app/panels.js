@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, ExternalLink, Flame, NotebookPen, Shield, Swords, Trash2, X, Zap } from "lucide-react";
+import { ESPORTS_EMPTY } from "./esports-metrics";
 
 export const LANE = { top: "Tà Thần", jungle: "Rừng", mid: "Đường Giữa", adc: "Đường Rồng", support: "Trợ Thủ" };
 export const REGION = { all: "Tất cả", VN: "Việt Nam", TH: "Thái Lan", TW: "Đài Loan" };
@@ -21,7 +22,7 @@ export function Empty({ children }) {
   return <p className="empty"><Shield size={17} />{children}</p>;
 }
 
-function Sources({ links = [] }) {
+export function Sources({ links = [] }) {
   if (!links.length) return null;
   return <div className="source-links">{links.map((url) => <a key={url} href={url} target="_blank" rel="noreferrer"><ExternalLink size={13} /> {new URL(url).hostname.replace(/^www\./, "")}</a>)}</div>;
 }
@@ -78,13 +79,35 @@ export function Matchup({ rows, catalog }) {
   </section>;
 }
 
+export function ProBuilds({ builds, catalog }) {
+  const verified = (builds ?? []).filter(build =>
+    /^https?:\/\//i.test(build.source_url ?? "") &&
+    build.item_ids?.length && build.item_ids.every(id => catalog.items[id]));
+  if (!verified.length) return <Empty>{ESPORTS_EMPTY}</Empty>;
+  return <ul className="detail-list pro-builds">{[...verified].sort((a, b) =>
+    (b.played_at ?? "").localeCompare(a.played_at ?? "")).map((build, index) => <li key={index}>
+    <strong>{[build.player, build.team].filter(Boolean).join(" · ") || "Bộ đồ ghi nhận tại giải"}</strong>
+    <p className="muted">{[catalog.heroes[build.hero_id], build.tournament, build.played_at?.slice(0, 10), build.game].filter(Boolean).join(" · ")}</p>
+    <div className="equipment">{build.item_ids.map((id, position) => <Item key={`${id}-${position}`} id={id} catalog={catalog} />)}</div>
+    <Sources links={[build.source_url]} />
+  </li>)}</ul>;
+}
+
 function Lists({ hero, catalog }) {
   const { standard, situational } = hero.builds;
   return <>
-    <h3>Trang bị chuẩn</h3>
-    {standard.items.length ? <div className="equipment">{standard.items.map((id, index) => <Item key={`${id}-${index}`} id={id} catalog={catalog} />)}</div> : <Empty>Chưa có bộ trang bị đủ sáu món.</Empty>}
-    {standard.emblem && <p className="muted"><strong>Phù hiệu:</strong> {standard.emblem}</p>}
-    <Provenance hero={hero} fields={["builds.standard.items", "builds.standard.emblem"]} />
+    <div className="build-comparison">
+      <section className="esports-panel">
+        <h3>Đồ chuẩn Leo Rank</h3>
+        {standard.items.length ? <div className="equipment">{standard.items.map((id, index) => <Item key={`${id}-${index}`} id={id} catalog={catalog} />)}</div> : <Empty>Chưa có bộ trang bị đủ sáu món.</Empty>}
+        {standard.emblem && <p className="muted"><strong>Phù hiệu:</strong> {standard.emblem}</p>}
+        <Provenance hero={hero} fields={["builds.standard.items", "builds.standard.emblem"]} />
+      </section>
+      <section className="esports-panel">
+        <h3>Đồ Tuyển Thủ Dùng Tại Giải</h3>
+        <ProBuilds builds={hero.esports_stats?.pro_builds} catalog={catalog} />
+      </section>
+    </div>
     <h3>Đổi đồ tình huống</h3>
     {situational.length ? <ul className="detail-list">{situational.map((entry, index) => <li key={index}><strong>{entry.condition}</strong><div className="flex flex-wrap items-center gap-2"><Item id={entry.replace_item} catalog={catalog} /><ArrowRight size={16} /><Item id={entry.with_item} catalog={catalog} /></div>{standard.items.length > 0 && !standard.items.includes(entry.replace_item) && <p>Áp dụng khi bộ đồ đang dùng có {catalog.items[entry.replace_item]}.</p>}<p>{entry.reason}</p></li>)}</ul> : <Empty>Chưa có gợi ý đổi đồ đã xác minh.</Empty>}
     <Provenance hero={hero} fields={["builds.situational"]} />

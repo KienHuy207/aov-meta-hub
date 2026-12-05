@@ -7,6 +7,18 @@ import update_meta
 
 
 class UpdateMetaTest(unittest.TestCase):
+    def test_esports_snapshot_keeps_unknown_fields_null(self):
+        from pathlib import Path
+
+        snapshot = update_meta.read_json(Path(__file__).resolve().parents[1] / "data/meta_latest.json")
+        expected = update_meta.empty_esports_stats()
+        self.assertTrue({"pick_rate", "ban_rate", "win_rate", "pro_presence",
+                         "recent_tournaments", "pro_builds"}.issubset(expected))
+        self.assertTrue(all(value is None for value in expected.values()))
+        self.assertIn("esports_tournaments", snapshot)
+        for hero in snapshot["heroes"]:
+            self.assertEqual(set(hero["esports_stats"]), set(expected))
+
     def setUp(self):
         dictionary = update_meta.read_json(update_meta.ROOT / "data/master_dictionary.json")
         self.schema = update_meta.response_schema(dictionary)

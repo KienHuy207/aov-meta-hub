@@ -14,5 +14,5 @@ export default function Page() {
       field, [...new Set(quotes.map(({ source_url }) => originalSources.get(source_url) ?? source_url))],
     ])),
   }));
-  return <Hub catalog={catalog} heroes={heroes} trending={snapshot.trending} updatedAt={snapshot.updated_at} />;
+  return <Hub catalog={catalog} heroes={heroes} trending={snapshot.trending} updatedAt={snapshot.updated_at} tournaments={snapshot.esports_tournaments ?? []} />;
 }
