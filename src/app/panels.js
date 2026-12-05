@@ -75,7 +75,7 @@ function Lists({ hero, catalog }) {
     {standard.emblem && <p className="muted"><strong>Phù hiệu:</strong> {standard.emblem}</p>}
     <Sources links={hero.links["builds.standard.items"] ?? hero.links["builds.standard.emblem"]} />
     <h3>Đổi đồ tình huống</h3>
-    {situational.length ? <ul className="detail-list">{situational.map((entry, index) => <li key={index}><strong>{entry.condition}</strong><div className="flex flex-wrap items-center gap-2"><Item id={entry.replace_item} catalog={catalog} /><ArrowRight size={16} /><Item id={entry.with_item} catalog={catalog} /></div><p>{entry.reason}</p></li>)}</ul> : <Empty>Chưa có gợi ý đổi đồ đã xác minh.</Empty>}
+    {situational.length ? <ul className="detail-list">{situational.map((entry, index) => <li key={index}><strong>{entry.condition}</strong><div className="flex flex-wrap items-center gap-2"><Item id={entry.replace_item} catalog={catalog} /><ArrowRight size={16} /><Item id={entry.with_item} catalog={catalog} /></div>{standard.items.length > 0 && !standard.items.includes(entry.replace_item) && <p>Áp dụng khi bộ đồ đang dùng có {catalog.items[entry.replace_item]}.</p>}<p>{entry.reason}</p></li>)}</ul> : <Empty>Chưa có gợi ý đổi đồ đã xác minh.</Empty>}
     <Sources links={hero.links["builds.situational"]} />
     <h3>Phép bổ trợ</h3>
     {hero.spells.length ? <div className="equipment">{hero.spells.map((spell) => <div key={spell.spell_id}><Item id={spell.spell_id} group="spells" catalog={catalog} />{(spell.playstyle || spell.when_to_pick) && <p className="muted">{[spell.playstyle, spell.when_to_pick].filter(Boolean).join(" · ")}</p>}</div>)}</div> : <Empty>Chưa có phép bổ trợ được dẫn nguồn.</Empty>}
