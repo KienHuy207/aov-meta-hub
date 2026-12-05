@@ -29,4 +29,10 @@ Chạy `python scripts/update_meta.py` để lấy tối đa bốn tướng mỗ
 
 Nếu có phụ đề và đặt biến môi trường `GEMINI_API_KEY`, script có thể bổ sung mẹo tuyển thủ bằng `gemini-3-flash-preview`, với `gemini-flash-latest` dự phòng khi HTTP 503 và Structured Output giới hạn ID từ từ điển. Không có phụ đề hoặc Gemini không khả dụng không ngăn lưu dữ liệu văn bản công khai.
 
-Trên GitHub, thêm repository secret `GEMINI_API_KEY` trong **Settings → Secrets and variables → Actions**. Workflow **Update AOV meta** chạy mỗi 3 giờ hoặc chạy thủ công từ tab **Actions**, và chỉ commit khi file meta thay đổi. Chưa triển khai giao diện.
+Trên GitHub, thêm repository secret `GEMINI_API_KEY` trong **Settings → Secrets and variables → Actions**. Workflow **Update AOV meta** chạy mỗi 3 giờ hoặc chạy thủ công từ tab **Actions**, và chỉ commit khi file meta thay đổi.
+
+## Giai đoạn 3 — Giao diện web
+
+Với Node.js 22 trở lên, chạy `npm ci` rồi `npm run dev`. Kiểm tra bằng `npm run lint` và `npm run build`. Next.js App Router dựng trang tĩnh từ JSON tại thời điểm build và xuất thư mục `out/`; chọn preset **Next.js** khi triển khai trên Vercel. Không cần API hay khóa Gemini để dựng giao diện.
+
+Giao diện dùng icon PNG cục bộ; các mục chưa xác minh hiển thị trạng thái trống. Tab **Giáo án dị** chỉ hiển thị quan sát nguồn Thái Lan/Đài Loan không quá 48 giờ. Tab **Ghi chú đội** lưu trên trình duyệt hiện tại.
