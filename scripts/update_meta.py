@@ -8,7 +8,9 @@ import sys
 import tempfile
 import unicodedata
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
 from html import unescape
+from itertools import takewhile
 from pathlib import Path
 from time import sleep
 from urllib.parse import urljoin
@@ -20,6 +22,8 @@ from bs4 import BeautifulSoup
 from google import genai
 from google.genai import errors, types
 from jsonschema import Draft202012Validator
+
+from guide_sources import canonical, cite, collect_guides, empty_hero, lookup, ref, words
 
 ROOT = Path(__file__).resolve().parents[1]
 MODEL = "gemini-3-flash-preview"
@@ -166,6 +170,13 @@ def news_source(region, config):
         )
         if published:
             source["published_at"] = published
+        if region == "VN":
+            source["patch_sections"] = [
+                (words(heading), next((words(line) for line in takewhile(
+                    lambda tag: getattr(tag, "name", None) not in {"h1", "h2"}, heading.next_siblings
+                ) if getattr(line, "name", None) in {"ol", "ul"}), ""))
+                for heading in content.select("h2")
+            ]
     except (requests.RequestException, ElementTree.ParseError, ValueError, StopIteration) as exc:
         source.update(status="news_unavailable", error=type(exc).__name__)
     return source
@@ -372,44 +383,146 @@ def write_meta(path, payload):
             temp_path.unlink(missing_ok=True)
 
 
+def add_patch_details(heroes, dictionary, sources):
+    names = lookup(dictionary["heroes"])
+    for source in sources:
+        for name, quote in source.get("patch_sections", []):
+            hero_id = names.get(canonical(name))
+            if not hero_id or not quote or quote not in source["content"]:
+                continue
+            rows = [hero for hero in heroes if hero["hero_id"] == hero_id]
+            if not rows and len(heroes) < 25:
+                hero = empty_hero(hero_id, None)
+                hero["trending_region"] = [source["region"]]
+                cite(hero, "hero_id", source, name)
+                cite(hero, "trending_region", source, name)
+                heroes.append(hero)
+                rows = [hero]
+            for hero in rows:
+                hero.setdefault("patch_notes", []).append({
+                    "text": quote, "region": source["region"], "evidence": ref(source, quote),
+                })
+                cite(hero, "patch_notes", source, quote)
+
+
+def validate_snapshot(heroes, dictionary, sources):
+    ids = {group: {record["id"] for record in dictionary[group]} for group in GROUPS}
+    contents = {source["url"]: (source.get("content", ""), source.get("transcript", ""))
+                for source in sources}
+    for hero in heroes:
+        matchups, builds = hero["matchups"], hero["builds"]
+        standard = builds["standard"]
+        fields = {
+            **{key: hero.get(key) for key in ("hero_id", "lane", "rank", "tier", "trending_region",
+                                              "lane_tips", "pro_tips", "patch_notes", "regional_stats")},
+            "builds.standard.items": standard["items"],
+            "builds.standard.emblem": standard["emblem"],
+            "builds.situational": builds["situational"],
+            "spells": hero["spells"],
+            **{f"matchups.{key}": value for key, value in matchups.items()},
+        }
+        for name, value in fields.items():
+            if value and not hero["field_evidence"].get(name):
+                raise ValueError(f"missing source: {hero['hero_id']} / {name}")
+        for references in hero["field_evidence"].values():
+            if any(not entry["quote"] or not any(
+                entry["quote"] in content for content in contents.get(entry["source_url"], ())
+            ) for entry in references):
+                raise ValueError(f"invalid citation: {hero['hero_id']}")
+        item_ids = standard["items"] + [
+            entry[key] for entry in builds["situational"] for key in ("replace_item", "with_item")
+        ] + [item for entry in matchups["lane_guides"] for item in entry["early_item_priority"]]
+        hero_ids = [hero["hero_id"]] + matchups["hard_counters"] + matchups["favorable_against"] + [
+            entry["enemy_id"] for entry in matchups["lane_guides"]
+        ]
+        if (not set(hero_ids) <= ids["heroes"] or not set(item_ids) <= ids["items"]
+                or not {entry["spell_id"] for entry in hero["spells"]} <= ids["spells"]
+                or len(standard["items"]) not in {0, 6}
+                or hero["lane"] not in (*LANES, None) or hero["tier"] not in ("S+", "S", "A", "B", None)
+                or not set(hero["trending_region"]) <= set(REGIONS)
+                or any(MARKDOWN.search(text) for text in all_strings(hero))):
+            raise ValueError(f"invalid snapshot row: {hero['hero_id']}")
+
+
+def recent_off_lane_picks(dictionary, sources, now):
+    markers = {
+        "TH": {"jungle": r"ป่า", "mid": r"เลนกลาง", "top": r"เลนออฟเลน", "support": r"ซัพพอร์ต"},
+        "TW": {"jungle": r"打野", "mid": r"中路", "top": r"凱撒路", "support": r"輔助", "adc": r"魔龍路"},
+    }
+    observations = {}
+    for source in sources:
+        region, title = source["region"], source.get("title", "")
+        if region not in markers or source["kind"] != "youtube" or not source.get("published_at"):
+            continue
+        try:
+            published = datetime.fromisoformat(source["published_at"])
+        except ValueError:
+            continue
+        if published.tzinfo is None or not now - timedelta(hours=48) <= published <= now:
+            continue
+        for hero in dictionary["heroes"]:
+            name = hero["name_th"] if region == "TH" else hero["name_zh_tw"]
+            if not name or hero["lane"] not in LANES:
+                continue
+            for lane, label in markers[region].items():
+                if lane == hero["lane"]:
+                    continue
+                pair = (r"(?<!\w)" + re.escape(name) + r"\s+" + label if region == "TH"
+                        else r"(?:" + re.escape(name) + r"\s*" + label + r"|" + label + r"\s*" + re.escape(name) + r")")
+                if re.search(pair, title, re.IGNORECASE):
+                    key = (region, hero["id"], lane)
+                    observations.setdefault(key, {
+                        "hero_id": hero["id"], "region": region, "lane": lane,
+                        "usual_lane": hero["lane"], "published_at": source["published_at"],
+                        "evidence": ref(source, title),
+                    })
+    return list(observations.values())
+
+
 def main():
     api_key = os.environ.get("GEMINI_API_KEY")
-    if not api_key:
-        print("GEMINI_API_KEY is required; meta unchanged.", file=sys.stderr)
-        return 1
     dictionary = read_json(ROOT / "data/master_dictionary.json")
-    sources = collect_sources(read_json(ROOT / "scripts/channels.json"))
-    manifest = [{key: value for key, value in source.items() if key not in {"content", "transcript"}}
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        external = pool.submit(collect_guides, dictionary, request)
+        regional = collect_sources(read_json(ROOT / "scripts/channels.json"))
+        heroes, guides = external.result()
+    add_patch_details(heroes, dictionary, regional)
+    sources = regional + guides
+    manifest = [{key: value for key, value in source.items()
+                 if key not in {"content", "transcript", "patch_sections"}}
                 for source in sources]
     for source in manifest:
         print(json.dumps(source, ensure_ascii=False))
-    if not any(source.get("content") for source in sources):
-        print("No readable regional sources; meta unchanged.", file=sys.stderr)
-        return 1
-    schema = response_schema(dictionary)
-    candidates = evidence_dictionary(dictionary, sources)
-    if not candidates["heroes"] or len(candidates["items"]) < 6:
-        api_schema = {"type": "object", "properties": {
-            "heroes": {"type": "array", "items": {"type": "object"}, "maxItems": 0},
-        }, "required": ["heroes"]}
-    else:
-        api_schema = response_schema(candidates)
-    try:
-        model, payload = generate(api_key, candidates, sources, api_schema)
-        heroes = checked_heroes(payload, schema, sources)
-    except errors.APIError as exc:
-        reason = "quota or rate limit; retry next run" if exc.code == 429 else "request failed"
-        print(f"Gemini API HTTP {exc.code}: {reason}; meta unchanged.", file=sys.stderr)
-        return 1
-    except (ValueError, OSError, httpx.HTTPError) as exc:
-        print(f"Gemini update failed ({type(exc).__name__}); meta unchanged.", file=sys.stderr)
-        return 1
-    print(f"{model} returned {len(payload['heroes'])} rows; accepted {len(heroes)} hero guides.")
+    model = None
+    candidates = evidence_dictionary(dictionary, regional)
+    if api_key and any(source.get("transcript") for source in regional) and candidates["heroes"] and len(candidates["items"]) >= 6:
+        try:
+            model, payload = generate(api_key, candidates, regional, response_schema(candidates))
+            enriched = checked_heroes(payload, response_schema(dictionary), regional)
+            tips = {(entry["hero_id"], entry["lane"]): entry["pro_tips"] for entry in enriched}
+            indexed = {source["url"]: source for source in regional}
+            for hero in heroes:
+                hero["pro_tips"] = tips.get((hero["hero_id"], hero["lane"]), [])
+                for tip in hero["pro_tips"]:
+                    evidence = tip["evidence"]
+                    cite(hero, "pro_tips", indexed[evidence["source_url"]], evidence["quote"])
+        except errors.APIError as exc:
+            print(f"Gemini HTTP {exc.code}; publishing sourced text without pro tips.", file=sys.stderr)
+        except (ValueError, OSError, httpx.HTTPError) as exc:
+            print(f"Gemini enrichment unavailable ({type(exc).__name__}).", file=sys.stderr)
+    validate_snapshot(heroes, dictionary, sources)
     output = ROOT / "data/meta_latest.json"
-    if not heroes and output.exists():
+    if not heroes:
         print("No supported guides in these sources; retaining the existing snapshot.")
         return 0
-    write_meta(output, {"schema_version": 1, "model": model, "sources": manifest, "heroes": heroes})
+    now = datetime.now(timezone.utc)
+    payload = {"schema_version": 2, "model": model, "sources": manifest, "heroes": heroes,
+               "trending": recent_off_lane_picks(dictionary, regional, now)}
+    previous = read_json(output) if output.exists() else {}
+    previous.pop("updated_at", None)
+    if previous != payload:
+        write_meta(output, dict(payload, updated_at=now.isoformat(timespec="seconds")))
+    print(f"Published {len(heroes)} sourced hero guides.")
     return 0
 
 

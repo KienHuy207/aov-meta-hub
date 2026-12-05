@@ -25,8 +25,8 @@ Script thử lần lượt các URL ảnh đã đối chiếu trong từng mục
 
 `scripts/channels.json` liệt kê các kênh đã xác minh và ba trang tin Garena. Script thử tải phụ đề video mới nhất bằng `yt-dlp` mà không tải video (dùng Node.js 22 để hỗ trợ bộ trích xuất YouTube). Nếu không đọc được phụ đề, script ghi rõ trạng thái và tiếp tục với tiêu đề/mô tả và tin cập nhật chính thức. Mẹo tuyển thủ cần trích dẫn phụ đề.
 
-Đặt biến môi trường `GEMINI_API_KEY` rồi chạy `python scripts/update_meta.py`. Script gọi `gemini-3-flash-preview`, tự chuyển sang `gemini-flash-latest` sau thời gian chờ nếu gặp HTTP 503, và giới hạn ID bằng JSON Schema từ từ điển. `data/meta_latest.json` ghi model thực tế, các nguồn đã thử và những hướng dẫn có bằng chứng; danh sách rỗng nghĩa là nguồn không đủ căn cứ để điền dữ liệu, không phải bảng xếp hạng trống của trò chơi. Script giữ bản đã có nếu lần chạy sau không tìm được hướng dẫn hợp lệ hoặc gặp lỗi.
+Chạy `python scripts/update_meta.py` để lấy tối đa bốn tướng mỗi đường từ Tier Liên Quân, đối chiếu giáo án và khắc chế từ AOV Builds, đọc thống kê Thái Lan từ RoVGuide và bổ sung ghi chú cập nhật Garena Việt Nam. `data/meta_latest.json` lưu trích dẫn cho từng nhóm dữ liệu; thông tin chưa có nguồn được để trống. Tướng chỉ có ghi chú cân bằng không được tự gán đường hoặc tier. Thống kê Thái Lan không đồng nghĩa với một xu hướng mới.
 
-Để đáp ứng giới hạn độ phức tạp schema của Gemini, script chỉ đưa vào enum các ID tướng và trang bị có tên xuất hiện trong nguồn (tối đa 36 mỗi nhóm). Nếu thiếu tối thiểu sáu trang bị được nhắc đến, không thể xác minh một bộ đồ hoàn chỉnh.
+Nếu có phụ đề và đặt biến môi trường `GEMINI_API_KEY`, script có thể bổ sung mẹo tuyển thủ bằng `gemini-3-flash-preview`, với `gemini-flash-latest` dự phòng khi HTTP 503 và Structured Output giới hạn ID từ từ điển. Không có phụ đề hoặc Gemini không khả dụng không ngăn lưu dữ liệu văn bản công khai.
 
 Trên GitHub, thêm repository secret `GEMINI_API_KEY` trong **Settings → Secrets and variables → Actions**. Workflow **Update AOV meta** chạy mỗi 3 giờ hoặc chạy thủ công từ tab **Actions**, và chỉ commit khi file meta thay đổi. Chưa triển khai giao diện.
