@@ -1,0 +1,1272 @@
+[
+  {
+    "path": "heroes/airi.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/04999ff87145b9005694ffd78e1530a660017059a8fc11.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/aleister.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/15600.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/alice.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b9dd8e24c0fbad107475f6e31f5e36365847d373da15b1.png",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/allain.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3aa1f0f335f87801117dbfa1d69b072b5ef1f1c297fe21.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/amily.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/65b8d8e674af00ee4ecbb4030e8fac385b88ea13824d31.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/annette.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/17f4f562b9121128b4aff9e7b41644185f041e77964551.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/aoi.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f1db425eba8ea88e5d4d8427c1706bcf6100183de1cc11.jpeg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/arduin.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8ac7305489de39cfaa10eb13f5a7824559bb7d0c7f2cc1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/arthur.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/06/Honeyview_Arthur_111-e1718875297358.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/arum.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7faf7c96faeb8721b936e323becb57265afea9c3c8b281.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/astrid.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/91a969152f4340611e12e4eeb96a9aa259e021a48fbe91.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/ata.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/71f7a36c0dd250ce0affeffcf14360f45e57c0420b4b61.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/aya.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d4510fa53f153c5e259543597c96bb88658d3efcbcd0f1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/azzenka.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/12700_B51-1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/baldum.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e751e70db18557783c2d23c9e5383e095b6bb947482b11.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/bijan.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/856d30cb10953b9480dce5c5470bf81c658d50d87305a1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/billow.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/59900-2.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/biron.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/10/biron-artwork-1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/bolt-baron.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/bolt-baron-225.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/bonnie.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a2ed1b1815df9c719e4f9b4be5eb3a74658d4cd7d3ef61.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/bright.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0045a9d59dc140647f4fa67b446c732c5fc55919650441.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/butterfly.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/769a9fe6cb9b9725127a094bb6dd36545f0ed6543592e1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/capheny.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5c3212f3d7a6f95ad04a309d4d1f340a5ca5c222bda911.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/celica.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/194741793e21d4392965d4d63515e78b5d6fa738d07e61.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/charlotte.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/20600s.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/chaugnar.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3eb3c69cef807c5706a98cc4b799619b5b3456990e6501.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/cresht.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/04b0a1140d89b8ef0cd4a655753bbb895c4938662bc9f1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/darcy.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/903191ed8212c2c6c91f1f6f0a677a565c6102d8ecf4a1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/dextra.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/38f3158929eb4b95500db65559e52d525fc5244a521d11.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/dieu-thuyen.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d93ee5059a95c391548419e69b6b9d1a5d2564f4eba891.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/dirak.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ab0b68ebd2e8df3116d91231ec0e55fc5e16e1f05c8701-1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/dolia.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/07/15900s.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/dyadia.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2026/01/SeaTalk_IMG_20260119_104427.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/edras.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2025/10/edrashead-2.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/elandorr.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/060f8e35db2f7fb1be51d7e5bdd1724a5db174d49d9de1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/elsu.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/449789489494c0f108a3db5db3098e585bc98d17e666b1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/enzo.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/81d7c827262287ce87639f3bfa048f5a5d149a6d571091.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/erin.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a1d3b1c36a643cb6d58c704139a2c24d65af7afac34cb1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/errol.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5067bb53ba6435e11cc8777645d8de115cc136a9ca3b31.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/evita.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2026/10/200x200.jpeg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/fennik.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ab3f51a9731ffa085fd56a87139b8a775860e26837e191.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/florentino.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9527c1cbad1c0656d0a4adf1dcec38e35c25f62d77d671.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/flowborn-archer.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2026/04/IMG-SQR-0200x0200-080150-ket-thuc.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/flowborn-mage.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2026/04/IMG-SQR-0200x0200-080148-2.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/gildur.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/10800_B40-1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/goverra.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/goverra-1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/grakk.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/040403525e2882c0e3a6794c31976c89585357ba19a351.png",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/hayate.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/02c8e3d1db8ee8f32913b478884f33e05c8f254a7686f1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/heino.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2025/04/heino-2.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/helen.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e645dfa331fa48d593b33352e1f8030e636e1b3e19b951.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/iggy.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b4563fbfd5756caeea04b7ef488ee39f60fffd803e9ab1.jpeg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/ignis.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a2c0e8ef7742c926f9bb10fbab12b03d5970da7009dc11.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/ilumia.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ae8bcd437d0787c9f3bb9aa54907ede5ef5e858aff141.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/ishar.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1009dcdfe78de2f6bc7fbdaea21cabc05df2198341d451.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/jinna.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f3b0dc924b34f76c9265adb57758817a5b752794c417a1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/kahlii.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fe313975ef498b33a7bf995a05d6f8b75847d42a599181.png",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/kaine.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/bb649e26633a61d78f7147d56c0828c6658d3bb600ae01.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/keera.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8491520381ab2a66489a6c5e1ec98e785e452a5c9fd3c1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/kilgroth.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4dd76a3f07965ade3c71b89874b64b935a29291ca4a111.gif",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/kriknak.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0dac2ca73eb28c03de2e43f85e868df458e710b5baeb41.png",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/krixi.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7f04b1fd7f0520dd1ccbd1caad6faf1a5847d3f72e85b1.png",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/krizzix.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a7e49f01ef9804d479cb6537a9b51dee5db6c75c945151.png",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/lauriel.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18d4327ac2e366a736a060be082bbbef5943917dab8d81.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/laville.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c30059d2dc46ed31b72a4b02aa9e61f75eb136829228d1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/liliana.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/28b06811cb721a8ecb28d6a1db401e745a9fd3a39ae401.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/lindis.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4b2928793044600d4ca60ec95fb31f205a73d88927ca01.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/lorion.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dab2c45af3206cd0ac30b450357aa8ce5fc5264d71f451.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/lu-bo.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ecbf2434edb2b16cc0d5b286a88ab4335d2565110472b1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/lumburr.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/119dc57d5a3a59b520b93a42301ffb135e7dedbf1c28a1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/maloch.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/752c4c954aa4a8f05a1b0be72aa5dc895c0def4d435aa1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/marja.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1303e95b29e784888ae02d97848aed775b2b84e0372771.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/max.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18000_B52-1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/mganga.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/053654897539713c86a745376bc8e8125d25652cf33f01.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/mina.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/09d93eb47007482254115f99686694d25847d3e83fdf41.png",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/ming.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/58ba051be8f5ab56c0ea840ceb29c489658d529e847cf1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/moren.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/acqqwc-1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/murad.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7dba55e7f433ab78ac6bd2cdfeec13495983e122346461.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/nakroth.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c7b840bdacd7e5a8b83af72ccd9ca1815ec64fdc5ffeb1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/natalya.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a450850337d6a5d19250b1d1e39692f15eccc530c915e1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/ngo-khong.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aea009bf921dd684d19ee76c0c1441215ef5c39d1bd6b1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/omega.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cb7b811e7978882aefac079de6c93daf5fbcc5716f8ad1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/omen.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/00a78d4f7222a428cd06b45252f88a565a73df2c56ad81.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/ormarr.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fd2a04f2b129ef58988f2d311eac83e45b6d0919e7d901.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/paine.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/47861c6d53d72d0dbea2d1dba0b0e0365e8ade6f180931.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/preyta.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/p1.jpeg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/qi.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6da178e8a2c2871aeb856bec0f669ccd5d5684e01acd31.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/quillen.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f6004ed060dcff380fc5b13574986bbc5bf778bc905561.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/raz.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6b79035779ab9195c76d91b3f2e7ca79591e6857831601.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/richter.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e6e08d2cc322676442cf420e4aefb6d85bd7d7620754b1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/rouie.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7f7ce6b3593a8ea52de5fa3be55469f85eb1402d093b71.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/rourke.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/749d47479eb9744d656b5e7c59f213555b1914bf90d291.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/roxie.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/51400-1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/ryoma.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2f3fe854b98e664415c024a1e9f0396259d9b9ddb39921.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/sephera.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/eef053fb25793d536185559e8bf5a82d5c132caaa102e1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/sinestrea.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/680ef284724e077237f33cfc2d8fa72d5fa194bad60f31.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/skud.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2b128ebef47ab5a8a2ae9d3db754cd585ee5e21149f621.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/slimz.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/122fe2fc229ca42dcbe6946db07ccd435b345a87702a11.png",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/stuart.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aaba7b63f6e2f5577fbb3465925c8026658d3d704767f1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/superman.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3310a88f1a679a6940e2f6e0da287c415a02b6ac709e01.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/taara.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f69423f533b12cbcd8ab15a7127e1e445e79e0b77e4ec1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/tachi.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ea94a6f76e867283974c8ced9d3aa2c5658d3150230cf1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/tamyn.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2026/07/SeaTalk_IMG_20260722_163230-1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/teemee.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d048143eef92ff2734c99f53b46e19db5a4dabef8a0fe1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/teeri.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3499773a79087475e48194e0fd02e27d658d428c2cbe51.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/telannas.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5064b1bbcb8dcac94f88292537d6c35459e96577aa90c1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/thane.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/71e488144b7dc9f13d40321ce0556efc5847d39f2071a1.png",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/the-flash.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dbb8d783c711cc0d2961e72cc8ed122c5ad9685dd58c11.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/thorne.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dd8031b80a4fc5978cdd4886a65a6eb35f5070fd5d0221.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/toro.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ffd2c29391b67831e97a0b16534a65d45ef5921c2bcb41.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/trieu-van.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d7088075d6e144e11f476782718320865d256521539c41.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/tulen.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/07210c9e529faa7766ba324bd86b75165a81722f3eab81.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/valhein.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4b36c6e5e2d1ce9dd9e2841d2902043c5ee04efeb2f2d1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/veera.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/82a7e1d31f6b20d3faa502e1a215b76c6595119091e7a2-e1718879982854.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/veres.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/46c5f246040b9e750779aa41ffcbeaa15c3f06d63ce241.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/violet.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f91d8c95b3b0c11c6fe5b8ac20e48cbd5d25650254d571.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/volkath.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/219b09a656af5274629409109ea2802d5d9472fe58bd81.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/wiro.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/61015ea8f83c0a833833297bb927ccd35be3c4834cd261.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/wisp.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f3a7fe63c79a26ea789064ea3361781f5aec0b6084aa01.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/wonder-woman.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/108ae03944a6aa1eb4313a2baa64efcd5a0e6c1551db11.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/xeniel.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a56369ce162e24700689527a54d89b755a179e8628f391.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/yan.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f9471319a98fac8dce266dc86cd1efea658d4042ae0051.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/ybneth.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/173809566ede28d1fee0731e43a1912c5b98deb97c82f1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/yena.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/61fa157164bf9d99e65bf40b802fb5745cfe1cd72c4671.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/yorn.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/44086d0bc26a170b21038a7cbf9413365c4938b95b2f91.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/yue.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3ee26051086fee856dc6df74811e9e35658d4142ce14c1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/zata.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fcd5c439a7cc37896ab98d568b662bec5ec66637da75d1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/zephys.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/zephys-1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/zill.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b1a6c37ad9558ac5767e25ded5b6fcf759966ca7c1d431.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/zip.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e0f8f382d1be41adc8947bf1b849479b5d3823c7418f71.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "heroes/zuka.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d5166c51f37b444810f2ae3df056920d5c4938c59a4821.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "items/ao-choang-bang-gia.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icon55eaf54151e5f99b1442aceb380cb3cf58536633305011.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/ao-choang-than-ra.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/iconc412f57b9e56e33473ff1a7c87f64c3c5c8b6e31b77f71.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/bang-nhan-skadi.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/ff28203912b57f6855013cad060d0f8f5e45355793b4d1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/bua-suc-manh.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icon9b4b623c7f5f3db68735401591039e6e59eec0dfee3aa1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/cau-chiem-tinh.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/cau-chiem-tinh.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/chuy-bang-suong.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/Chuy-bang-suong.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/chuy-co.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/184d423b3a6e763b0238f31b0f9b28f5583eab794ea9b1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/chuy-mau.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icon3b486c0c20f8e67265b3ccd88aa0cc615ef413d98e41b1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/chuy-xich.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a888ca6d4b74729819ffa78263621f7c583eab330ef401.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/cung-bao-to.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8f835e52d8078207bb955bc2657867ba5ac48dd56f1791.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/cung-gio-loc.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3e4d4da0fbaef18cc27b280233abd8585ac48ccdb8a361.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/cung-ta-ma.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/iconcaa38dc0fdd84ce09ed77e83e1cfb2eb5ef414c91c8131.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/dai-dia-hoi-huyet.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16216.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/dai-dia-ma-nhan.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16212.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/dai-dia-mo-troi.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16214.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/dai-dia-than-khien.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16211.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/dai-dia-than-toc.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16217.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/dai-khang-phep.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/72ed5eddefd9d571f0db1fc9527d2f22583eb2fa338c81.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/dao-gam.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d0892f500e089e6e24d02a65ba5fe048583eaaa57aa961.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/dao-truy-hon.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icon39afcfcf7b6f28bebbf64b598f7f586b59f0056b0a4811.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/dao-truy-kich.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/65a0e3833daa8a27a33a72e7e4e7494e5875ed8cb51931.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/day-chuyen-hong-ngoc.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/iconc297c6ca61d3e8715eea595918f2b1d15ef49a36db0c01.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/day-chuyen-luc-bao.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icon8103b0d6e1a14ff19e46c13910e854115976f9749f2ac1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/day-chuyen-ma-thuat.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icon43d3c483d428cf8f1e7a4b03fff7356b5ef4143e8db341.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/diet-than-cung.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/diet-than-cung.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/gang-bach-kim.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f38b144529e66db02a901c175847440b583eb3271e7d01.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/gang-giac-dau.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icon60c31461246a65b82f647310a13cc35b5ef41468c818d1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/gang-tay.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/iconad6ef58a9c119afbe9fce74b3025b1c95ef413c1a087b1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giap-chan.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b776c4c957f4e6f1e947e06686743a8c583eb243203f71.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giap-cuong-no.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f1221bb1919f19d0ffd7aa3b9d521248583eb5022028c1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giap-gaia.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/9f2d442bf8b0f7597bd23de1af9c1ba9583eb6859264b1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giap-hiep-si.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/8126b39e85bcfef53fad3131bafc2cd5583eb36918dac1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giap-ho-menh.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icon6b6c892834f3b9840bec892627dbeedb5b87c72793cd01.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giap-nhe.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1e01e847498a4e8ac12a56b22189783d583eb1929d05a1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giap-thong-kho.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1daf820a0922c35d2b4dfe54082d35f2583eb43c655ad1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giay-du-muc.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3ff001f7078fc0b3f77e9ec7b283e2735875f14d9d0a31.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giay-hermes.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b86b4a1e5a5c3801f0c11fd76a8cbe0c5875f18bcc5ec1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giay-ho-ve.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/0b2a528cdd009437b1635def58e353675875f09318ffd1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giay-kien-cuong.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3a856551539a716067add52f8fc65bc65875f0c7db9e51.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giay-phu-thuy.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/85bfb0396118e0b32f1e3f4b34911d235875f11c6208c1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giay-thep.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/de8cb12606b2dd64c2a2ae53225453395875f0551a9091.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/giay-thuat-si.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/114e22fe9d424beb6fe4aca5c456c5c35875f0f2d82ec1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/guom-hien-te.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13ecad971cf548f39cbf6d46243665725875ecda3ef671.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/guom-hien-triet.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a9f9ae5e132e65a1711d6c59bb616dff583eb0417f88d1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/guom-loki.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e0c0df64d8c799425e512a41035121625875eeb337a461.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/guom-nguyen-to.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/73bcd25e5a2f1139dec8c7b09c8b8650583eb15c7cce91.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/guom-sam-set.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/f2ae054a4509ca5bfbf6c1246d6a0e7d583eaf9d711da1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/guom-tan-the.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/fae96e865899f2e3e2cda185b58aee12583eafaae4a281.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/guom-uriel.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icone8e8d84ac94fa585c3a9661cce80fbf159eebe5b292891.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/hercule-thinh-no.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/iconce863be5ae7f9884727b453959c033e159eebee5cca801.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/hoa-he-bao-thach.png",
+    "source_url": "https://aov-builds.com/wp-content/uploads/2024/08/Hoa-he-bao-thach.webp",
+    "placeholder": false
+  },
+  {
+    "path": "items/huan-chuong-troy.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7c7e5cbc16a0a12b0363ffec0dd4bbe0583eb735ebea21.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/huyet-anh-dao.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/Huyet-dao.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/huyet-cung.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/11/huyet-cung.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/huyet-truong.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d9e5acef68f2f58e65fbb98a8be457ff583eb23412f3a1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/khien-huyen-thoai.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/22878b0202ea24b883044a9c642d5536583eb618cf2971.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/khien-thanh-quang.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2026/09/unnamed-4.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/khien-that-truyen.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/098ae164502918650b6334ce885d7d71583eb5aa4f7e31.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/kiem-dai.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/05beffe85dbc5379e596f4719db29918583eab4bd2b8b1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/kiem-fafnir.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/96fd7b63339a3f0e510781f375eb356d583ead06b76221.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/kiem-muramasa.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icone607457dda37172782dc9180e3cd036a59eebe79887cd1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/kiem-ngan.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icon2e47616ebfaf6569b90f705b86600dc55ef41367e43541.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/kiem-truy-hon.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/962f75587871dfe385b2eed0071fd80f5875efc662a801.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/liem-doat-menh.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6e4830c854d7f71dd8ad51b25d9abffd5965d8cb4027d1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/liet-hoa-hoi-huyet.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16236.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/liet-hoa-ma-nhan.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16232.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/liet-hoa-mo-troi.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16234.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/liet-hoa-than-khien.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16231.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/liet-hoa-than-toc.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16237.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/ma-phap-truong-bao.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/Ma-phap-truong-bao-1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "items/mat-na-berith.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/722dfa95e17bc0ae4fca1370b39db24e583eb4a552d901.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/mat-na-ma-quai.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/77650eb45ea686167327f9128590dc53583eb194634c31.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/nanh-fenrir.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/7ccbeb5a9d92d6616b38fb9f8a6d697f583eb0099ad9e1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/ngoc-dai-phap-su.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5e2bc1f8eb06b085df149928bb6db37f583eb34e349451.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/nguyen-to-bao-thach.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icona78636f147efe1ac850a5495c044a9565ef2df9dd61a31.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/nham-thuan.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icone5253595746abc893db9abe7568410315ef414f03aac11.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/nhan-hong-ngoc.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icon84752d478c1737c85f2eb77a063cb11a5ef4145c956231.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/nhan-lapis.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icona33a692bf196ac687212c8bd472e4a655ef4142a343721.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/nhan-ma-phap.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/447da6386d8e761eea825726bd9bf224583eb1046a87b1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/phi-tieu.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2621c9b1fed23acd4be27b91dfa78e38583eac94287361.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/phu-chu-truong-sinh.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icond155d1aa807b4022dd22a16cfa171d5f5853665105cd41.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/phuc-hop-kiem.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2ed0a1b9762b0eaed6ef8c26f69fabb0583eaf5e888731.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/phuong-hoang-le.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/16bdc639fcd2451b890a545c4b09f6e1583eb1c5c672e1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/qua-cau-bang-suong.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/iconf30f58d64f6de018d472a24497b8e8475ef414dc8c8931.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/quy-kiem.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/dac326474d6d7eb4b8f77074edb8b8cf583eaefc61eff1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/quyen-truong-rhea.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2eabc8620f02b21582e3b88ea1f95f40583eb3ad4c2941.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/riu-gnoll.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/059cb0940752f504cfa9c07a88362cf45875ed3ea79971.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/riu-leviathan.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/5cbcea0c03cb8fbcffef6706943b59095875ef42bc1b91.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/rua-tho-san.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/iconfaba84adb480e565d9815a2b898bb8995bcd9218e940c1.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "items/sach-co.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a1f23877567b4d9b450624aa7b6a99f9583eb0df82d641.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/sach-phep.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1108678613455e7b64ca9507065db8d5583eb07ed42e91.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/sach-thanh.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13b087b42ee35a7138a782d260cff7c9583eb099e321d1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/sach-truy-hon.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c9420fcfd346612dd10cfc7cc3ca9b575965da11b6b361.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/so-ma-thuat.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/585ee3fa8a1f94fd26d8e0336e534609583eb11f66eac1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/song-dao.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a1f25b14e89dff8b8512abda77f54c3c583eab9aa21001.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/song-dao-bao-tap.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/42d4233ea5d7ed2db0af6ae09c5686d9583eafd6a6f201.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/thanh-kiem.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icon48a62735ee508f6a920e823fafd9b21159eebea8e613f1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/thap-tu-kiem.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icona69219340114945bffc9ee0648b76df659eebed145bd21.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/the-uoc-carano.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2025/07/The-uoc-Carano.jpg",
+    "placeholder": false
+  },
+  {
+    "path": "items/tho-he-bao-thach.png",
+    "source_url": "https://aov-builds.com/wp-content/uploads/2024/08/Tho-he-bao-thach.webp",
+    "placeholder": false
+  },
+  {
+    "path": "items/thuong-dau-si.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/90f53ba831f13f5a01df70376b561701583eabc0c7d101.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/thuong-khung-kiem.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/6db8867b63ea27f159d706fc6a85783e658d54fc54c591.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/thuong-longinus.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/e31c3c90f650c04ebdb29ea2ca200265583eacda186ed1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/thuong-xuyen-pha.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/b3d3556b6bd3eaf5e90b966647b6d8a75976bb54845d91.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/tim-incubus.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/d0d241f0a2a236806b000ff5241f9802583eb2a658eed1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/truong-bang.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/18a94ba7877043520ad478e08bc4b0bc583eb43f03b4d1.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/truong-bung-no.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/3cdbf8caaf2dc260fd962f5d31c074c5583eb2abdcb021.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/truong-hon-mang.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/iconb1d589bb71a28a6cb2c3f9f5bbb2e5a05976f9dd872e81.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/vo-anh-tien.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2026/09/unnamed-5.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/vong-duc-hanh.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/87e8108995142053f4c9404279233a20583eb207e77931.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/vuong-mien-hecate.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/29845a83cf9ddd3d17e0fcd07aabe61e583eb2e7b1a651.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/vuot-hung-tan.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/c65bf282a71890970ac6880b773460945965d91139a151.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/xa-nhat-cung.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/icon6bc7c27ebfd950b0fe16493db552c983658d55e7787b81.png",
+    "placeholder": false
+  },
+  {
+    "path": "items/xuyen-tam-lenh.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/a93be23a737e4619fa8539820f25a8725e453576be69c1.png",
+    "placeholder": false
+  },
+  {
+    "path": "spells/toc-bien.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2d41ed133babae2334cb5233638e2641583ec26ce508f1.png",
+    "placeholder": false
+  },
+  {
+    "path": "spells/boc-pha.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/cc5125aca6d0af36e8e9faebc9d840d6583ec165cad261.png",
+    "placeholder": false
+  },
+  {
+    "path": "spells/thanh-tay.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/4de38676e937df626d8625ba1a33cbda583ec235e29471.png",
+    "placeholder": false
+  },
+  {
+    "path": "spells/trung-tri.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/13d652f7da1ac0e05374ce62dc3e8dee583ec18be52611.png",
+    "placeholder": false
+  },
+  {
+    "path": "spells/cap-cuu.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/aa3e3334f3d9e532a68f60e436be30cd583ec1cfbb5ff1.png",
+    "placeholder": false
+  },
+  {
+    "path": "spells/gam-thet.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/2b16ae85950d367b7a60d8481a381118583ec1a8456911.png",
+    "placeholder": false
+  },
+  {
+    "path": "spells/suy-nhuoc.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2025/01/suy-nhuoc.png",
+    "placeholder": false
+  },
+  {
+    "path": "spells/toc-hanh.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/011f068e44af36e08efb5814d395f3ee583ec145170121.png",
+    "placeholder": false
+  },
+  {
+    "path": "spells/ngat-ngu.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2024/05/1c36aaa1eca62d155428fce070031ad1583ec20f05ffc1.png",
+    "placeholder": false
+  },
+  {
+    "path": "spells/chuyen-sinh.png",
+    "source_url": null,
+    "placeholder": true
+  }
+]
