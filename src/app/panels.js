@@ -26,8 +26,8 @@ function Sources({ links = [] }) {
   return <div className="source-links">{links.map((url) => <a key={url} href={url} target="_blank" rel="noreferrer"><ExternalLink size={13} /> {new URL(url).hostname.replace(/^www\./, "")}</a>)}</div>;
 }
 
-export function AiBadge({ active }) {
-  return active ? <span className="ai-badge">AI tổng hợp</span> : null;
+export function AiBadge({ active, fromSources }) {
+  return active ? <span className="ai-badge">{fromSources ? "AI tổng hợp từ nguồn" : "AI tổng hợp"}</span> : null;
 }
 
 function Provenance({ hero, fields }) {
@@ -115,7 +115,7 @@ function CounterPanel({ hero, catalog }) {
 function ProPanel({ hero }) {
   return <>
     <h3>Mẹo nâng cao</h3>
-    {hero.pro_tips.length ? <ul className="detail-list">{hero.pro_tips.map((entry, index) => <li key={index}>{entry.region && <strong>{REGION[entry.region]}</strong>}<AiBadge active={entry.provenance === "ai"} /><p>{entry.tip}</p>{entry.evidence && <Sources links={[entry.evidence.source_url]} />}</li>)}</ul> : <Empty>Chưa có mẹo nâng cao đủ căn cứ.</Empty>}
+    {hero.pro_tips.length ? <ul className="detail-list">{hero.pro_tips.map((entry, index) => <li key={index}>{entry.region && <strong>{REGION[entry.region]}</strong>}{" "}<AiBadge active={entry.provenance === "ai"} fromSources /><p>{entry.tip}</p><Sources links={entry.citations?.map(source => source.source_url) ?? (entry.evidence ? [entry.evidence.source_url] : [])} /></li>)}</ul> : <Empty>Chưa có mẹo nâng cao đủ căn cứ.</Empty>}
     <h3>Ghi chú bản cập nhật</h3>
     {hero.patch_notes?.length ? <ul className="detail-list">{hero.patch_notes.map((entry, index) => <li key={index}><strong>{REGION[entry.region]}</strong><p>{entry.text}</p><Sources links={[entry.evidence.source_url]} /></li>)}</ul> : <Empty>Chưa có điều chỉnh được ghi nhận cho tướng này.</Empty>}
     {hero.regional_stats?.TH && <><h3>Thống kê rank Thái Lan</h3><p className="muted">Thắng {hero.regional_stats.TH.win} · Chọn {hero.regional_stats.TH.pick} · Cấm {hero.regional_stats.TH.ban}</p><Sources links={hero.links.regional_stats} /></>}
@@ -148,14 +148,15 @@ export function Trends({ rows, region, catalog }) {
   const visible = rows.filter((row) => {
     const age = now - Date.parse(row.published_at);
     return (region === "all" || row.region === region) && age >= 0 &&
-      age <= (row.kind === "build_advice" ? 14 * 24 : 48) * 3600 * 1000;
+      age <= (row.kind === "build_advice" || row.kind === "synthesized" ? 14 * 24 : 48) * 3600 * 1000;
   });
   return <section aria-labelledby="trends-heading">
-    <div className="section-head"><div><p className="eyebrow"><Flame size={15} /> ĐỔI ĐỒ & ĐỔI ĐƯỜNG</p><h2 id="trends-heading">Bắt bài giáo án dị</h2><p>Gợi ý khắc chế từ bài cập nhật trong 14 ngày và lượt đổi đường quan sát trong 48 giờ. Không phải số liệu về mức độ phổ biến.</p></div></div>
+    <div className="section-head"><div><p className="eyebrow"><Flame size={15} /> ĐỔI ĐỒ & ĐỔI ĐƯỜNG</p><h2 id="trends-heading">Bắt bài giáo án dị</h2><p>Gợi ý và phương án thử từ bài cập nhật trong 14 ngày, cùng lượt đổi đường quan sát trong 48 giờ. Không phải số liệu về mức độ phổ biến.</p></div></div>
     {visible.length ? <div className="trend-grid">{visible.map((row) => <article className="trend-card" key={`${row.region}:${row.hero_id}:${row.lane}`}>
-      <Asset group="heroes" id={row.hero_id} size={76} catalog={catalog} /><div><p className="eyebrow">{REGION[row.region]} · {row.swap ? "ĐỔI ĐỒ KHẮC CHẾ" : "VỊ TRÍ KHÁC THƯỜNG"}</p><h3>{catalog.heroes[row.hero_id]} đi {LANE[row.lane]}</h3>
-        {row.swap ? <><strong>{row.swap.condition}</strong><div className="flex flex-wrap items-center gap-2"><Item id={row.swap.replace_item} catalog={catalog} /><ArrowRight size={16} /><Item id={row.swap.with_item} catalog={catalog} /></div><p>{row.swap.reason}</p></> : <p>Vị trí chính trong từ điển: {LANE[row.usual_lane]}. Đây là một lượt chơi được ghi nhận.</p>}
-        <Sources links={[row.evidence.source_url]} /></div>
+      <Asset group="heroes" id={row.hero_id} size={76} catalog={catalog} /><div><p className="eyebrow">{REGION[row.region]} · {row.kind === "synthesized" ? "PHƯƠNG ÁN THỬ" : row.swap ? "ĐỔI ĐỒ KHẮC CHẾ" : "VỊ TRÍ KHÁC THƯỜNG"}</p><h3>{catalog.heroes[row.hero_id]} đi {LANE[row.lane]}</h3>
+        <AiBadge active={row.provenance === "ai"} fromSources />
+        {row.kind === "synthesized" ? <><p>{row.idea}</p><p><strong>Cách khắc chế:</strong> {row.counter}</p></> : row.swap ? <><strong>{row.swap.condition}</strong><div className="flex flex-wrap items-center gap-2"><Item id={row.swap.replace_item} catalog={catalog} /><ArrowRight size={16} /><Item id={row.swap.with_item} catalog={catalog} /></div><p>{row.swap.reason}</p></> : <p>Vị trí chính trong từ điển: {LANE[row.usual_lane]}. Đây là một lượt chơi được ghi nhận.</p>}
+        <Sources links={row.citations?.map(source => source.source_url) ?? (row.evidence ? [row.evidence.source_url] : [])} /></div>
     </article>)}</div> : <Empty>Chưa có giáo án dị đủ căn cứ cho khu vực này.</Empty>}
   </section>;
 }

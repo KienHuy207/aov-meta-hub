@@ -27,9 +27,9 @@ Script thử lần lượt các URL ảnh đã đối chiếu trong từng mục
 
 Chạy `python scripts/update_meta.py` để nạp toàn bộ tướng trong từ điển, đọc bảng Tier Liên Quân, đối chiếu giáo án và khắc chế từ AOV Builds, lấy thống kê RoVGuide, tier Thái Lan từ RoV Meta và đọc tin Garena Việt Nam, Thái Lan, Đài Loan. Bậc C/D được gom vào B và vẫn lưu bậc gốc; khi không có hạng Tier Liên Quân, ưu tiên quy đổi từ thứ hạng tỷ lệ thắng theo đường có nguồn. Bộ lọc Thái Lan ưu tiên tier RoV Meta; hồ sơ chưa có hạng riêng và bộ lọc Đài Loan dùng bảng tham chiếu chung.
 
-Nếu có `GEMINI_API_KEY`, script dùng `gemini-3-flash-preview` theo lô 16 tướng, nghỉ hai giây giữa các lô, với `gemini-flash-latest` dự phòng khi HTTP 503. Structured Output được kiểm tra lại bằng schema ID từ từ điển trước khi nhập. `provenance` phân biệt trường có nguồn và gợi ý AI; trường không đủ căn cứ để trống. Không có phụ đề hoặc Gemini không khả dụng không ngăn lưu dữ liệu công khai.
+Nếu có `GEMINI_API_KEY`, script dùng `gemini-3-flash-preview` theo lô 16 tướng, nghỉ ít nhất 35 giây giữa các lô, với `gemini-flash-latest` dự phòng khi HTTP 503. Khi gặp HTTP 429, script tôn trọng thời gian chờ của API hoặc dừng bổ sung nếu hết hạn mức ngày. Structured Output của mẹo nâng cao và giáo án dị được kiểm tra ID và trích dẫn. Nhãn **AI tổng hợp từ nguồn** phân biệt phần tổng hợp và phần trích nguyên văn; nếu Gemini không khả dụng, dữ liệu công khai và phần AI đã lưu còn căn cứ vẫn được giữ.
 
-Trên GitHub, thêm repository secret `GEMINI_API_KEY` trong **Settings → Secrets and variables → Actions**. Workflow **Update AOV meta** chạy mỗi 3 giờ hoặc chạy thủ công từ tab **Actions**, và chỉ commit khi file meta thay đổi.
+Trên GitHub, thêm repository secret `GEMINI_API_KEY` trong **Settings → Secrets and variables → Actions**. Workflow **Update AOV meta** chạy mỗi 6 giờ hoặc chạy thủ công từ tab **Actions**, và chỉ commit khi file meta thay đổi.
 
 ## Giai đoạn 3 — Giao diện web
 

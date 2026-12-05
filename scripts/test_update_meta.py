@@ -80,25 +80,73 @@ class UpdateMetaTest(unittest.TestCase):
         self.assertIn("dao-truy-hon", {entry["id"] for entry in candidates["items"]})
         self.assertEqual(candidates["spells"], dictionary["spells"])
 
-    def test_batched_enrichment_preserves_sources_and_rejects_unknown_ids(self):
+    def test_batched_synthesis_preserves_sources_and_rejects_unknown_ids(self):
         from guide_sources import empty_hero
+        from jsonschema import ValidationError
 
-        dictionary = update_meta.read_json(update_meta.ROOT / "data/master_dictionary.json")
         hero = empty_hero("airi", "top")
         hero["tier"] = "S"
         hero["provenance"] = {"tier": "source"}
-        schema = update_meta.batch_schema([hero], dictionary)
-        row = {"hero_id": "airi", "tier": "A", "items": [], "swap": [],
-               "spells": ["toc-bien"], "hard_counters": ["invalid-id"], "matchups": [],
-               "lane_tips": ["Giữ chiêu để rút lui."], "advanced_tip": "Đợi đối thủ dùng chiêu."}
-        context = {"airi": [{"text": "Lời khuyên có căn cứ"}]}
-        lanes = {"airi": "top"}
-        self.assertEqual(update_meta.apply_enrichment([hero], {"heroes": [row]}, schema, context, lanes), set())
-        row["hard_counters"] = []
-        self.assertEqual(update_meta.apply_enrichment([hero], {"heroes": [row]}, schema, context, lanes), {"airi"})
+        hero["pro_tips"] = [{"tip": "Mẹo gốc", "evidence": self.evidence}]
+        hero["field_evidence"]["pro_tips"] = [self.evidence]
+        schema = update_meta.batch_schema([hero])
+        row = {"hero_id": "invalid-id", "tip": "Giữ chiêu để rút lui.", "refs": [1]}
+        idea = {"hero_id": "airi", "region": "TH", "idea": "Đợi đối thủ dùng chiêu.",
+                "counter": "Giữ khống chế.", "refs": [1]}
+        context = {"airi": {"sources": [{**self.evidence, "region": "VN",
+                                       "recent_at": "2026-12-01T00:00:00+00:00"}]}}
+        ideas = {}
+        with self.assertRaises(ValidationError):
+            update_meta.apply_synthesis([hero], {"tips": [row], "ideas": [idea]}, schema, context, ideas)
+        row["hero_id"] = "airi"
+        self.assertEqual(update_meta.apply_synthesis(
+            [hero], {"tips": [row], "ideas": [idea]}, schema, context, ideas), (1, True))
+        self.assertFalse(ideas)
+        idea["region"] = "VN"
+        self.assertEqual(update_meta.apply_synthesis(
+            [hero], {"tips": [row], "ideas": [idea]}, schema, context, ideas), (0, False))
         self.assertEqual((hero["tier"], hero["provenance"]["tier"]), ("S", "source"))
-        self.assertEqual(hero["provenance"]["lane_tips"], "ai")
-        self.assertEqual(hero["spells"][0]["spell_id"], "toc-bien")
+        self.assertEqual(hero["provenance"]["pro_tips"], "mixed")
+        self.assertEqual(hero["pro_tips"][0]["tip"], "Mẹo gốc")
+        self.assertEqual(hero["pro_tips"][1]["citations"], [self.evidence])
+        self.assertEqual(ideas["VN", "airi", "top"]["citations"], [self.evidence])
+
+    def test_rate_limit_uses_retry_info_and_detects_daily_quota(self):
+        def quota(*details):
+            return update_meta.errors.ClientError(429, {"error": {"details": list(details)}})
+
+        self.assertEqual(update_meta.rate_limit(quota()), 35)
+        self.assertEqual(update_meta.rate_limit(quota(
+            {"@type": "type.googleapis.com/google.rpc.RetryInfo", "retryDelay": "41.5s"})), 42)
+        self.assertIsNone(update_meta.rate_limit(quota({
+            "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+            "violations": [{"quotaId": "GenerateRequestsPerDayPerProjectPerModel-FreeTier"}],
+        })))
+
+    @patch.object(update_meta, "sleep")
+    @patch.object(update_meta, "generate_with_fallback")
+    @patch.object(update_meta.genai, "Client")
+    @patch.object(update_meta, "BATCH_SIZE", 1)
+    def test_enrichment_retries_invalid_json_and_paces_batches(self, client, generate, pause):
+        from datetime import datetime, timezone
+        from guide_sources import empty_hero
+
+        heroes = [empty_hero("airi", "top"), empty_hero("aja", "support")]
+        dictionary = {"heroes": [{"id": hero, "name_vi": name} for hero, name in
+                                 (("airi", "Airi"), ("aja", "Aja"))]}
+        sources = [{"kind": "guide", "region": "VN", "url": f"https://example.com/{hero}",
+                    "content": "Giữ kĩ năng cho giao tranh."} for hero in ("airi", "aja")]
+        for hero in heroes:
+            hero["provenance"] = {}
+        generate.side_effect = [
+            (update_meta.MODEL, Mock(text='{"tips":[', candidates=[Mock(finish_reason="MAX_TOKENS")])),
+            (update_meta.MODEL, Mock(text='{"tips":[{"hero_id":"airi","tip":"Giữ chiêu","refs":[1]}],"ideas":[]}')),
+            (update_meta.MODEL, Mock(text='{"tips":[{"hero_id":"aja","tip":"Giữ chiêu","refs":[1]}],"ideas":[]}')),
+        ]
+        self.assertEqual(update_meta.enrich_roster(
+            "test", heroes, dictionary, sources, datetime.now(timezone.utc)), ([update_meta.MODEL], []))
+        self.assertEqual([call.args for call in pause.call_args_list], [(35,), (35,)])
+        self.assertEqual([len(hero["pro_tips"]) for hero in heroes], [1, 1])
 
     def test_region_catalog_links_are_not_independent_rankings(self):
         dictionary = update_meta.read_json(update_meta.ROOT / "data/master_dictionary.json")

@@ -44,10 +44,11 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=DY55RGvXB5M",
-      "title": "เอาไม่ลง! 🧡FPL VIT ยังท็อปฟอร์ม โชว์สเต็ป Zanis ดักพุ่มทุบเก็บภายในพริบตา!🔥 #RoV #Shorts",
-      "published_at": "2026-12-05T15:03:23+00:00",
-      "status": "transcript"
+      "url": "https://www.youtube.com/watch?v=UWp1VMEzRk4",
+      "title": "เมต้าที่อาจจะทำให้ใครบางคนเป็นแพนิค🏄 #RoV #Shorts",
+      "published_at": "2026-12-05T15:27:43+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "TH",
@@ -59059,5 +59060,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-05T15:24:09+00:00"
+  "updated_at": "2026-12-05T15:34:26+00:00"
 }
