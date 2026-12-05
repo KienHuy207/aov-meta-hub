@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "model": "gemini-3-flash-preview",
+  "sources": [
+    {
+      "region": "VN",
+      "kind": "youtube",
+      "name": "Đấu Trường Danh Vọng",
+      "url": "https://www.youtube.com/watch?v=iBmIDISbOns",
+      "title": "Ngạo nghễ FPL!!! Bầy Ong đả bại BRU và thẳng tiến nhánh 2-0 🔥",
+      "published_at": "2026-12-05T14:22:11+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
+    },
+    {
+      "region": "VN",
+      "kind": "youtube",
+      "name": "Lai Bâng",
+      "url": "https://www.youtube.com/watch?v=bk-qq8I7_84",
+      "title": "LIVE: 10h Giao Lưu với Team Trần Bình Siêu Sao Đại Chiến.",
+      "published_at": "2026-12-05T14:27:41+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
+    },
+    {
+      "region": "VN",
+      "kind": "youtube",
+      "name": "ADC",
+      "url": "https://www.youtube.com/watch?v=N6TjzfUiQPE",
+      "title": "🔴ADC REACTION: FPL vs BRU | SWISS STAGE | AIC 2026 | CỔ VŨ ĐỘI TUYỂN AOG",
+      "published_at": "2026-12-05T14:29:05+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
+    },
+    {
+      "region": "VN",
+      "kind": "news",
+      "url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-26-11-2026/",
+      "status": "article",
+      "title": "ĐIỀU CHỈNH GIỮA MÙA PB VẾT NỨT THỜI KHÔNG – 26.11.2026",
+      "published_at": "Wed, 25 Nov 2026 07:52:58 +0000"
+    },
+    {
+      "region": "TH",
+      "kind": "youtube",
+      "name": "Garena RoV Thailand",
+      "url": "https://www.youtube.com/watch?v=q0gxku5DYcY",
+      "title": "ดูจบมีหยิบตาม! 🔴ANK LiTing โชว์สเต็ป Violet ป่า แบบทีมแชมป์ GCS! #RoV #Shorts",
+      "published_at": "2026-12-05T12:43:58+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
+    },
+    {
+      "region": "TH",
+      "kind": "youtube",
+      "name": "Erez",
+      "url": "https://www.youtube.com/watch?v=odD2trFUZpc",
+      "title": "rov คนอื่นหลับผมเก็บดาวกลับ100",
+      "published_at": "2026-11-30T16:33:13+00:00",
+      "status": "metadata_only",
+      "error": "YtDlpFailed"
+    },
+    {
+      "region": "TH",
+      "kind": "news",
+      "url": "https://www.rov.in.th/patch-notes/hotfix261126",
+      "status": "article",
+      "title": "อัปเดต Hotfix 26 พ.ย. 2026"
+    },
+    {
+      "region": "TW",
+      "kind": "youtube",
+      "name": "Garena 傳說對決",
+      "url": "https://www.youtube.com/watch?v=hQJLau2Ds1k",
+      "title": "AIC 2026 瑞士輪W1D4－2026/12/06《Garena 傳說對決》",
+      "published_at": "2026-12-05T14:02:07+00:00",
+      "status": "metadata_only",
+      "error": "YtDlpFailed"
+    },
+    {
+      "region": "TW",
+      "kind": "youtube",
+      "name": "Neil",
+      "url": "https://www.youtube.com/watch?v=LOgRCyrNdHc",
+      "title": "「Neil」｜好久不見來開一下聊天台~｜ROV.AOV 傳說對決 Liên Quân",
+      "published_at": "2025-08-04T13:04:02+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
+    },
+    {
+      "region": "TW",
+      "kind": "youtube",
+      "name": "Hanzo",
+      "url": "https://www.youtube.com/watch?v=dt_05KTZM_A",
+      "title": "8/27 剛團練完 聽說新版達爾西超強",
+      "published_at": "2026-08-27T16:40:09+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
+    },
+    {
+      "region": "TW",
+      "kind": "news",
+      "url": "https://moba.garena.tw/news/show/5793",
+      "status": "article",
+      "title": "11 / 26（四）伺服器不停機更新公告"
+    }
+  ],
+  "heroes": []
+}

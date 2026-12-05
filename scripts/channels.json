@@ -1,0 +1,32 @@
+{
+  "VN": {
+    "youtube": [
+      {"name": "Đấu Trường Danh Vọng", "channel_id": "UCpnQwjzvDm1MOMtZV2zkVpA", "channel_url": "https://www.youtube.com/channel/UCpnQwjzvDm1MOMtZV2zkVpA"},
+      {"name": "Lai Bâng", "channel_id": "UCwrzeq94NPsz1EHap9r_9NA", "channel_url": "https://www.youtube.com/@laibang2001"},
+      {"name": "ADC", "channel_id": "UC1EOVZPr8neE-05eqKR_K-Q", "channel_url": "https://www.youtube.com/@adcgaming99"}
+    ],
+    "news": {
+      "url": "https://lienquan.garena.vn/category/cap-nhat/",
+      "feed_url": "https://lienquan.garena.vn/category/cap-nhat/feed/"
+    }
+  },
+  "TH": {
+    "youtube": [
+      {"name": "Garena RoV Thailand", "channel_id": "UCy19QXxbCHh8qVVCbuGk-ig", "channel_url": "https://www.youtube.com/@garenarovthai"},
+      {"name": "Erez", "channel_id": "UCWu-810VZMA7yHif_kPtxag", "channel_url": "https://www.youtube.com/@erez6368"}
+    ],
+    "news": {
+      "url": "https://www.rov.in.th/patch-notes"
+    }
+  },
+  "TW": {
+    "youtube": [
+      {"name": "Garena 傳說對決", "channel_id": "UCeMjhoCCvujpObnt6yeZeNg", "channel_url": "https://www.youtube.com/@garenaaovtw"},
+      {"name": "Neil", "channel_id": "UCIX4bPYdxUXisvgwA-exurg", "channel_url": "https://www.youtube.com/@neil5065"},
+      {"name": "Hanzo", "channel_id": "UCC8qQ29h6CZ_XaKzSw6STVA", "channel_url": "https://www.youtube.com/channel/UCC8qQ29h6CZ_XaKzSw6STVA"}
+    ],
+    "news": {
+      "url": "https://moba.garena.tw/news/System"
+    }
+  }
+}

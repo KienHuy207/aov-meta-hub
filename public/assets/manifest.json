@@ -1265,8 +1265,8 @@
     "placeholder": false
   },
   {
-    "path": "spells/chuyen-sinh.png",
-    "source_url": null,
-    "placeholder": true
+    "path": "spells/dich-chuyen.png",
+    "source_url": "https://lienquan.garena.vn/wp-content/uploads/2026/09/unnamed.png",
+    "placeholder": false
   }
 ]

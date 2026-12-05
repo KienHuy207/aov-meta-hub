@@ -66,14 +66,6 @@
         "fields": [
           "name_zh_tw"
         ]
-      },
-      {
-        "group": "spells",
-        "id": "chuyen-sinh",
-        "fields": [
-          "name_th",
-          "name_zh_tw"
-        ]
       }
     ]
   },
@@ -5247,20 +5239,19 @@
       ]
     },
     {
-      "id": "chuyen-sinh",
-      "name_vi": "Chuyển sinh",
-      "name_th": null,
-      "name_zh_tw": null,
-      "status": "not_verified_as_spell",
-      "unverified_fields": [
-        "name_th",
-        "name_zh_tw"
-      ],
+      "id": "dich-chuyen",
+      "name_vi": "Dịch chuyển",
+      "name_th": "Teleport",
+      "name_zh_tw": "傳送",
+      "status": "verified_spell",
       "sources": {
-        "name_vi": "https://lienquan.garena.vn/hoc-vien/phu-hieu/"
+        "name_vi": "https://lienquan.garena.vn/chi-tiet-ban-cap-nhat-vet-nut-thoi-khong-29-09-2026/",
+        "name_th": "https://www.rov.in.th/patch-notes/beta55",
+        "name_zh_tw": "https://moba.garena.tw/news/show/5716"
       },
-      "notes_vi": "Garena VN ghi nhận tên này là phù hiệu, không phải phép bổ trợ. Giữ ID theo đặc tả; không dùng làm phép đang hoạt động.",
-      "icon_urls": []
+      "icon_urls": [
+        "https://lienquan.garena.vn/wp-content/uploads/2026/09/unnamed.png"
+      ]
     }
   ]
 }

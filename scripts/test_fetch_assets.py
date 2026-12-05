@@ -43,7 +43,7 @@ class AssetTests(unittest.TestCase):
         dictionary = json.loads(path.read_text(encoding="utf-8"))
         self.assertEqual({spell["id"] for spell in dictionary["spells"]}, {
             "toc-bien", "boc-pha", "thanh-tay", "trung-tri", "cap-cuu", "gam-thet",
-            "suy-nhuoc", "toc-hanh", "ngat-ngu", "chuyen-sinh",
+            "suy-nhuoc", "toc-hanh", "ngat-ngu", "dich-chuyen",
         })
         for group, ids in {
             "anti-heal": {"dao-truy-hon", "sach-truy-hon"},
