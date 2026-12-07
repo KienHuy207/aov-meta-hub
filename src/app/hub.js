@@ -1,15 +1,19 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowDownRight, Crosshair, Flame, Layers3, NotebookPen, Shield, Sparkles, Swords, Timer, Trophy, Waves, Zap } from "lucide-react";
+import { ArrowDownRight, Crosshair, Flame, Layers3, NotebookPen, Shield, Sparkles, Swords, Timer, Trophy, Waves, Zap, Users } from "lucide-react";
 import { Asset, AiBadge, Empty, Matchup, HeroDialog, Notes, Trends, LANE, REGION, rowKey } from "./panels";
 import Esports from "./esports";
+import { TeamBuilder } from "./team-builder";
+import { AiTools } from "./ai-tools";
+
 import { compareMetric, ESPORTS_EMPTY, HotBadge, METRICS, percent, rankMetrics, StatBars, StatSort } from "./esports-metrics";
 
 const LANE_ICONS = { top: Shield, jungle: Swords, mid: Sparkles, adc: Crosshair, support: Waves };
 const TIERS = ["S+", "S", "A", "B"];
 const TABS = [
   ["tiers", "Bảng tier & Meta", Layers3],
+  ["builder", "Team Builder & AI Coach", Users],
   ["trending", "Giáo án dị", Flame],
   ["esports", "Số liệu Giải đấu (Esports Analytics)", Trophy],
   ["notes", "Ghi chú đội", NotebookPen],
@@ -144,6 +148,7 @@ export default function Hub({ catalog, heroes, trending, updatedAt, tournaments 
           {patchOnly.length > 0 && lane === "all" && tier === "all" && <div className="patch-strip"><span><Timer size={16} /> Có ghi chú cân bằng, chưa xếp hạng</span>{patchOnly.map((hero) => <button key={rowKey(hero)} type="button" onClick={() => setSelected(hero)}>{catalog.heroes[hero.hero_id]}</button>)}</div>}
         </section>}
         {tab === "trending" && <Trends rows={trending} region={region} catalog={catalog} />}
+        {tab === "builder" && <><TeamBuilder rows={ranked} catalog={catalog} /><AiTools /></>}
         {tab === "esports" && <Esports heroes={rows} tournaments={tournaments} catalog={catalog} onSelect={setSelected} />}
         {tab === "notes" && <Notes catalog={catalog} rows={ranked} />}
         <footer className="footer"><span><Swords size={15} /> AOV META HUB</span><span>Dữ liệu cộng đồng · Không phải trang chính thức của Garena</span></footer>
