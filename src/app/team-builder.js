@@ -21,9 +21,10 @@ function normalizeText(str = "") {
 function SlotPicker({ lane, rows, selectedId, onSelect, catalog }) {
   const [query, setQuery] = useState("");
   const [open, setOpen] = useState(false);
-  const current = rows.find((r) => r.hero_id === selectedId);
-  const laneHeroes = rows.filter((r) => r.lane === lane);
-  const pool = laneHeroes.length ? laneHeroes : rows;
+  const uniqueHeroes = Array.from(new Map(rows.map((r) => [r.hero_id, r])).values());
+  const filtered = uniqueHeroes
+    .filter((r) => !query.trim() || normalizeText(catalog.heroes[r.hero_id] || "").includes(normalizeText(query)))
+    .sort((a, b) => (a.lane === lane ? -1 : b.lane === lane ? 1 : 0));
   const filtered = pool.filter((r) => !query.trim() || normalizeText(catalog.heroes[r.hero_id] || "").includes(normalizeText(query)));
 
   return (
