@@ -47,9 +47,9 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=NfN6l82hxw4",
-      "title": "ทุบไม่พัก! ♾️BMG XCaiii งัด Biron เปิดไฟต์ไล่ซัด SLX รุมยังไงก็เอาไม่ลง!🔥 #RoV #shorts",
-      "published_at": "2026-12-06T15:04:03+00:00",
+      "url": "https://www.youtube.com/watch?v=_fai5FY7EHE",
+      "title": "ไทยอย่ายอมแพ้! เติมพลังให้นักแข่ง RoV ไทย ด้วย AIC 2026 Valor Pass",
+      "published_at": "2026-12-07T04:01:29+00:00",
       "status": "metadata_only",
       "error": "YouTubeBlockedOrRateLimited"
     },
@@ -98,7 +98,7 @@
       "title": "8/27 剛團練完 聽說新版達爾西超強",
       "published_at": "2026-08-27T16:40:09+00:00",
       "status": "metadata_only",
-      "error": "YtDlpFailed"
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "TW",
@@ -4500,10 +4500,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "airi",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-kien-cuong",
+              "dao-truy-hon",
+              "phuc-hop-kiem",
+              "nanh-fenrir",
+              "liem-doat-menh",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "49.92%",
+            "pick_rate": "3.85%",
+            "ban_rate": "0.10%",
+            "presence_rate": "0.10%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -9645,10 +9677,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "astrid",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "kiem-truy-hon",
+              "giay-kien-cuong",
+              "thuong-longinus",
+              "phuc-hop-kiem",
+              "nanh-fenrir",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "54.78%",
+            "pick_rate": "11.07%",
+            "ban_rate": "5.72%",
+            "presence_rate": "5.72%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -10391,10 +10455,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "aya",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "liet-hoa-hoi-huyet",
+              "sach-truy-hon",
+              "truong-bang",
+              "mat-na-berith",
+              "truong-hon-mang",
+              "sach-thanh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "48.47%",
+            "pick_rate": "9.26%",
+            "ban_rate": "52.21%",
+            "presence_rate": "52.21%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -11804,10 +11900,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "bijan",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-kien-cuong",
+              "thuong-xuyen-pha",
+              "phuc-hop-kiem",
+              "thuong-longinus",
+              "nanh-fenrir",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "51.31%",
+            "pick_rate": "8.67%",
+            "ban_rate": "1.98%",
+            "presence_rate": "1.98%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -12354,10 +12482,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "billow",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "kiem-truy-hon",
+              "giay-thuat-si",
+              "thuong-xuyen-pha",
+              "thuong-khung-kiem",
+              "nanh-fenrir",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "49.73%",
+            "pick_rate": "16.45%",
+            "ban_rate": "47.80%",
+            "presence_rate": "47.80%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -14067,10 +14227,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "bonnie",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-thuat-si",
+              "mat-na-berith",
+              "vuong-mien-hecate",
+              "truong-hon-mang",
+              "qua-cau-bang-suong",
+              "sach-thanh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "48.88%",
+            "pick_rate": "3.23%",
+            "ban_rate": "0.17%",
+            "presence_rate": "0.17%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -14128,7 +14320,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Ưu tiên lên Cung Bão Tố để lấy hiệu ứng Trừng Trị làm chậm 30% tốc chạy. Khi dọn rừng, hãy đánh thường từ xa để tích 5 tầng nội tại trước khi áp sát dùng chiêu 2.",
+          "tip": "Ưu tiên lên Cung Bão Tố để lấy hiệu ứng Trừng Trị làm chậm 30% tốc chạy. Tích đủ 5 tầng nội tại Thần lực ánh sáng bằng đòn đánh xa và chiêu 1 trước khi áp sát dồn sát thương.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -14903,10 +15095,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "butterfly",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "kiem-truy-hon",
+              "giay-kien-cuong",
+              "thuong-xuyen-pha",
+              "phuc-hop-kiem",
+              "nanh-fenrir",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "50.75%",
+            "pick_rate": "12.62%",
+            "ban_rate": "11.02%",
+            "presence_rate": "11.02%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -15511,10 +15735,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "capheny",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-kien-cuong",
+              "thanh-kiem",
+              "vuot-hung-tan",
+              "cung-ta-ma",
+              "diet-than-cung",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "49.02%",
+            "pick_rate": "8.76%",
+            "ban_rate": "0.16%",
+            "presence_rate": "0.16%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -19740,10 +19996,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "dyadia",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "dai-dia-mo-troi",
+              "giay-thuat-si",
+              "khien-huyen-thoai",
+              "giap-gaia",
+              "truong-bang",
+              "sach-truy-hon"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "53.02%",
+            "pick_rate": "6.93%",
+            "ban_rate": "15.95%",
+            "presence_rate": "15.95%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -20328,10 +20616,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "edras",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-ho-ve",
+              "thuong-longinus",
+              "thuong-khung-kiem",
+              "kiem-muramasa",
+              "huan-chuong-troy",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "50.27%",
+            "pick_rate": "16.87%",
+            "ban_rate": "13.39%",
+            "presence_rate": "13.39%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -20948,10 +21268,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "elandorr",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "cung-bao-to",
+              "giay-du-muc",
+              "kiem-fafnir",
+              "thanh-kiem",
+              "diet-than-cung",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "50.25%",
+            "pick_rate": "12.75%",
+            "ban_rate": "11.47%",
+            "presence_rate": "11.47%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -22734,10 +23086,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "erin",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-phu-thuy",
+              "thanh-kiem",
+              "song-dao-bao-tap",
+              "nanh-fenrir",
+              "diet-than-cung",
+              "qua-cau-bang-suong"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "49.92%",
+            "pick_rate": "4.82%",
+            "ban_rate": "0.18%",
+            "presence_rate": "0.18%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -25292,10 +25676,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "florentino",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-ho-ve",
+              "gang-bach-kim",
+              "thuong-khung-kiem",
+              "giap-gaia",
+              "khien-that-truyen",
+              "nanh-fenrir"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 24,
+            "wins": 14,
+            "picks": 24,
+            "bans": 28,
+            "total_games": 60,
+            "win_rate": "48.37%",
+            "pick_rate": "17.62%",
+            "ban_rate": "33.57%",
+            "presence_rate": "33.57%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -25743,10 +26159,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "flowborn-archer",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-thuat-si",
+              "thanh-kiem",
+              "song-dao-bao-tap",
+              "diet-than-cung",
+              "kiem-fafnir",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "51.76%",
+            "pick_rate": "19.38%",
+            "ban_rate": "43.08%",
+            "presence_rate": "43.08%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -28016,10 +28464,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "hayate",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-du-muc",
+              "guom-sam-set",
+              "kiem-fafnir",
+              "chuy-bang-suong",
+              "thanh-kiem",
+              "thuong-khung-kiem"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 24,
+            "wins": 14,
+            "picks": 24,
+            "bans": 28,
+            "total_games": 60,
+            "win_rate": "49.02%",
+            "pick_rate": "29.91%",
+            "ban_rate": "11.26%",
+            "presence_rate": "11.26%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -29253,10 +29733,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "iggy",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-phu-thuy",
+              "mat-na-berith",
+              "truong-bung-no",
+              "mat-na-ma-quai",
+              "vuong-mien-hecate",
+              "qua-cau-bang-suong"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "48.69%",
+            "pick_rate": "4.82%",
+            "ban_rate": "0.20%",
+            "presence_rate": "0.20%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -32577,10 +33089,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "keera",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "guom-loki",
+              "giay-phu-thuy",
+              "thap-tu-kiem",
+              "vuong-mien-hecate",
+              "truong-hon-mang",
+              "qua-cau-bang-suong"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 24,
+            "wins": 14,
+            "picks": 24,
+            "bans": 28,
+            "total_games": 60,
+            "win_rate": "46.79%",
+            "pick_rate": "5.64%",
+            "ban_rate": "0.71%",
+            "presence_rate": "0.71%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -34251,10 +34795,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "krixi",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-phu-thuy",
+              "truong-bung-no",
+              "truong-hon-mang",
+              "vuong-mien-hecate",
+              "qua-cau-bang-suong",
+              "sach-thanh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "47.72%",
+            "pick_rate": "14.93%",
+            "ban_rate": "0.68%",
+            "presence_rate": "0.68%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -36450,10 +37026,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "liliana",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-phu-thuy",
+              "truong-bung-no",
+              "guom-tan-the",
+              "vuong-mien-hecate",
+              "xuyen-tam-lenh",
+              "qua-cau-bang-suong"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "49.12%",
+            "pick_rate": "13.57%",
+            "ban_rate": "0.74%",
+            "presence_rate": "0.74%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -37390,10 +37998,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "lorion",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-kien-cuong",
+              "mat-na-berith",
+              "bang-nhan-skadi",
+              "guom-hien-triet",
+              "quyen-truong-rhea",
+              "qua-cau-bang-suong"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 24,
+            "wins": 14,
+            "picks": 24,
+            "bans": 28,
+            "total_games": 60,
+            "win_rate": "49.68%",
+            "pick_rate": "3.49%",
+            "ban_rate": "0.38%",
+            "presence_rate": "0.38%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -39516,10 +40156,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "marja",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-du-muc",
+              "thap-tu-kiem",
+              "guom-tan-the",
+              "truong-hon-mang",
+              "sach-thanh",
+              "qua-cau-bang-suong"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "52.18%",
+            "pick_rate": "11.18%",
+            "ban_rate": "16.98%",
+            "presence_rate": "16.98%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -42693,10 +43365,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "nakroth",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "kiem-truy-hon",
+              "giay-kien-cuong",
+              "thuong-longinus",
+              "phuc-hop-kiem",
+              "thanh-kiem",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "50.19%",
+            "pick_rate": "21.99%",
+            "ban_rate": "15.94%",
+            "presence_rate": "15.94%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -44141,10 +44845,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "omega",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "dai-dia-hoi-huyet",
+              "giay-kien-cuong",
+              "khien-that-truyen",
+              "huan-chuong-troy",
+              "ao-choang-than-ra",
+              "phu-chu-truong-sinh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "53.19%",
+            "pick_rate": "2.38%",
+            "ban_rate": "0.13%",
+            "presence_rate": "0.13%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -45672,10 +46408,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "paine",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "guom-loki",
+              "giay-phu-thuy",
+              "thap-tu-kiem",
+              "sach-thanh",
+              "vuong-mien-hecate",
+              "truong-hon-mang"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "47.00%",
+            "pick_rate": "4.51%",
+            "ban_rate": "1.24%",
+            "presence_rate": "1.24%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -52549,10 +53317,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "stuart",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-du-muc",
+              "phuc-hop-kiem",
+              "kiem-fafnir",
+              "nanh-fenrir",
+              "diet-than-cung",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "48.74%",
+            "pick_rate": "10.30%",
+            "ban_rate": "3.84%",
+            "presence_rate": "3.84%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -54513,10 +55313,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "teemee",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "dai-dia-mo-troi",
+              "giay-kien-cuong",
+              "khien-huyen-thoai",
+              "huan-chuong-troy",
+              "khien-that-truyen",
+              "phu-chu-truong-sinh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 24,
+            "wins": 14,
+            "picks": 24,
+            "bans": 28,
+            "total_games": 60,
+            "win_rate": "51.52%",
+            "pick_rate": "2.53%",
+            "ban_rate": "4.87%",
+            "presence_rate": "4.87%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -55623,10 +56455,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "thane",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "dai-dia-mo-troi",
+              "giay-kien-cuong",
+              "khien-that-truyen",
+              "huan-chuong-troy",
+              "giap-thong-kho",
+              "nham-thuan"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 24,
+            "wins": 14,
+            "picks": 24,
+            "bans": 28,
+            "total_games": 60,
+            "win_rate": "50.37%",
+            "pick_rate": "4.52%",
+            "ban_rate": "0.21%",
+            "presence_rate": "0.21%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -60182,10 +61046,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "violet",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-kien-cuong",
+              "thanh-kiem",
+              "phuc-hop-kiem",
+              "kiem-muramasa",
+              "nanh-fenrir",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "49.80%",
+            "pick_rate": "25.90%",
+            "ban_rate": "0.47%",
+            "presence_rate": "0.47%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -61661,10 +62557,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "wonder-woman",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "kiem-truy-hon",
+              "giay-kien-cuong",
+              "thuong-longinus",
+              "phuc-hop-kiem",
+              "nanh-fenrir",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "47.67%",
+            "pick_rate": "0.51%",
+            "ban_rate": "0.10%",
+            "presence_rate": "0.10%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -62406,10 +63334,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "yan",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "riu-leviathan",
+              "giay-kien-cuong",
+              "thuong-longinus",
+              "phuc-hop-kiem",
+              "nanh-fenrir",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "48.43%",
+            "pick_rate": "2.77%",
+            "ban_rate": "0.15%",
+            "presence_rate": "0.15%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -63297,10 +64257,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "yena",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-kien-cuong",
+              "thuong-longinus",
+              "thuong-khung-kiem",
+              "huan-chuong-troy",
+              "nanh-fenrir",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "48.81%",
+            "pick_rate": "6.87%",
+            "ban_rate": "0.18%",
+            "presence_rate": "0.18%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -64311,10 +65303,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "yue",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-thuat-si",
+              "mat-na-berith",
+              "truong-bung-no",
+              "vuong-mien-hecate",
+              "truong-hon-mang",
+              "qua-cau-bang-suong"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "49.33%",
+            "pick_rate": "14.01%",
+            "ban_rate": "61.12%",
+            "presence_rate": "61.12%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -65056,10 +66080,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "zata",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-thuat-si",
+              "ngoc-dai-phap-su",
+              "vuong-mien-hecate",
+              "truong-bung-no",
+              "ma-phap-truong-bao",
+              "sach-thanh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "51.92%",
+            "pick_rate": "8.92%",
+            "ban_rate": "45.22%",
+            "presence_rate": "45.22%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -66402,10 +67458,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "zip",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "dai-dia-than-toc",
+              "giay-kien-cuong",
+              "khien-that-truyen",
+              "huan-chuong-troy",
+              "nham-thuan",
+              "phu-chu-truong-sinh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "50.66%",
+            "pick_rate": "3.72%",
+            "ban_rate": "4.62%",
+            "presence_rate": "4.62%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -67096,12 +68184,12 @@
       "published_at": "2026-12-02T21:58:03+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tận dụng sửa lỗi bản 26/11 giúp chiêu 1 Phượng cửu thiên và lướt ván Slime hoạt động ổn định hơn để tối ưu hóa chuỗi combo hạ gục mục tiêu nhanh chóng.",
-      "counter": "Sử dụng Triệu Vân với nội tại Long tướng giải khống chế hoặc Long kích gây sát thương chuẩn và choáng để ngắt nhịp tấn công của Butterfly.",
+      "idea": "Tận dụng sát thương ổn định đầu game để ăn mục tiêu lớn sớm, tạo tiền đề lăn cầu tuyết khi đạt cấp 4 tại đường rồng.",
+      "counter": "Sử dụng Triệu Vân với chiêu cuối gây sát thương chuẩn và choáng, đồng thời dùng các chiêu thức để giải hiệu ứng làm chậm.",
       "citations": [
         {
-          "source_url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-26-11-2026/",
-          "quote": "Butterfly – Phượng cửu thiên khi dùng Chiêu 1 không trúng mục tiêu thì không có âm thanh phượng hoàng đồng thời tiếng phượng gáy của tất cả các chiêu không rõ ràng. Sửa lỗi thỉnh thoảng bị giật, game đứng hình vài giây khi va vào Quái rừng trong lúc Lướt ván Slime đồng thời hồi chiêu lướt ván bị làm mới bất thường Sửa lỗi thông báo không biến mất sau khi đợt lính cuối cùn"
+          "source_url": "https://aov-builds.com/tuong/butterfly/",
+          "quote": "Bắt đầu vào trận đấu, hãy xem xét tướng địch phía nào dễ gank nhất để kết thúc vòng rừng tại hướng đó ví dụ bạn thấy xạ thủ team địch không có chiêu chạy trốn thì hãy bắt đầu vòng rừng ở đường Tà Thần Caesar và kết thúc ở đường Rồng, khi đó Butterfly đã đạt cấp độ 4 và bạn sẽ xuống gank xạ thủ team địch. Giai đoạn này Butterfly cũng đã có lượng dame khá ổn nên nếu có khoảng trống hãy ăn các mục tiêu lớn sớm để giành lợi thế. Cách chơi B"
         },
         {
           "source_url": "https://aov-builds.com/khac-che/butterfly/",
@@ -67131,5 +68219,5 @@
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-07T03:34:01+00:00"
+  "updated_at": "2026-12-07T04:35:37+00:00"
 }
