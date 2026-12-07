@@ -10,7 +10,7 @@ from bs4 import BeautifulSoup
 
 TIER = "https://tierlq.com"
 AOV = "https://aov-builds.com"
-TH_TIER = "https://rovmeta.com/tier-list"
+TH_TIER = "https://rovmeta.com"
 AOV_SLUGS = {"flowborn-archer": "flowborn", "flowborn-mage": "flowborn-phep"}
 LANES = {
     "top": ("ta-than", "top", r"top|tà thần|caesar"),
@@ -51,7 +51,7 @@ def page(url, region, fetch, selector="main"):
         source.update(status="article", title=words(soup.select_one("h1")), content=words(content))
         for script in soup.select('script[type="application/ld+json"]'):
             if match := re.search(r'"dateModified"\s*:\s*"([^"]+)"', script.get_text()):
-                source["modified_at"] = match[1]
+                source["modified_at"] = match.group(1)
                 break
         return content, source
     except (requests.RequestException, ValueError) as exc:
@@ -65,7 +65,7 @@ def ref(source, quote):
 def cite(hero, field, source, quote):
     if quote:
         evidence = ref(source, quote)
-        group = hero["field_evidence"].setdefault(field, [])
+        group = hero["field_evidence"].setdefault(field, list())
         if evidence not in group:
             group.append(evidence)
         if evidence not in hero["evidence"]:
@@ -73,19 +73,17 @@ def cite(hero, field, source, quote):
 
 
 def linked_ids(node, selector, names):
-    result = []
+    result = list()
     for link in node.select(selector):
         slug = urlsplit(link.get("href", "")).path.rstrip("/").split("/")[-1]
         result.append(names.get(canonical(slug)) or names.get(canonical(words(link))))
     return result
-
-
 def ranking(lane, names, fetch):
     slug, suffix, _ = LANES[lane]
     index, source = page(f"{TIER}/duong/{slug}/", "VN", fetch)
     if index is None:
-        return [], source
-    rows = []
+        return list(), source
+    rows = list()
     for link in index.select('main a[href^="/tuong/"]') or index.select('a[href^="/tuong/"]'):
         path = urlsplit(link["href"]).path
         match = re.fullmatch(r"/tuong/([\w-]+)-" + suffix + r"/", path)
@@ -93,19 +91,25 @@ def ranking(lane, names, fetch):
         rank = re.search(r"hạng (\d+)/", quote)
         if not match or not rank:
             continue
-        hero_id = names.get(canonical(match[1])) or names.get(canonical(words(link)))
+        hero_id = names.get(canonical(match.group(1))) or names.get(canonical(words(link)))
         if hero_id and hero_id not in {entry[0] for entry in rows}:
-            rows.append((hero_id, int(rank[1]), urljoin(TIER, path), quote))
+            rows.append((hero_id, int(rank.group(1)), urljoin(TIER, path), quote))
     return sorted(rows, key=lambda entry: entry[1]), source
 
 
 def thai_tiers(records, fetch):
-    article, source = page(TH_TIER, "TH", fetch)
+    article, source = page(f"{TH_TIER}/tier-list", "TH", fetch)
     if article is None:
         return {}, source
-    aliases = {"flowborn": "flowborn-archer", "riktor": "richter", "lu-bu": "lu-bo",
-               "diao-chan": "dieu-thuyen", "zanis": "trieu-van", "wukong": "ngo-khong",
-               "jinnar": "jinna"}
+    aliases = {
+        "flowborn": "flowborn-archer",
+        "riktor": "richter",
+        "lu-bu": "lu-bo",
+        "diao-chan": "dieu-thuyen",
+        "zanis": "trieu-van",
+        "wukong": "ngo-khong",
+        "jinnar": "jinna",
+    }
     names = {record["id"].replace("-", ""): record["id"] for record in records}
     tiers = {}
     for label in article.select("span.font-display.font-black"):
@@ -119,17 +123,28 @@ def thai_tiers(records, fetch):
         for link in label.parent.parent.select('a[href^="/heroes/"]'):
             slug = link["href"].rstrip("/").split("/")[-1]
             if hero_id := aliases.get(slug) or names.get(slug.replace("-", "")):
-                tiers[hero_id] = {"tier": "B" if tier == "C" else tier,
-                                  "source_tier": tier, "evidence": [ref(source, words(link)), ref(source, quote)]}
+                tiers[hero_id] = {
+                    "tier": "B" if tier == "C" else tier,
+                    "source_tier": tier,
+                    "evidence": [ref(source, words(link)), ref(source, quote)],
+                }
     return tiers, source
 
 
 def empty_hero(hero_id, lane):
     return {
-        "hero_id": hero_id, "lane": lane, "tier": None, "trending_region": [],
-        "builds": {"standard": {"items": [], "emblem": None}, "situational": []},
-        "spells": [], "matchups": {"hard_counters": [], "favorable_against": [], "lane_guides": []},
-        "lane_tips": [], "pro_tips": [], "evidence": [], "field_evidence": {},
+        "hero_id": hero_id,
+        "lane": lane,
+        "tier": None,
+        "arcana": None,
+        "trending_region": list(),
+        "builds": {"standard": {"items": list(), "emblem": None}, "situational": list()},
+        "spells": list(),
+        "matchups": {"hard_counters": list(), "favorable_against": list(), "lane_guides": list()},
+        "lane_tips": list(),
+        "pro_tips": list(),
+        "evidence": list(),
+        "field_evidence": {},
     }
 
 
@@ -137,8 +152,8 @@ def add_ranked_build(hero, article, source, items, spells):
     standard = hero["builds"]["standard"]
     badge = article.select_one("h1 span")
     if match := re.fullmatch(r"tier (S\+|S|A|B|C|D)", words(badge)):
-        hero["source_tier"] = match[1]
-        hero["tier"] = "B" if match[1] in {"C", "D"} else match[1]
+        hero["source_tier"] = match.group(1)
+        hero["tier"] = "B" if match.group(1) in {"C", "D"} else match.group(1)
         cite(hero, "tier", source, words(article.select_one("main p.lead, p.lead")) or words(badge))
     ordered = article.select_one("ol.items")
     if ordered:
@@ -155,15 +170,13 @@ def add_ranked_build(hero, article, source, items, spells):
             for spell_id in filter(None, linked_ids(paragraph, "a", spells)):
                 hero["spells"].append({"spell_id": spell_id, "playstyle": None, "when_to_pick": None})
                 cite(hero, "spells", source, quote)
-
-
 def add_aov_build(hero, article, source, items, spells):
     standard = hero["builds"]["standard"]
     block_titles = article.select(".block > h2.block__title")
     for heading in block_titles:
         title = words(heading).casefold()
         position = re.search(r"\bđi (top|tà thần|caesar|rừng|jungle|mid|giữa|ad|adc|rồng|xạ thủ|sp|support|trợ thủ)\b", title)
-        if position and not re.fullmatch(LANES[hero["lane"]][2], position[1]):
+        if position and not re.fullmatch(LANES[hero["lane"]][2], position.group(1)):
             continue
         block = heading.parent
         if title.startswith("lên đồ") and not standard["items"]:
@@ -177,6 +190,10 @@ def add_aov_build(hero, article, source, items, spells):
             if emblem := words(block.select_one(".block__content")):
                 standard["emblem"] = emblem
                 cite(hero, "builds.standard.emblem", source, emblem)
+        if title.startswith("bảng ngọc") and not hero["arcana"]:
+            if arcana := words(block.select_one(".block__content")):
+                hero["arcana"] = arcana[:280]
+                cite(hero, "arcana", source, arcana[:280])
         if title.startswith("phép phụ trợ"):
             for option in block.select(".block__options"):
                 label = words(option.select_one(".accordion__title, h3"))
@@ -202,22 +219,29 @@ def add_aov_build(hero, article, source, items, spells):
                 pair = linked_ids(card, '.aovb-note-card__items a[href*="/trang-bi/"]', items)
                 if condition and reason and len(pair) == 2 and all(pair):
                     hero["builds"]["situational"].append({
-                        "condition": condition, "replace_item": pair[0], "with_item": pair[1], "reason": reason,
+                        "condition": condition,
+                        "replace_item": pair[0],
+                        "with_item": pair[1],
+                        "reason": reason,
                     })
                     cite(hero, "builds.situational", source, words(card))
-        if title.startswith("cách chơi") and "giai đoạn đầu" in title:
-            for paragraph in block.select(".block__content p")[:3]:
-                if tip := words(paragraph):
-                    hero["lane_tips"].append(tip)
-                    cite(hero, "lane_tips", source, tip)
-        if title.startswith(("combo ", "cách dùng chiêu ")):
+        if title.startswith("cách chơi"):
+            stage = "Đầu trận: " if "đầu" in title else "Giữa trận: " if "giữa" in title else "Cuối trận: " if "cuối" in title else ""
             for paragraph in block.select(".block__content p")[:2]:
                 if tip := words(paragraph):
-                    hero["pro_tips"].append({"tip": tip, "region": source["region"],
-                                             "evidence": ref(source, tip)})
+                    formatted = f"{stage}{tip}" if stage and not tip.lower().startswith(stage.lower()) else tip
+                    if len(hero["lane_tips"]) < 6:
+                        hero["lane_tips"].append(formatted)
+                        cite(hero, "lane_tips", source, tip)
+        if title.startswith(("combo ", "cách dùng chiêu ", "mẹo chơi ")):
+            for paragraph in block.select(".block__content p")[:3]:
+                if tip := words(paragraph):
+                    hero["pro_tips"].append({
+                        "tip": tip,
+                        "region": source["region"],
+                        "evidence": ref(source, tip),
+                    })
                     cite(hero, "pro_tips", source, tip)
-
-
 def add_counters(hero, article, source, names):
     heading = next((h for h in article.select("h2") if words(h).casefold().startswith("tướng khắc chế")), None)
     if heading is not None:
@@ -226,16 +250,21 @@ def add_counters(hero, article, source, names):
             if enemy and enemy != hero["hero_id"] and enemy not in hero["matchups"]["hard_counters"]:
                 hero["matchups"]["hard_counters"].append(enemy)
                 cite(hero, "matchups.hard_counters", source, words(card))
-    lane = next((h for h in article.select("h2") if re.search(
-        r"^cách khắc chế .+ khi (đi đường|solo 1vs1)$", words(h).casefold()
-    )), None)
-    return [words(p) for p in lane.parent.select(".block__content > p")[:3] if words(p)] if lane else []
+    lane = next(
+        (
+            h
+            for h in article.select("h2")
+            if re.search(r"^cách khắc chế .+ khi (đi đường|solo 1vs1)$", words(h).casefold())
+        ),
+        None,
+    )
+    return [words(p) for p in lane.parent.select(".block__content > p")[:3] if words(p)] if lane else list()
 
 
 def regional_stats(hero, record, fetch):
     url = record["sources"].get("lane", "")
-    if not url.startswith("https://rovguide.com/th/heroes/"):
-        return []
+    if not url.startswith("https://rovguide.com"):
+        return list()
     page_body, source = page(url, "TH", fetch, ".hero-detail-ranked")
     if page_body:
         published = words(page_body.select_one(".hero-detail-cohort-ranks p span"))
@@ -245,16 +274,29 @@ def regional_stats(hero, record, fetch):
             cite(hero, "regional_stats", source, words(page_body.select_one("dl")))
             cite(hero, "regional_stats", source, published)
             if hero["tier"] is None:
-                positions = {"top": "เลนออฟเลน", "jungle": "ป่า", "mid": "เลนกลาง",
-                             "adc": "เลนมังกร", "support": "ซัพพอร์ต"}
+                positions = {
+                    "top": "เลนออฟเลน",
+                    "jungle": "ป่า",
+                    "mid": "เลนกลาง",
+                    "adc": "เลนมังกร",
+                    "support": "ซัพพอร์ต",
+                }
                 for entry in page_body.select(".hero-detail-cohort-ranks li"):
                     quote = words(entry)
-                    match = re.fullmatch(re.escape(positions[hero["lane"]]) +
-                                         r": อันดับ (\d+) จาก (\d+) ตามอัตราชนะ", quote)
-                    if match and int(match[2]) >= 10:
-                        percentile = (int(match[1]) - 1) / int(match[2])
-                        hero["tier"] = ("S+" if percentile < .05 else "S" if percentile < .15
-                                        else "A" if percentile < .40 else "B")
+                    match = re.fullmatch(
+                        re.escape(positions[hero["lane"]]) + r": อันดับ (\d+) จาก (\d+) ตามอัตราชนะ", quote
+                    )
+                    if match and int(match.group(2)) >= 10:
+                        percentile = (int(match.group(1)) - 1) / int(match.group(2))
+                        hero["tier"] = (
+                            "S+"
+                            if percentile < 0.05
+                            else "S"
+                            if percentile < 0.15
+                            else "A"
+                            if percentile < 0.40
+                            else "B"
+                        )
                         hero["tier_method"] = "th_win_rank"
                         cite(hero, "tier", source, quote)
                         cite(hero, "tier", source, published)
@@ -266,7 +308,7 @@ def load_hero(record, ranked, names, items, spells, fetch):
     hero_id = record["id"]
     lane, row, index = ranked or (record["lane"], None, None)
     hero = empty_hero(hero_id, lane)
-    sources = []
+    sources = list()
     if row:
         _, rank, url, quote = row
         hero["rank"] = rank
@@ -282,9 +324,14 @@ def load_hero(record, ranked, names, items, spells, fetch):
         host = urlsplit(url).hostname
         region = "TH" if host in {"rovguide.com", "www.rov.in.th"} else "VN"
         quote = f"{hero_id} · {lane}"
-        source = {"region": region, "kind": "dictionary", "status": "catalog",
-                  "url": f"data/master_dictionary.json#{hero_id}", "content": quote,
-                  "upstream_url": url}
+        source = {
+            "region": region,
+            "kind": "dictionary",
+            "status": "catalog",
+            "url": f"data/master_dictionary.json#{hero_id}",
+            "content": quote,
+            "upstream_url": url,
+        }
         sources.append(source)
         for field in ("hero_id", "lane"):
             cite(hero, field, source, quote)
@@ -304,7 +351,7 @@ def load_hero(record, ranked, names, items, spells, fetch):
     counters, counter_source = page(f"{AOV}/khac-che/{slug}/", "VN", fetch)
     if slug != hero_id:
         counter_source["hero_id"] = hero_id
-    advice = add_counters(hero, counters, counter_source, names) if counters is not None else []
+    advice = add_counters(hero, counters, counter_source, names) if counters is not None else list()
     return hero, sources + [guide_source], counter_source, advice
 
 
@@ -315,14 +362,19 @@ def collect_guides(dictionary, fetch):
         ranked = {}
         for lane, (rows, index) in zip(LANES, indexes):
             for row in rows:
-                ranked.setdefault(row[0], []).append((lane, row, index))
+                ranked.setdefault(row[0], list()).append((lane, row, index))
 
         def preferred(record):
-            return min(ranked.get(record["id"], ()),
-                       key=lambda entry: (entry[0] != record["lane"], entry[1][1]), default=None)
+            return min(
+                ranked.get(record["id"], ()),
+                key=lambda entry: (entry[0] != record["lane"], entry[1][1]),
+                default=None,
+            )
 
-        futures = [pool.submit(load_hero, record, preferred(record), names, items, spells, fetch)
-                   for record in dictionary["heroes"]]
+        futures = [
+            pool.submit(load_hero, record, preferred(record), names, items, spells, fetch)
+            for record in dictionary["heroes"]
+        ]
         results = [job.result() for job in futures]
     for hero, _, _, _ in results:
         for enemy, _, source, advice in results:
@@ -334,11 +386,14 @@ def collect_guides(dictionary, fetch):
                 for evidence in enemy["field_evidence"]["matchups.hard_counters"]:
                     if names.get(canonical(evidence["quote"])) == hero["hero_id"]:
                         cite(hero, "matchups.favorable_against", source, evidence["quote"])
-            if advice and (enemy_id in hero["matchups"]["hard_counters"]
-                           or enemy_id in hero["matchups"]["favorable_against"]):
+            if advice and (
+                enemy_id in hero["matchups"]["hard_counters"] or enemy_id in hero["matchups"]["favorable_against"]
+            ):
                 hero["matchups"]["lane_guides"].append({
-                    "enemy_id": enemy_id, "difficulty": None,
-                    "laning_phase": advice, "early_item_priority": [],
+                    "enemy_id": enemy_id,
+                    "difficulty": None,
+                    "laning_phase": advice,
+                    "early_item_priority": list(),
                 })
                 for tip in advice:
                     cite(hero, "matchups.lane_guides", source, tip)
