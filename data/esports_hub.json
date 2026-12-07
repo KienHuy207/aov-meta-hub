@@ -1,0 +1,336 @@
+{
+  "updated_at": "2026-12-07",
+  "disclaimer": "Đây là đội hình công bố theo mùa giải (Roster Snapshot) từ VSGG và Liquipedia. Chỉ số OVR chỉ áp dụng cho chế độ mô phỏng AOV Manager.",
+  "teams": [
+    {
+      "id": "aog_fpl", "name": "FPT Polytechnic", "short": "FPL", "region": "VN", "league": "AOG", "season": "Winter 2026",
+      "source": "VSGG (Vô địch AOG Winter 2026)", "color": "#eab308", "budget": 620,
+      "main": [
+        { "name": "VIT", "pos": "top", "ovr": 85, "pot": 89 },
+        { "name": "ThanhDuy", "pos": "jungle", "ovr": 86, "pot": 90 },
+        { "name": "Sleepy", "pos": "mid", "ovr": 85, "pot": 88 },
+        { "name": "Sindhu", "pos": "adc", "ovr": 85, "pot": 89 },
+        { "name": "TheKhang", "pos": "support", "ovr": 85, "pot": 88 }
+      ],
+      "subs": [{ "name": "Chu", "pos": "mid", "ovr": 77, "pot": 84 }],
+      "coaches": []
+    },
+    {
+      "id": "aog_bme", "name": "BOOM Esports", "short": "BME", "region": "VN", "league": "AOG", "season": "Winter 2026",
+      "source": "VSGG (Á quân AOG Winter 2026)", "color": "#ef4444", "budget": 580,
+      "main": [
+        { "name": "Emper", "pos": "top", "ovr": 82, "pot": 86 },
+        { "name": "Anne", "pos": "jungle", "ovr": 83, "pot": 87 },
+        { "name": "Failure", "pos": "mid", "ovr": 82, "pot": 86 },
+        { "name": "DucTiep", "pos": "adc", "ovr": 83, "pot": 87 },
+        { "name": "Tama", "pos": "support", "ovr": 82, "pot": 86 }
+      ],
+      "subs": [{ "name": "Seed", "pos": "adc", "ovr": 76, "pot": 83 }],
+      "coaches": [{ "name": "Davi", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "aog_sgp", "name": "Saigon Phantom", "short": "SGP", "region": "VN", "league": "AOG", "season": "Winter 2026",
+      "source": "VSGG (Hạng 3 AOG Winter 2026)", "color": "#dc2626", "budget": 660,
+      "main": [
+        { "name": "Nolan", "pos": "top", "ovr": 86, "pot": 90 },
+        { "name": "Yuu", "pos": "jungle", "ovr": 85, "pot": 89 },
+        { "name": "Fish", "pos": "mid", "ovr": 88, "pot": 91 },
+        { "name": "Shin", "pos": "adc", "ovr": 86, "pot": 90 },
+        { "name": "Khoa", "pos": "support", "ovr": 86, "pot": 90 }
+      ],
+      "subs": [{ "name": "23xJuly", "pos": "jungle", "ovr": 78, "pot": 86 }, { "name": "Soul", "pos": "top", "ovr": 78, "pot": 85 }],
+      "coaches": [{ "name": "F1", "role": "HLV" }, { "name": "Dép", "role": "HLV" }]
+    },
+    {
+      "id": "aog_fl", "name": "FPT X Flash", "short": "FL", "region": "VN", "league": "AOG", "season": "Winter 2026",
+      "source": "VSGG", "color": "#ea580c", "budget": 610,
+      "main": [
+        { "name": "HuyHoang", "pos": "top", "ovr": 83, "pot": 87 },
+        { "name": "Julius", "pos": "jungle", "ovr": 83, "pot": 87 },
+        { "name": "Maris", "pos": "mid", "ovr": 85, "pot": 89 },
+        { "name": "BeTroc", "pos": "adc", "ovr": 83, "pot": 87 },
+        { "name": "Yutan", "pos": "support", "ovr": 82, "pot": 86 }
+      ],
+      "subs": [{ "name": "HieuDuc", "pos": "adc", "ovr": 77, "pot": 84 }, { "name": "Sunny", "pos": "top", "ovr": 76, "pot": 83 }],
+      "coaches": []
+    },
+    {
+      "id": "aog_gam", "name": "GAM Esports", "short": "GAM", "region": "VN", "league": "AOG", "season": "Winter 2026",
+      "source": "VSGG", "color": "#facc15", "budget": 550,
+      "main": [
+        { "name": "Kuga", "pos": "top", "ovr": 81, "pot": 85 },
+        { "name": "Yiuling", "pos": "jungle", "ovr": 81, "pot": 85 },
+        { "name": "Aliyah", "pos": "mid", "ovr": 80, "pot": 85 },
+        { "name": "TienPhat", "pos": "adc", "ovr": 81, "pot": 85 },
+        { "name": "PhuHoang", "pos": "support", "ovr": 81, "pot": 85 }
+      ],
+      "subs": [{ "name": "Adonis", "pos": "top", "ovr": 76, "pot": 83 }, { "name": "Owen", "pos": "jungle", "ovr": 76, "pot": 83 }],
+      "coaches": []
+    },
+    {
+      "id": "aog_1s", "name": "One Star Esports", "short": "1S", "region": "VN", "league": "AOG", "season": "Winter 2026",
+      "source": "VSGG", "color": "#3b82f6", "budget": 560,
+      "main": [
+        { "name": "Libr4", "pos": "top", "ovr": 80, "pot": 85 },
+        { "name": "Stark", "pos": "jungle", "ovr": 80, "pot": 85 },
+        { "name": "Zet", "pos": "mid", "ovr": 79, "pot": 84 },
+        { "name": "Sea", "pos": "adc", "ovr": 79, "pot": 84 },
+        { "name": "Spiris", "pos": "support", "ovr": 79, "pot": 84 }
+      ],
+      "subs": [{ "name": "NamMilk", "pos": "top", "ovr": 75, "pot": 82 }],
+      "coaches": []
+    },
+    {
+      "id": "aog_box", "name": "BOX Gaming", "short": "BOX", "region": "VN", "league": "AOG", "season": "Winter 2026",
+      "source": "VSGG", "color": "#10b981", "budget": 530,
+      "main": [
+        { "name": "TriNguyen", "pos": "top", "ovr": 79, "pot": 84 },
+        { "name": "08QT", "pos": "jungle", "ovr": 80, "pot": 85 },
+        { "name": "Peak", "pos": "mid", "ovr": 78, "pot": 83 },
+        { "name": "Ciara", "pos": "adc", "ovr": 79, "pot": 84 },
+        { "name": "Mapu", "pos": "support", "ovr": 79, "pot": 84 }
+      ],
+      "subs": [{ "name": "Chip", "pos": "mid", "ovr": 75, "pot": 82 }],
+      "coaches": []
+    },
+    {
+      "id": "aog_ts", "name": "Team Secret", "short": "TS", "region": "VN", "league": "AOG", "season": "Winter 2026",
+      "source": "VSGG", "color": "#64748b", "budget": 490,
+      "main": [
+        { "name": "Dr. Acacia", "pos": "top", "ovr": 77, "pot": 83 },
+        { "name": "Dr. Kaisa", "pos": "jungle", "ovr": 78, "pot": 84 },
+        { "name": "Dr. Boka", "pos": "mid", "ovr": 78, "pot": 84 },
+        { "name": "Dr. TNhan", "pos": "adc", "ovr": 77, "pot": 83 },
+        { "name": "Dr. Tlinhhh", "pos": "support", "ovr": 77, "pot": 83 }
+      ],
+      "subs": [{ "name": "Dr. TrPhuoc", "pos": "support", "ovr": 73, "pot": 80 }, { "name": "Dr. Ducky", "pos": "jungle", "ovr": 73, "pot": 80 }],
+      "coaches": []
+    },
+    {
+      "id": "aog_rrq", "name": "Rex Regum Qeon", "short": "RRQ", "region": "VN", "league": "AOG", "season": "Winter 2026",
+      "source": "VSGG", "color": "#f97316", "budget": 480,
+      "main": [
+        { "name": "TKien", "pos": "top", "ovr": 77, "pot": 83 },
+        { "name": "Yang", "pos": "jungle", "ovr": 77, "pot": 83 },
+        { "name": "Tack4", "pos": "mid", "ovr": 78, "pot": 84 },
+        { "name": "Triet", "pos": "adc", "ovr": 77, "pot": 83 },
+        { "name": "Karl", "pos": "support", "ovr": 77, "pot": 83 }
+      ],
+      "subs": [{ "name": "LittleQ", "pos": "jungle", "ovr": 74, "pot": 81 }, { "name": "Veritas", "pos": "support", "ovr": 74, "pot": 81 }],
+      "coaches": []
+    },
+    {
+      "id": "gcs_ank", "name": "ANK Gaming", "short": "ANK", "region": "TW", "league": "GCS", "season": "Summer 2026",
+      "source": "VSGG (Vô địch GCS Summer 2026)", "color": "#f59e0b", "budget": 670,
+      "main": [
+        { "name": "WeiT", "pos": "top", "ovr": 85, "pot": 89 },
+        { "name": "LiTing", "pos": "jungle", "ovr": 86, "pot": 90 },
+        { "name": "Long", "pos": "mid", "ovr": 85, "pot": 89 },
+        { "name": "GuoGuy", "pos": "adc", "ovr": 84, "pot": 88 },
+        { "name": "Tao", "pos": "support", "ovr": 85, "pot": 89 }
+      ],
+      "subs": [{ "name": "BUU", "pos": "adc", "ovr": 80, "pot": 85 }],
+      "coaches": [{ "name": "Alan", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "gcs_dcg", "name": "Relove Deep Cross Gaming", "short": "DCG", "region": "TW", "league": "GCS", "season": "Summer 2026",
+      "source": "VSGG (Á quân GCS Summer 2026)", "color": "#3b82f6", "budget": 640,
+      "main": [
+        { "name": "Weiyu", "pos": "top", "ovr": 83, "pot": 87 },
+        { "name": "Xcen", "pos": "jungle", "ovr": 84, "pot": 88 },
+        { "name": "XinChen", "pos": "mid", "ovr": 83, "pot": 87 },
+        { "name": "YouLun", "pos": "adc", "ovr": 83, "pot": 87 },
+        { "name": "Yaooo", "pos": "support", "ovr": 83, "pot": 87 }
+      ],
+      "subs": [{ "name": "Miruki", "pos": "support", "ovr": 78, "pot": 84 }],
+      "coaches": [{ "name": "Hanzo", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "gcs_fw", "name": "Wanin Flash Wolves", "short": "FW", "region": "TW", "league": "GCS", "season": "Summer 2026",
+      "source": "VSGG", "color": "#06b6d4", "budget": 650,
+      "main": [
+        { "name": "NaiLiu", "pos": "top", "ovr": 83, "pot": 87 },
+        { "name": "Zhan", "pos": "jungle", "ovr": 83, "pot": 87 },
+        { "name": "Zhenzhe", "pos": "mid", "ovr": 82, "pot": 86 },
+        { "name": "YuXiang", "pos": "adc", "ovr": 82, "pot": 86 },
+        { "name": "WeiZ", "pos": "support", "ovr": 83, "pot": 87 }
+      ],
+      "subs": [{ "name": "Abao", "pos": "support", "ovr": 78, "pot": 84 }],
+      "coaches": [{ "name": "Linkou", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "gcs_hka", "name": "Hong Kong Attitude", "short": "HKA", "region": "TW", "league": "GCS", "season": "Summer 2026",
+      "source": "VSGG", "color": "#e11d48", "budget": 620,
+      "main": [
+        { "name": "Takeshi", "pos": "top", "ovr": 82, "pot": 86 },
+        { "name": "Dwei", "pos": "jungle", "ovr": 82, "pot": 86 },
+        { "name": "Metaverse", "pos": "mid", "ovr": 83, "pot": 87 },
+        { "name": "Weinnn", "pos": "adc", "ovr": 82, "pot": 86 },
+        { "name": "Yanpu", "pos": "support", "ovr": 81, "pot": 85 }
+      ],
+      "subs": [{ "name": "Afu", "pos": "mid", "ovr": 78, "pot": 84 }],
+      "coaches": [{ "name": "XianYo", "role": "HLV trưởng" }, { "name": "BaiYa", "role": "Trợ lý HLV" }]
+    },
+    {
+      "id": "gcs_bmg", "name": "BanMei Gaming", "short": "BMG", "region": "TW", "league": "GCS", "season": "Summer 2026",
+      "source": "VSGG", "color": "#8b5cf6", "budget": 580,
+      "main": [
+        { "name": "XCaiii", "pos": "top", "ovr": 80, "pot": 85 },
+        { "name": "Yanyan", "pos": "jungle", "ovr": 79, "pot": 84 },
+        { "name": "Leduo", "pos": "mid", "ovr": 80, "pot": 85 },
+        { "name": "Kai", "pos": "adc", "ovr": 80, "pot": 85 },
+        { "name": "Baini", "pos": "support", "ovr": 79, "pot": 84 }
+      ],
+      "subs": [{ "name": "Neil", "pos": "mid", "ovr": 76, "pot": 82 }, { "name": "Junnn", "pos": "support", "ovr": 76, "pot": 82 }],
+      "coaches": [{ "name": "Vincent", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "gcs_one", "name": "Cathay ONE Team", "short": "ONE", "region": "TW", "league": "GCS", "season": "Summer 2026",
+      "source": "VSGG", "color": "#f97316", "budget": 560,
+      "main": [
+        { "name": "Inu", "pos": "top", "ovr": 79, "pot": 84 },
+        { "name": "XH", "pos": "jungle", "ovr": 79, "pot": 84 },
+        { "name": "Luky", "pos": "mid", "ovr": 78, "pot": 83 },
+        { "name": "Wuliu", "pos": "adc", "ovr": 79, "pot": 84 },
+        { "name": "Hong", "pos": "support", "ovr": 77, "pot": 83 }
+      ],
+      "subs": [{ "name": "Shao", "pos": "support", "ovr": 77, "pot": 83 }],
+      "coaches": [{ "name": "NT", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "gcs_lit", "name": "LIT Esports", "short": "LIT", "region": "TW", "league": "GCS", "season": "Summer 2026",
+      "source": "VSGG", "color": "#64748b", "budget": 430,
+      "main": [
+        { "name": "Dong", "pos": "top", "ovr": 70, "pot": 82 },
+        { "name": "Baduck", "pos": "jungle", "ovr": 69, "pot": 81 },
+        { "name": "Kajaa", "pos": "mid", "ovr": 70, "pot": 82 },
+        { "name": "Fongliu", "pos": "adc", "ovr": 69, "pot": 81 },
+        { "name": "Yummy", "pos": "support", "ovr": 69, "pot": 81 }
+      ],
+      "subs": [
+        { "name": "XNNX", "pos": "top", "ovr": 69, "pot": 80 },
+        { "name": "Leng", "pos": "jungle", "ovr": 68, "pot": 80 },
+        { "name": "Zui", "pos": "mid", "ovr": 68, "pot": 80 },
+        { "name": "Zirui", "pos": "adc", "ovr": 68, "pot": 80 }
+      ],
+      "coaches": [{ "name": "WJ", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "rpl_bru", "name": "Buriram United Esports", "short": "BRU", "region": "TH", "league": "RPL", "season": "Winter 2026",
+      "source": "Liquipedia (Vô địch RPL Winter 2026)", "color": "#1d4ed8", "budget": 730,
+      "main": [
+        { "name": "Littleboyz", "pos": "top", "ovr": 88, "pot": 91 },
+        { "name": "AlmondP", "pos": "jungle", "ovr": 89, "pot": 92 },
+        { "name": "NuNu", "pos": "mid", "ovr": 88, "pot": 91 },
+        { "name": "Ligky", "pos": "adc", "ovr": 88, "pot": 91 },
+        { "name": "Deawwy", "pos": "support", "ovr": 88, "pot": 91 }
+      ],
+      "subs": [{ "name": "Summer", "pos": "top", "ovr": 82, "pot": 86 }, { "name": "TaoX", "pos": "support", "ovr": 78, "pot": 84 }],
+      "coaches": [{ "name": "MistGunz", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "rpl_fs", "name": "FULL SENSE", "short": "FS", "region": "TH", "league": "RPL", "season": "Winter 2026",
+      "source": "Liquipedia (Á quân RPL Winter 2026)", "color": "#dc2626", "budget": 700,
+      "main": [
+        { "name": "AshEarth", "pos": "top", "ovr": 87, "pot": 90 },
+        { "name": "Overone", "pos": "jungle", "ovr": 87, "pot": 90 },
+        { "name": "Agetsive", "pos": "mid", "ovr": 88, "pot": 91 },
+        { "name": "Sharkz", "pos": "adc", "ovr": 88, "pot": 91 },
+        { "name": "NOARje", "pos": "support", "ovr": 87, "pot": 90 }
+      ],
+      "subs": [{ "name": "Givemeakiss", "pos": "support", "ovr": 80, "pot": 85 }],
+      "coaches": [{ "name": "Lycan", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "rpl_ea", "name": "eArena", "short": "EA", "region": "TH", "league": "RPL", "season": "Winter 2026",
+      "source": "Liquipedia (Hạng 3 RPL Winter 2026)", "color": "#f59e0b", "budget": 650,
+      "main": [
+        { "name": "Jakkapat", "pos": "top", "ovr": 84, "pot": 88 },
+        { "name": "NBank", "pos": "jungle", "ovr": 85, "pot": 89 },
+        { "name": "JDai", "pos": "mid", "ovr": 84, "pot": 88 },
+        { "name": "Negan", "pos": "adc", "ovr": 85, "pot": 89 },
+        { "name": "PJ", "pos": "support", "ovr": 84, "pot": 88 }
+      ],
+      "subs": [{ "name": "Exolar", "pos": "mid", "ovr": 78, "pot": 84 }, { "name": "Ohmmy", "pos": "support", "ovr": 77, "pot": 83 }],
+      "coaches": [{ "name": "TNK", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "rpl_ten", "name": "Tenacity", "short": "TEN", "region": "TH", "league": "RPL", "season": "Winter 2026",
+      "source": "Liquipedia", "color": "#8b5cf6", "budget": 630,
+      "main": [
+        { "name": "SRY", "pos": "top", "ovr": 83, "pot": 87 },
+        { "name": "Erez", "pos": "jungle", "ovr": 85, "pot": 89 },
+        { "name": "Fakeplayz", "pos": "mid", "ovr": 84, "pot": 88 },
+        { "name": "MOOP", "pos": "adc", "ovr": 83, "pot": 87 },
+        { "name": "Difoxn", "pos": "support", "ovr": 84, "pot": 88 }
+      ],
+      "subs": [{ "name": "PogPog", "pos": "jungle", "ovr": 79, "pot": 85 }],
+      "coaches": [{ "name": "larmlee", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "rpl_bac", "name": "Bacon Time", "short": "BAC", "region": "TH", "league": "RPL", "season": "Winter 2026",
+      "source": "Liquipedia", "color": "#ec4899", "budget": 640,
+      "main": [
+        { "name": "MarkKy", "pos": "top", "ovr": 84, "pot": 89 },
+        { "name": "Bonus", "pos": "jungle", "ovr": 82, "pot": 86 },
+        { "name": "Kimsensei", "pos": "mid", "ovr": 84, "pot": 88 },
+        { "name": "Opar", "pos": "adc", "ovr": 83, "pot": 88 },
+        { "name": "Alawin", "pos": "support", "ovr": 83, "pot": 87 }
+      ],
+      "subs": [{ "name": "Pixzy", "pos": "jungle", "ovr": 78, "pot": 84 }],
+      "coaches": [{ "name": "ThisKen", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "rpl_kog", "name": "King of Gamers Club", "short": "KOG", "region": "TH", "league": "RPL", "season": "Winter 2026",
+      "source": "Liquipedia", "color": "#059669", "budget": 600,
+      "main": [
+        { "name": "BASKUNG", "pos": "top", "ovr": 82, "pot": 86 },
+        { "name": "Cinderella", "pos": "jungle", "ovr": 84, "pot": 88 },
+        { "name": "PuPu", "pos": "mid", "ovr": 82, "pot": 86 },
+        { "name": "Nightza", "pos": "adc", "ovr": 82, "pot": 86 },
+        { "name": "JDust", "pos": "support", "ovr": 83, "pot": 87 }
+      ],
+      "subs": [{ "name": "Pmons", "pos": "jungle", "ovr": 77, "pot": 83 }, { "name": "Gimpo", "pos": "mid", "ovr": 76, "pot": 82 }],
+      "coaches": [{ "name": "Ohm", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "rpl_slx", "name": "SOLYX", "short": "SLX", "region": "TH", "league": "RPL", "season": "Winter 2026",
+      "source": "Liquipedia", "color": "#0284c7", "budget": 580,
+      "main": [
+        { "name": "FarookLP", "pos": "top", "ovr": 81, "pot": 85 },
+        { "name": "Myra", "pos": "jungle", "ovr": 82, "pot": 86 },
+        { "name": "Psocute", "pos": "mid", "ovr": 81, "pot": 85 },
+        { "name": "1S1K", "pos": "adc", "ovr": 81, "pot": 85 },
+        { "name": "Pichu", "pos": "support", "ovr": 82, "pot": 86 }
+      ],
+      "subs": [{ "name": "Ch1lly", "pos": "mid", "ovr": 77, "pot": 83 }],
+      "coaches": [{ "name": "Skye", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "rpl_gjc", "name": "Godji Check", "short": "GJC", "region": "TH", "league": "RPL", "season": "Winter 2026",
+      "source": "Liquipedia", "color": "#64748b", "budget": 520,
+      "main": [
+        { "name": "NTNz", "pos": "top", "ovr": 80, "pot": 84 },
+        { "name": "Faye", "pos": "jungle", "ovr": 78, "pot": 83 },
+        { "name": "TNTX", "pos": "mid", "ovr": 77, "pot": 82 },
+        { "name": "Larminq", "pos": "adc", "ovr": 78, "pot": 83 },
+        { "name": "Artie", "pos": "support", "ovr": 79, "pot": 84 }
+      ],
+      "subs": [{ "name": "Lisnyp", "pos": "mid", "ovr": 74, "pot": 80 }, { "name": "Rika", "pos": "adc", "ovr": 75, "pot": 81 }],
+      "coaches": [{ "name": "PLA2", "role": "HLV trưởng" }]
+    },
+    {
+      "id": "rpl_hd", "name": "Hydra Esports", "short": "HD", "region": "TH", "league": "RPL", "season": "Winter 2026",
+      "source": "Liquipedia", "color": "#14b8a6", "budget": 510,
+      "main": [
+        { "name": "RNK", "pos": "top", "ovr": 77, "pot": 82 },
+        { "name": "Happybibi", "pos": "jungle", "ovr": 76, "pot": 81 },
+        { "name": "Beamnp", "pos": "mid", "ovr": 77, "pot": 82 },
+        { "name": "Prathan", "pos": "adc", "ovr": 77, "pot": 82 },
+        { "name": "Acapae", "pos": "support", "ovr": 78, "pot": 83 }
+      ],
+      "subs": [{ "name": "A BlueGem", "pos": "top", "ovr": 74, "pot": 80 }],
+      "coaches": [{ "name": "TNP", "role": "HLV trưởng" }]
+    }
+  ]
+}
