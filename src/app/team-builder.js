@@ -121,3 +121,105 @@ export function TeamBuilder({ rows, catalog }) {
   const filteredEnemies = uniqueHeroes.filter(
     (r) => !enemies.includes(r.hero_id) && (!enemyQuery.trim() || normalizeText(catalog.heroes[r.hero_id] || "").includes(normalizeText(enemyQuery)))
   );
+  return (
+    <section aria-labelledby="builder-heading" className="space-y-6">
+      <div className="section-head">
+        <div>
+          <p className="eyebrow"><Users size={15} /> PHÒNG PHÂN TÍCH ĐỘI HÌNH 5V5</p>
+          <h2 id="builder-heading">Team Builder & Gợi ý Cấm/Chọn</h2>
+          <p>Chọn tự do 5 vị trí (kể cả bài dị) và tướng địch để chấm điểm cân bằng sát thương, chống chịu và gợi ý lượt chọn tối ưu.</p>
+        </div>
+        {filled.length > 0 && (
+          <button type="button" onClick={() => { setTeam({ top: "", jungle: "", mid: "", adc: "", support: "" }); setEnemies([]); }} className="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-slate-300">
+            Làm mới đội hình
+          </button>
+        )}
+      </div>
+
+      <div>
+        <h3 className="text-sm font-semibold text-slate-200 mb-3">1. Đội hình của bạn ({filled.length}/5 vị trí)</h3>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+          {LANES_ORDER.map((lane) => (
+            <SlotPicker key={lane} lane={lane} rows={rows} selectedId={team[lane]} onSelect={(id) => setTeam((prev) => ({ ...prev, [lane]: id }))} catalog={catalog} />
+          ))}
+        </div>
+      </div>
+
+      <div className="p-4 rounded-xl bg-slate-900/60 border border-slate-800/80 space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h3 className="text-sm font-semibold text-slate-200">2. Tướng địch đã chọn ({enemies.length}/5)</h3>
+          <div className="relative w-full sm:w-64">
+            <Search size={14} className="absolute left-2.5 top-2.5 text-slate-500" />
+            <input type="text" disabled={enemies.length >= 5} value={enemyQuery} placeholder="Thêm tướng địch..." onFocus={() => setEnemyOpen(true)} onBlur={() => setTimeout(() => setEnemyOpen(false), 180)} onChange={(e) => { setEnemyQuery(e.target.value); setEnemyOpen(true); }} className="w-full pl-8 pr-3 py-1.5 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100" />
+            {enemyOpen && enemies.length < 5 && (
+              <div className="absolute z-50 left-0 right-0 mt-1 max-h-48 overflow-y-auto rounded-lg bg-slate-900 border border-slate-700 shadow-2xl divide-y divide-slate-800">
+                {filteredEnemies.slice(0, 15).map((r) => (
+                  <button key={`enemy:${r.hero_id}`} type="button" onMouseDown={() => { setEnemies((prev) => [...prev, r.hero_id]); setEnemyQuery(""); setEnemyOpen(false); }} className="w-full flex items-center gap-2 px-2.5 py-1.5 text-left hover:bg-slate-800 text-xs text-slate-100">
+                    <Asset group="heroes" id={r.hero_id} size={22} catalog={catalog} /><span>{catalog.heroes[r.hero_id]}</span>
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+        </div>
+        {enemies.length > 0 && (
+          <div className="flex flex-wrap gap-2">
+            {enemies.map((eId) => (
+              <span key={eId} className="inline-flex items-center gap-2 px-2.5 py-1 rounded-lg bg-rose-950/50 border border-rose-800/50 text-xs text-rose-200">
+                <Asset group="heroes" id={eId} size={22} catalog={catalog} />{catalog.heroes[eId]}
+                <button type="button" onClick={() => setEnemies((prev) => prev.filter((id) => id !== eId))} className="hover:text-white"><X size={13} /></button>
+              </span>
+            ))}
+          </div>
+        )}
+      </div>
+
+      {filled.length > 0 && (
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-3">
+            <h3 className="text-sm font-semibold text-emerald-400 flex items-center gap-2"><Shield size={16} /> Phân tích chỉ số đội hình</h3>
+            <div className="space-y-2 text-xs">
+              <div className="flex justify-between"><span>Sát thương Vật lý</span><span className="font-semibold text-amber-400">{scores.physical}%</span></div>
+              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden"><div className="h-full bg-amber-500" style={{ width: `${scores.physical}%` }} /></div>
+              <div className="flex justify-between"><span>Sát thương Phép</span><span className="font-semibold text-indigo-400">{scores.magic}%</span></div>
+              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden"><div className="h-full bg-indigo-500" style={{ width: `${scores.magic}%` }} /></div>
+              <div className="flex justify-between"><span>Chống chịu & Mở giao tranh</span><span className="font-semibold text-emerald-400">{scores.tank}%</span></div>
+              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden"><div className="h-full bg-emerald-500" style={{ width: `${scores.tank}%` }} /></div>
+              <div className="flex justify-between"><span>Hiệu ứng khống chế (CC)</span><span className="font-semibold text-sky-400">{scores.cc}%</span></div>
+              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden"><div className="h-full bg-sky-500" style={{ width: `${scores.cc}%` }} /></div>
+            </div>
+            <div className="pt-2 border-t border-slate-800 space-y-1.5 text-xs">
+              {scores.tank < 45 && <p className="text-amber-400 flex items-center gap-1.5"><AlertTriangle size={14} /> Đội hình mỏng, thiếu dàn chắn tuyến đầu để mở giao tranh.</p>}
+              {scores.magic < 35 && <p className="text-amber-400 flex items-center gap-1.5"><AlertTriangle size={14} /> Quá thiên về sát thương vật lý, dễ bị team địch lên giáp khắc chế.</p>}
+              {scores.physical < 35 && <p className="text-amber-400 flex items-center gap-1.5"><AlertTriangle size={14} /> Thiếu sát thương vật lý duy trì để ăn Caesar/Rồng và đẩy trụ.</p>}
+              {scores.cc < 40 && <p className="text-amber-400 flex items-center gap-1.5"><AlertTriangle size={14} /> Thiếu khống chế cứng, khó bắt chết sát thủ cơ động bên địch.</p>}
+              {scores.tank >= 45 && scores.magic >= 35 && scores.physical >= 35 && scores.cc >= 40 && filled.length === 5 && (
+                <p className="text-emerald-400 flex items-center gap-1.5"><CheckCircle2 size={14} /> Đội hình công thủ toàn diện, sát thương hỗn hợp chuẩn bài đánh giải!</p>
+              )}
+            </div>
+          </div>
+
+          <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-3">
+            <h3 className="text-sm font-semibold text-amber-400 flex items-center gap-2"><Sparkles size={16} /> {targetLane ? `Gợi ý chốt vị trí ${LANE[targetLane]}` : "Đội hình đã đủ 5 vị trí"}</h3>
+            {targetLane ? (
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                {suggestions.map((s) => (
+                  <button key={s.hero_id} type="button" onClick={() => setTeam((prev) => ({ ...prev, [targetLane]: s.hero_id }))} className="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-950 hover:bg-slate-800 border border-slate-800 text-left transition-colors">
+                    <Asset group="heroes" id={s.hero_id} size={36} catalog={catalog} />
+                    <div>
+                      <p className="text-xs font-semibold text-slate-100">{catalog.heroes[s.hero_id]}</p>
+                      <span className="text-[11px] text-amber-400">Tier {s.tier || "B"} {s.counterCount > 0 ? `· Khắc chế ${s.counterCount} địch` : ""}</span>
+                    </div>
+                  </button>
+                ))}
+              </div>
+            ) : (
+              <p className="text-xs text-slate-300 leading-relaxed">Bạn đã hoàn thiện đội hình 5 người. Hãy dùng <strong>AI Coach & Phân tích ảnh</strong> bên dưới để nhờ AI mổ xẻ chiến thuật vận hành!</p>
+            )}
+          </div>
+        </div>
+      )}
+    </section>
+  );
+}
+
