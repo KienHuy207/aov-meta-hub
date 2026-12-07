@@ -889,7 +889,7 @@ def main():
     if not heroes:
         print("No supported guides in these sources; retaining the existing snapshot.")
         return 0
-      trending = select_trending(recent_off_lane_picks(dictionary, regional, now), ideas, list())
+    trending = select_trending(recent_off_lane_picks(dictionary, regional, now), ideas, list())
 
     payload = {"schema_version": 4, "model": models[0] if len(models) == 1 else None,
                "models": models, "sources": manifest, "heroes": heroes,
