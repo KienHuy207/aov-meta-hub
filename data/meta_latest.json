@@ -98,7 +98,7 @@
       "title": "8/27 剛團練完 聽說新版達爾西超強",
       "published_at": "2026-08-27T16:40:09+00:00",
       "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "error": "YtDlpFailed"
     },
     {
       "region": "TW",
@@ -11912,7 +11912,19 @@
         "Cuối trận: Về đến cuối trận đấu thì sức ảnh hưởng của vị tướng này sẽ giảm xuống đôi chút vì với với lượng chống chịu thấp của Billow sẽ khó để thể hiện trong các giao tranh tổng quá đông người.",
         "Cuối trận: Vì vậy chiến thuật tốt của hắn trong giai đoạn này là tận dụng độ cơ động cao của mình để đi đẩy lính các đường thật cao ép cho đội hình địch phải chia ra để thủ khiến cho chúng phải combat trong tính trạng thiếu người."
       ],
-      "pro_tips": [],
+      "pro_tips": [
+        {
+          "tip": "Bắt đầu vòng rừng từ bùa xanh để tối ưu năng lượng. Sử dụng chiêu 2 kéo quái lại gần nhau để tấn công đa mục tiêu, kết hợp chiêu 1 vượt địa hình nhằm tăng tốc độ dọn rừng.",
+          "provenance": "ai",
+          "region": "VN",
+          "citations": [
+            {
+              "source_url": "https://aov-builds.com/tuong/billow/",
+              "quote": "Khi bước vào trận đấu bạn nên bắt đầu từ con bùa xanh trước để nhận hồi năng lượng và có thêm thời gian hồi chiêu rồi khéo léo kéo con bọ cánh cứng lại gần để sử dụng chiêu 2 Cuồng bạo truy kích tấn công cả 2 mục tiêu cùng một lúc,n goài ra lặn xuống rồi tái kích hoạt chiêu 1 Độn thủy tiềm hành hoặc sử dụng chiêu 2 Cuồng bạo truy kích nhảy vượt địa hình qua các bãi quái giúp tăng tốc độ dọn rừng lên cao nhất. Hãy nhanh chóng hoàn thành "
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/rung/",
@@ -12333,7 +12345,8 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
-        "matchups.lane_guides": "source"
+        "matchups.lane_guides": "source",
+        "pro_tips": "ai"
       },
       "esports_stats": {
         "pick_rate": null,
@@ -14115,7 +14128,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Ưu tiên lên Cung Bão Tố để lấy hiệu ứng Trừng Trị làm chậm 30% tốc chạy. Tích đủ 5 tầng nội tại Thần lực ánh sáng bằng đòn đánh xa và chiêu 1 trước khi áp sát dồn sát thương.",
+          "tip": "Ưu tiên lên Cung Bão Tố để lấy hiệu ứng Trừng Trị làm chậm 30% tốc chạy. Khi dọn rừng, hãy đánh thường từ xa để tích 5 tầng nội tại trước khi áp sát dùng chiêu 2.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -67077,6 +67090,26 @@
       ]
     },
     {
+      "hero_id": "butterfly",
+      "region": "VN",
+      "lane": "jungle",
+      "published_at": "2026-12-02T21:58:03+07:00",
+      "kind": "synthesized",
+      "provenance": "ai",
+      "idea": "Tận dụng sửa lỗi bản 26/11 giúp chiêu 1 Phượng cửu thiên và lướt ván Slime hoạt động ổn định hơn để tối ưu hóa chuỗi combo hạ gục mục tiêu nhanh chóng.",
+      "counter": "Sử dụng Triệu Vân với nội tại Long tướng giải khống chế hoặc Long kích gây sát thương chuẩn và choáng để ngắt nhịp tấn công của Butterfly.",
+      "citations": [
+        {
+          "source_url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-26-11-2026/",
+          "quote": "Butterfly – Phượng cửu thiên khi dùng Chiêu 1 không trúng mục tiêu thì không có âm thanh phượng hoàng đồng thời tiếng phượng gáy của tất cả các chiêu không rõ ràng. Sửa lỗi thỉnh thoảng bị giật, game đứng hình vài giây khi va vào Quái rừng trong lúc Lướt ván Slime đồng thời hồi chiêu lướt ván bị làm mới bất thường Sửa lỗi thông báo không biến mất sau khi đợt lính cuối cùn"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/butterfly/",
+          "quote": "Triệu Vân, Rourke, Murad khi đi rừng, Florentino, Allain ở đường Caesar, Veera, Bonnie, Raz ở đường giữa, Gildur, Thane, Enzo ở vị trí trợ thủ và Stuart ở đường Rồng. Tướng Đấu Sĩ - Sát Thủ Đi Rừng Khắc Chế Butterfly Triệu Vân Rourke Murad Triệu Vân Butterfly chỉ có Quét Kiếm để xoá làm chậm, còn choáng thì cô không có cách nào gỡ. Long kích của Triệu Vân nhắm thẳng một mục tiêu, gây sát thương chuẩn kèm choáng và làm chậm, và suốt thời"
+        }
+      ]
+    },
+    {
       "hero_id": "ignis",
       "region": "VN",
       "lane": "mid",
@@ -67098,5 +67131,5 @@
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-07T01:56:04+00:00"
+  "updated_at": "2026-12-07T03:34:01+00:00"
 }
