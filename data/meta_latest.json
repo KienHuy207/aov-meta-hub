@@ -9,21 +9,21 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Đấu Trường Danh Vọng",
-      "url": "https://www.youtube.com/watch?v=lFdy1udxkEQ",
-      "title": "Triệu Vân băng càn chẳng sợ ai, VIT dí xạ thủ BRU đến cùng | Góc nhìn tuyển thủ",
-      "published_at": "2026-12-07T04:31:14+00:00",
+      "url": "https://www.youtube.com/watch?v=ucDAAVne9Tw",
+      "title": "Nhiều lúc muốn thế lắm nhưng cũng đành chịu....",
+      "published_at": "2026-12-07T14:30:21+00:00",
       "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "error": "YtDlpFailed"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "Lai Bâng",
-      "url": "https://www.youtube.com/watch?v=GBg9dsylwT0",
-      "title": "🔴 LAI BÂNG REACTION: KỀN KỀN RỈA XÁC.",
-      "published_at": "2026-12-06T19:21:35+00:00",
+      "url": "https://www.youtube.com/watch?v=ZO3Uxz9lc7Y",
+      "title": "🔴 LAI BÂNG: 8/12 21:00 vs DK Khi Bo5",
+      "published_at": "2026-12-07T15:09:41+00:00",
       "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "error": "YtDlpFailed"
     },
     {
       "region": "VN",
@@ -33,7 +33,7 @@
       "title": "🔴LIVE: TEAM HẾT THỜI vs SAIGON PHANTOM | SIÊU TÂM ĐIỂM CUỐI TUẦN.",
       "published_at": "2026-12-06T18:10:09+00:00",
       "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "error": "YtDlpFailed"
     },
     {
       "region": "VN",
@@ -47,11 +47,11 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=_fai5FY7EHE",
-      "title": "ไทยอย่ายอมแพ้! เติมพลังให้นักแข่ง RoV ไทย ด้วย AIC 2026 Valor Pass",
-      "published_at": "2026-12-07T04:01:29+00:00",
+      "url": "https://www.youtube.com/watch?v=DKmM3n6HsPw",
+      "title": "แบงก์หาแก้! ส่องจอนักแข่ง EA NBank กับ Sinestrea & Astrid สับของสวนคืนอีกฝั่งในนาทีบาป! #RoV #Shorts",
+      "published_at": "2026-12-07T14:00:09+00:00",
       "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "error": "YtDlpFailed"
     },
     {
       "region": "TH",
@@ -74,11 +74,11 @@
       "region": "TW",
       "kind": "youtube",
       "name": "Garena 傳說對決",
-      "url": "https://www.youtube.com/watch?v=hQJLau2Ds1k",
-      "title": "AIC 2026 瑞士輪W1D4－2026/12/06《Garena 傳說對決》",
-      "published_at": "2026-12-06T14:34:30+00:00",
+      "url": "https://www.youtube.com/watch?v=gx-F7zkhMpo",
+      "title": "【選手介紹】破風之刃！盤點 AIC 2026世界賽最具統治力的五位野王！⚡《Garena傳說對決》",
+      "published_at": "2026-12-07T13:00:21+00:00",
       "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "error": "YtDlpFailed"
     },
     {
       "region": "TW",
@@ -88,7 +88,7 @@
       "title": "「Neil」｜好久不見來開一下聊天台~｜ROV.AOV 傳說對決 Liên Quân",
       "published_at": "2025-08-04T13:04:02+00:00",
       "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "error": "YtDlpFailed"
     },
     {
       "region": "TW",
@@ -98,7 +98,7 @@
       "title": "8/27 剛團練完 聽說新版達爾西超強",
       "published_at": "2026-08-27T16:40:09+00:00",
       "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "error": "YtDlpFailed"
     },
     {
       "region": "TW",
@@ -68219,5 +68219,5 @@
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-07T05:15:04+00:00"
+  "updated_at": "2026-12-07T17:55:25+00:00"
 }
