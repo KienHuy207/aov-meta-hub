@@ -1,15 +1,25 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Award, Download, Dumbbell, Edit3, Eye, Play, PlusCircle, RefreshCw, RotateCcw, Shield, Swords, Trophy, Upload, Users, Zap } from "lucide-react";
+import { Award, Download, Dumbbell, Edit3, Eye, FastForward, Pause, Play, PlusCircle, RefreshCw, RotateCcw, Shield, Swords, Trophy, Upload, Users, Zap } from "lucide-react";
 import esportsData from "../../data/esports_hub.json";
 import { Asset } from "./panels";
-import { createCareerState, generateSoloQueue, MANAGER_SAVE_KEY, POSITIONS, recalcPlayerOvr, simulateBroadcastMatch, TACTIC_STYLES } from "./manager-engine";
+import { createCareerState, generateSoloQueue, MANAGER_SAVE_KEY, POSITIONS, simulateBroadcastMatch, TACTIC_GROUPS } from "./manager-engine";
+
+function TeamCrest({ short, color = "#10b981", size = 38 }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 48 48" className="shrink-0 drop-shadow">
+      <path d="M24 3 L42 10 V24 C42 35 34 42 24 45 C14 42 6 35 6 24 V10 Z" fill={color} stroke="#fbbf24" strokeWidth="2.5" />
+      <path d="M24 7 L38 13 V24 C38 33 31 38 24 41 C17 38 10 33 10 24 V13 Z" fill="rgba(0,0,0,0.28)" />
+      <text x="24" y="28" textAnchor="middle" fill="#ffffff" fontSize="12" fontWeight="900" fontFamily="sans-serif">{short}</text>
+    </svg>
+  );
+}
 
 export function AovManager({ rows, catalog }) {
   const [career, setCareer] = useState(null);
   const [subTab, setSubTab] = useState("overview");
-  const [marketTab, setMarketTab] = useState("soloq");
+  const [marketTab, setMarketTab] = useState("challenger");
   const [newClubName, setNewClubName] = useState("");
   const [newClubShort, setNewClubShort] = useState("");
   const [newClubRegion, setNewClubRegion] = useState("VN");
@@ -22,6 +32,11 @@ export function AovManager({ rows, catalog }) {
   const [enemyPicks, setEnemyPicks] = useState([]);
   const [heroSearch, setHeroSearch] = useState("");
   const [tacticalBoost, setTacticalBoost] = useState(0);
+
+  const [liveReport, setLiveReport] = useState(null);
+  const [liveStep, setLiveStep] = useState(0);
+  const [livePaused, setLivePaused] = useState(false);
+  const [liveFast, setLiveFast] = useState(false);
   const [lastReport, setLastReport] = useState(null);
   const [editPlayerId, setEditPlayerId] = useState("");
 
@@ -31,6 +46,13 @@ export function AovManager({ rows, catalog }) {
       if (saved?.userTeamId) setCareer(saved);
     } catch {}
   }, []);
+
+  useEffect(() => {
+    if (!liveReport || livePaused) return;
+    if (liveStep >= liveReport.timeline.length - 1) return;
+    const timer = setTimeout(() => setLiveStep((s) => s + 1), liveFast ? 800 : 1800);
+    return () => clearTimeout(timer);
+  }, [liveReport, liveStep, livePaused, liveFast]);
 
   function updateCareer(next) {
     setCareer(next);
@@ -95,7 +117,7 @@ export function AovManager({ rows, catalog }) {
             return (
               <button key={t.id} type="button" onClick={() => updateCareer(createCareerState(t.id))} className="p-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-left transition-all flex items-center justify-between">
                 <div className="flex items-center gap-2.5">
-                  <span className="w-9 h-9 rounded-lg flex items-center justify-center text-xs font-black text-white shrink-0" style={{ backgroundColor: t.color }}>{t.short}</span>
+                  <TeamCrest short={t.short} color={t.color} size={38} />
                   <div>
                     <p className="text-xs font-bold text-slate-100">{t.name}</p>
                     <p className="text-[11px] text-slate-400">{t.league} · {t.region}</p>
@@ -131,7 +153,6 @@ export function AovManager({ rows, catalog }) {
   function handleDraftHeroClick(heroId) {
     const unavailable = new Set([...userBans, ...enemyBans, ...userPicks.filter(Boolean), ...enemyPicks]);
     if (unavailable.has(heroId)) return;
-
     if (draftPhase === "ban") {
       const nextUserBans = [...userBans, heroId];
       setUserBans(nextUserBans);
@@ -141,13 +162,11 @@ export function AovManager({ rows, catalog }) {
       if (nextUserBans.length >= 4) setDraftPhase("pick");
       return;
     }
-
     const emptySlot = userPicks.findIndex((x) => !x);
     if (emptySlot === -1) return;
     const nextPicks = [...userPicks];
     nextPicks[emptySlot] = heroId;
     setUserPicks(nextPicks);
-
     const pool = uniqueHeroes.filter((h) => !unavailable.has(h.hero_id) && h.hero_id !== heroId);
     if (pool.length && enemyPicks.length < 5) {
       const aiPick = pool[Math.floor(Math.random() * Math.min(15, pool.length))].hero_id;
@@ -187,13 +206,17 @@ export function AovManager({ rows, catalog }) {
       return r ? { ...m, played: true, homeScore: r.homeScore, awayScore: r.awayScore, mvp: r.mvp } : m;
     });
 
-    const homeTeam = career.teams.find((t) => t.id === match.homeId);
-    const awayTeam = career.teams.find((t) => t.id === match.awayId);
-    setLastReport({ ...report, homeTeam, awayTeam });
+    const fullReport = { ...report, homeTeam: career.teams.find((t) => t.id === match.homeId), awayTeam: career.teams.find((t) => t.id === match.awayId) };
     setDraftMatch(null);
     updateCareer({ ...career, teams: nextTeams, schedule: nextSchedule });
+    if (quick) {
+      setLastReport(fullReport);
+    } else {
+      setLiveReport(fullReport);
+      setLiveStep(0);
+      setLivePaused(false);
+    }
   }
-
   const foeTeam = draftMatch ? career.teams.find((t) => t.id === (draftMatch.homeId === career.userTeamId ? draftMatch.awayId : draftMatch.homeId)) : null;
   const foeStarters = foeTeam ? POSITIONS.map((pos, idx) => career.players.find((p) => p.teamId === foeTeam.id && p.isStarter && p.pos === pos.key) || career.players.filter((p) => p.teamId === foeTeam.id && p.isStarter)[idx]) : [];
 
@@ -201,7 +224,7 @@ export function AovManager({ rows, catalog }) {
     <section className="space-y-6">
       <div className="p-4 rounded-2xl bg-slate-900 border border-slate-800 flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center gap-3.5">
-          <span className="w-12 h-12 rounded-xl flex items-center justify-center text-base font-black text-white" style={{ backgroundColor: userTeam.color }}>{userTeam.short}</span>
+          <TeamCrest short={userTeam.short} color={userTeam.color} size={46} />
           <div>
             <p className="text-xs text-emerald-400 font-bold uppercase">{userTeam.league} · Mùa giải {career.seasonYear}</p>
             <h2 className="text-lg font-bold text-slate-100">{userTeam.name}</h2>
@@ -215,7 +238,7 @@ export function AovManager({ rows, catalog }) {
       </div>
 
       {draftMatch && foeTeam && (
-        <div className="p-5 rounded-2xl bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 border-2 border-amber-500/60 space-y-5 shadow-2xl">
+        <div className="p-5 rounded-2xl bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 border-2 border-amber-500/60 space-y-4 shadow-2xl">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
             <span className="text-xs font-black uppercase tracking-widest text-amber-400">BROADCAST BAN / PICK · {draftMatch.stage}</span>
             <span className="px-3 py-1 rounded-full bg-emerald-950 border border-emerald-500/50 text-xs font-bold text-emerald-300">
@@ -224,58 +247,42 @@ export function AovManager({ rows, catalog }) {
             <button type="button" onClick={() => setDraftMatch(null)} className="text-xs text-slate-400 hover:text-white">Thoát phòng</button>
           </div>
 
-          <div className="space-y-2">
-            <div className="flex flex-wrap items-center justify-between gap-2 bg-blue-950/40 border border-blue-800/50 px-3 py-2 rounded-xl">
-              <span className="text-xs font-black text-blue-300 uppercase">{userTeam.name} (BLUE)</span>
-              <div className="flex items-center gap-1.5">
-                <span className="text-[10px] font-bold text-rose-400 mr-1">BAN:</span>
-                {[0, 1, 2, 3].map((i) => (
-                  <div key={i} className="w-8 h-8 rounded bg-slate-950 border border-slate-700 flex items-center justify-center overflow-hidden grayscale">
-                    {userBans[i] ? <Asset group="heroes" id={userBans[i]} size={32} catalog={catalog} /> : <span className="text-[10px] text-slate-600">{i + 1}</span>}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <div className="space-y-2">
+              <div className="flex items-center justify-between bg-blue-950/40 border border-blue-800/50 px-3 py-1.5 rounded-xl">
+                <span className="text-xs font-black text-blue-300">{userTeam.name}</span>
+                <div className="flex gap-1">{[0, 1, 2, 3].map((i) => <div key={i} className="w-7 h-7 rounded bg-slate-950 border border-slate-700 overflow-hidden grayscale">{userBans[i] && <Asset group="heroes" id={userBans[i]} size={28} catalog={catalog} />}</div>)}</div>
+              </div>
+              <div className="grid grid-cols-5 gap-1.5">
+                {POSITIONS.map((pos, idx) => (
+                  <div key={pos.key} className="rounded-lg bg-slate-950 border border-blue-900/60 overflow-hidden text-center">
+                    <div className="h-16 bg-slate-900 flex items-center justify-center relative">
+                      {userPicks[idx] ? <Asset group="heroes" id={userPicks[idx]} size={52} catalog={catalog} /> : <span className="text-[10px] text-slate-600">{pos.label}</span>}
+                      {userPicks[idx] && <button type="button" onClick={() => { const n = [...userPicks]; n[idx] = ""; setUserPicks(n); }} className="absolute top-0.5 right-0.5 bg-black/70 text-white text-[9px] px-1 rounded">×</button>}
+                    </div>
+                    <p className="bg-blue-950/80 py-1 text-[10px] font-black text-white truncate px-1">{myStarters[idx]?.name}</p>
                   </div>
                 ))}
               </div>
             </div>
-            <div className="grid grid-cols-5 gap-2">
-              {POSITIONS.map((pos, idx) => (
-                <div key={pos.key} className="rounded-xl bg-slate-950 border border-blue-900/60 overflow-hidden flex flex-col items-center">
-                  <div className="w-full h-20 bg-slate-900 flex items-center justify-center relative">
-                    {userPicks[idx] ? <Asset group="heroes" id={userPicks[idx]} size={64} catalog={catalog} /> : <span className="text-[11px] text-slate-600">{pos.label}</span>}
-                    {userPicks[idx] && <button type="button" onClick={() => { const next = [...userPicks]; next[idx] = ""; setUserPicks(next); }} className="absolute top-1 right-1 bg-black/70 text-white text-[10px] px-1 rounded">×</button>}
-                  </div>
-                  <div className="w-full bg-blue-950/80 py-1 text-center">
-                    <p className="text-[11px] font-black text-white truncate px-1">{myStarters[idx]?.name || pos.label}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-          <div className="space-y-2">
-            <div className="flex flex-wrap items-center justify-between gap-2 bg-rose-950/40 border border-rose-800/50 px-3 py-2 rounded-xl">
-              <div className="flex items-center gap-1.5">
-                <span className="text-[10px] font-bold text-rose-400 mr-1">BAN:</span>
-                {[0, 1, 2, 3].map((i) => (
-                  <div key={i} className="w-8 h-8 rounded bg-slate-950 border border-slate-700 flex items-center justify-center overflow-hidden grayscale">
-                    {enemyBans[i] ? <Asset group="heroes" id={enemyBans[i]} size={32} catalog={catalog} /> : <span className="text-[10px] text-slate-600">{i + 1}</span>}
-                  </div>
-                ))}
-              </div>
-              <span className="text-xs font-black text-rose-300 uppercase">{foeTeam.name} (RED)</span>
-            </div>
-            <div className="grid grid-cols-5 gap-2">
-              {POSITIONS.map((pos, idx) => (
-                <div key={pos.key} className="rounded-xl bg-slate-950 border border-rose-900/60 overflow-hidden flex flex-col items-center">
-                  <div className="w-full h-20 bg-slate-900 flex items-center justify-center">
-                    {enemyPicks[idx] ? <Asset group="heroes" id={enemyPicks[idx]} size={64} catalog={catalog} /> : <span className="text-[11px] text-slate-600">{pos.label}</span>}
-                  </div>
-                  <div className="w-full bg-rose-950/80 py-1 text-center">
-                    <p className="text-[11px] font-black text-white truncate px-1">{foeStarters[idx]?.name || pos.label}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
 
+            <div className="space-y-2">
+              <div className="flex items-center justify-between bg-rose-950/40 border border-rose-800/50 px-3 py-1.5 rounded-xl">
+                <div className="flex gap-1">{[0, 1, 2, 3].map((i) => <div key={i} className="w-7 h-7 rounded bg-slate-950 border border-slate-700 overflow-hidden grayscale">{enemyBans[i] && <Asset group="heroes" id={enemyBans[i]} size={28} catalog={catalog} />}</div>)}</div>
+                <span className="text-xs font-black text-rose-300">{foeTeam.name}</span>
+              </div>
+              <div className="grid grid-cols-5 gap-1.5">
+                {POSITIONS.map((pos, idx) => (
+                  <div key={pos.key} className="rounded-lg bg-slate-950 border border-rose-900/60 overflow-hidden text-center">
+                    <div className="h-16 bg-slate-900 flex items-center justify-center">
+                      {enemyPicks[idx] ? <Asset group="heroes" id={enemyPicks[idx]} size={52} catalog={catalog} /> : <span className="text-[10px] text-slate-600">{pos.label}</span>}
+                    </div>
+                    <p className="bg-rose-950/80 py-1 text-[10px] font-black text-white truncate px-1">{foeStarters[idx]?.name}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
           {userPicks.filter(Boolean).length < 5 ? (
             <div className="space-y-2 pt-2 border-t border-slate-800">
               <input type="text" value={heroSearch} onChange={(e) => setHeroSearch(e.target.value)} placeholder={draftPhase === "ban" ? "Bấm chọn tướng muốn CẤM..." : "Bấm chọn tướng cho vị trí còn trống..."} className="w-full px-3 py-2 rounded-lg bg-slate-950 border border-slate-700 text-xs text-slate-100" />
@@ -291,26 +298,67 @@ export function AovManager({ rows, catalog }) {
               </div>
             </div>
           ) : (
-            <div className="p-3.5 rounded-xl bg-slate-950 border border-amber-600/60 space-y-2.5">
-              <p className="text-xs font-bold text-amber-400">Chỉ đạo chiến thuật trong trận (Tactical Call):</p>
+            <div className="p-3 rounded-xl bg-slate-950 border border-amber-600/60 flex flex-wrap items-center justify-between gap-3">
               <div className="flex flex-wrap gap-2">
-                {[["Ép giao tranh Caesar Bạo Chúa (+1.5)", 1.5], ["Chia người đẩy lẻ 2 cánh (+1.0)", 1.0], ["Đánh chậm bảo kê AD cuối game (+0.8)", 0.8]].map(([label, val]) => (
+                {[["Ép Caesar (+1.5)", 1.5], ["Đẩy lẻ 1-3-1 (+1.0)", 1.0], ["Bảo kê AD (+0.8)", 0.8]].map(([label, val]) => (
                   <button key={label} type="button" onClick={() => setTacticalBoost(val)} className={`px-3 py-1.5 rounded-lg text-xs ${tacticalBoost === val ? "bg-amber-600 text-white font-bold" : "bg-slate-800 text-slate-300"}`}>{label}</button>
                 ))}
               </div>
-              <button type="button" onClick={() => finishMatch(draftMatch, false)} className="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-bold text-white flex items-center gap-1.5"><Play size={14} /> Bắt đầu thi đấu ngay!</button>
+              <button type="button" onClick={() => finishMatch(draftMatch, false)} className="px-4 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-bold text-white flex items-center gap-1.5"><Play size={14} /> Vào trận (Xem trực tiếp)</button>
             </div>
           )}
         </div>
       )}
+
+      {liveReport && (() => {
+        const cur = liveReport.timeline[liveStep] || liveReport.timeline[0];
+        const isFinished = liveStep >= liveReport.timeline.length - 1;
+        return (
+          <div className="p-5 rounded-2xl bg-slate-950 border-2 border-emerald-500/70 space-y-4 shadow-2xl">
+            <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
+              <div className="flex items-center gap-2">
+                <TeamCrest short={liveReport.homeTeam?.short} color={liveReport.homeTeam?.color} size={32} />
+                <span className="text-sm font-black text-blue-400">{liveReport.homeTeam?.name}</span>
+                <span className="px-3 py-1 rounded bg-slate-900 font-black text-white text-sm">{cur.blueKills} — {cur.min} — {cur.redKills}</span>
+                <span className="text-sm font-black text-rose-400">{liveReport.awayTeam?.name}</span>
+                <TeamCrest short={liveReport.awayTeam?.short} color={liveReport.awayTeam?.color} size={32} />
+              </div>
+              <div className="flex items-center gap-2">
+                <button type="button" onClick={() => setLivePaused(!livePaused)} className="px-2.5 py-1 rounded bg-slate-800 text-xs text-slate-200 flex items-center gap-1"><Pause size={12} /> {livePaused ? "Tiếp" : "Dừng"}</button>
+                <button type="button" onClick={() => setLiveFast(!liveFast)} className={`px-2.5 py-1 rounded text-xs flex items-center gap-1 ${liveFast ? "bg-amber-600 text-white" : "bg-slate-800 text-slate-200"}`}><FastForward size={12} /> {liveFast ? "2x" : "1x"}</button>
+                <button type="button" onClick={() => { setLastReport(liveReport); setLiveReport(null); }} className="px-3 py-1 rounded bg-emerald-600 text-xs font-bold text-white">{isFinished ? "Xem Game Stats →" : "Bỏ qua tới KQ"}</button>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-center text-xs">
+              <div className="p-3 rounded-xl bg-slate-900 border border-slate-800">
+                <p className="text-slate-400">VÀNG HIỆN TẠI</p>
+                <p className="text-sm font-black text-amber-400 mt-1">{cur.blueGold.toLocaleString()} vs {cur.redGold.toLocaleString()}</p>
+              </div>
+              <div className="p-3 rounded-xl bg-emerald-950/40 border border-emerald-700/50">
+                <p className="text-emerald-400 font-bold">GIAO TRANH TẠI: ĐƯỜNG {cur.lane.toUpperCase()}</p>
+                <p className="text-slate-200 mt-1">{cur.text}</p>
+              </div>
+              <div className="p-3 rounded-xl bg-slate-900 border border-slate-800">
+                <p className="text-slate-400">CHỈ ĐẠO NÓNG GIỮA TRẬN</p>
+                <button type="button" onClick={() => setLiveStep(liveReport.timeline.length - 1)} className="mt-1 px-3 py-1 rounded bg-amber-600/80 hover:bg-amber-600 text-white font-bold">Tổng tấn công dứt điểm!</button>
+              </div>
+            </div>
+          </div>
+        );
+      })()}
       {lastReport && (
         <div className="p-5 rounded-2xl bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 border border-amber-500/50 space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-3">
-            <span className="text-xs font-black text-emerald-400">{lastReport.winnerId === lastReport.homeTeam?.id ? "VICTORY" : "DEFEAT"} · {lastReport.homeTeam?.name}</span>
+            <div className="flex items-center gap-2">
+              <TeamCrest short={lastReport.homeTeam?.short} color={lastReport.homeTeam?.color} size={30} />
+              <span className="text-xs font-black text-emerald-400">{lastReport.winnerId === lastReport.homeTeam?.id ? "VICTORY" : "DEFEAT"} · {lastReport.homeTeam?.name}</span>
+            </div>
             <span className="px-3 py-1 rounded bg-slate-950 border border-slate-700 text-sm font-black text-white">{lastReport.homeScore} — {lastReport.gameTime} — {lastReport.awayScore}</span>
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-2">
               <span className="text-xs font-black text-rose-400">{lastReport.awayTeam?.name} · {lastReport.winnerId === lastReport.awayTeam?.id ? "VICTORY" : "DEFEAT"}</span>
-              <button type="button" onClick={() => setLastReport(null)} className="text-xs text-slate-400 hover:text-white">Đóng</button>
+              <TeamCrest short={lastReport.awayTeam?.short} color={lastReport.awayTeam?.color} size={30} />
+              <button type="button" onClick={() => setLastReport(null)} className="text-xs text-slate-400 hover:text-white ml-2">Đóng</button>
             </div>
           </div>
 
@@ -364,7 +412,7 @@ export function AovManager({ rows, catalog }) {
       )}
 
       <div className="flex flex-wrap gap-2">
-        {[["overview", "Lịch đấu & BXH", Trophy], ["squad", "Đội hình & Tập luyện", Users], ["market", "TTCN & Rank Thách Đấu", Award], ["tactics", "Chiến thuật", Shield], ["editor", "Editor Tùy chỉnh", Edit3]].map(([key, label, Icon]) => (
+        {[["overview", "Lịch đấu & BXH", Trophy], ["squad", "Đội hình & Tập luyện", Users], ["market", "TTCN & 50 Tài năng Rank", Award], ["tactics", "5 Bảng Chiến thuật", Shield], ["editor", "Editor Tùy chỉnh", Edit3]].map(([key, label, Icon]) => (
           <button key={key} type="button" onClick={() => setSubTab(key)} className={`px-3.5 py-2 rounded-xl text-xs font-semibold flex items-center gap-1.5 ${subTab === key ? "bg-emerald-600 text-white" : "bg-slate-900 text-slate-300 border border-slate-800"}`}>
             <Icon size={14} /> {label}
           </button>
@@ -380,7 +428,7 @@ export function AovManager({ rows, catalog }) {
                 <p className="text-xs text-emerald-400">{nextMatch.stage} · Vòng {nextMatch.round}</p>
                 <p className="text-base font-bold text-slate-100">{career.teams.find((t) => t.id === nextMatch.homeId)?.name} <span className="text-slate-500">vs</span> {career.teams.find((t) => t.id === nextMatch.awayId)?.name}</p>
                 <div className="flex flex-wrap gap-2">
-                  <button type="button" onClick={() => startDraft(nextMatch)} className="px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-bold text-white flex items-center gap-1.5"><Swords size={14} /> Broadcast Ban/Pick & Thi đấu</button>
+                  <button type="button" onClick={() => startDraft(nextMatch)} className="px-3.5 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-bold text-white flex items-center gap-1.5"><Swords size={14} /> Broadcast Ban/Pick & Xem trực tiếp</button>
                   <button type="button" onClick={() => finishMatch(nextMatch, true)} className="px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-medium text-slate-200 flex items-center gap-1.5"><Zap size={14} /> Mô phỏng nhanh</button>
                 </div>
               </div>
@@ -391,7 +439,7 @@ export function AovManager({ rows, catalog }) {
             <div className="space-y-1.5">
               {leagueTeams.map((t, idx) => (
                 <div key={t.id} className={`flex items-center justify-between px-3 py-2 rounded-lg text-xs ${t.id === userTeam.id ? "bg-emerald-950/60 border border-emerald-700/60 font-bold text-emerald-300" : "bg-slate-950 text-slate-300"}`}>
-                  <span>#{idx + 1} · {t.name}</span><span>{t.wins}T - {t.losses}B ({t.points}đ)</span>
+                  <span className="flex items-center gap-2"><TeamCrest short={t.short} color={t.color} size={22} /> #{idx + 1} · {t.name}</span><span>{t.wins}T - {t.losses}B ({t.points}đ)</span>
                 </div>
               ))}
             </div>
@@ -429,20 +477,16 @@ export function AovManager({ rows, catalog }) {
       {subTab === "market" && (
         <div className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <div className="flex gap-2">
-              <button type="button" onClick={() => setMarketTab("soloq")} className={`px-3 py-1.5 rounded-lg text-xs font-bold ${marketTab === "soloq" ? "bg-amber-600 text-white" : "bg-slate-800 text-slate-300"}`}>BXH Thách Đấu (Solo Queue 20 Tài năng trẻ)</button>
-              <button type="button" onClick={() => setMarketTab("clubs")} className={`px-3 py-1.5 rounded-lg text-xs font-bold ${marketTab === "clubs" ? "bg-emerald-600 text-white" : "bg-slate-800 text-slate-300"}`}>Mua Tuyển thủ từ 24 CLB & Tự do</button>
+            <div className="flex flex-wrap gap-2">
+              {[["challenger", "Top 10 Thách Đấu"], ["grandmaster", "Đại Cao Thủ (20)"], ["master", "Cao Thủ Trẻ (20)"], ["clubs", "Mua từ 24 CLB & Tự do"]].map(([k, lbl]) => (
+                <button key={k} type="button" onClick={() => setMarketTab(k)} className={`px-3 py-1.5 rounded-lg text-xs font-bold ${marketTab === k ? "bg-amber-600 text-white" : "bg-slate-800 text-slate-300"}`}>{lbl}</button>
+              ))}
             </div>
-            {marketTab === "soloq" && (
-              <button type="button" onClick={() => {
-                const others = career.players.filter((p) => p.teamId !== "soloq");
-                updateCareer({ ...career, players: [...others, ...generateSoloQueue(20)] });
-              }} className="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-emerald-400 flex items-center gap-1.5"><RefreshCw size={13} /> Làm mới BXH Thách Đấu</button>
-            )}
+            <button type="button" onClick={() => updateCareer({ ...career, players: [...career.players.filter((p) => p.teamId !== "soloq"), ...generateSoloQueue(50)] })} className="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs text-emerald-400 flex items-center gap-1.5"><RefreshCw size={13} /> Làm mới 50 SoloQ</button>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-            {(marketTab === "soloq" ? career.players.filter((p) => p.teamId === "soloq") : career.players.filter((p) => p.teamId !== userTeam.id && p.teamId !== "soloq")).slice(0, 30).map((pl) => {
+            {(marketTab === "clubs" ? career.players.filter((p) => p.teamId !== userTeam.id && p.teamId !== "soloq") : career.players.filter((p) => p.teamId === "soloq" && p.rankTier === marketTab)).map((pl) => {
               const club = career.teams.find((t) => t.id === pl.teamId);
               return (
                 <div key={pl.id} className="p-3.5 rounded-xl bg-slate-900 border border-slate-800 flex items-center justify-between gap-3">
@@ -452,7 +496,7 @@ export function AovManager({ rows, catalog }) {
                       {pl.name} <span className="text-emerald-400">({POSITIONS.find((x) => x.key === pl.pos)?.label} · {pl.age}t)</span>
                     </p>
                     <p className="text-[11px] text-slate-400 mt-0.5">
-                      {club ? `CLB: ${club.name}` : pl.teamId === "soloq" ? "Cao thủ Solo Queue" : "Tuyển thủ Tự do"} · {pl.scouted ? `OVR ${pl.ovr} · POT ${pl.pot}` : "Chưa Scout chỉ số"} · Giá: <strong className="text-amber-400">{pl.price} Tỷ</strong>
+                      {club ? `CLB: ${club.name}` : pl.teamId === "soloq" ? "Tài năng trẻ SoloQ" : "Tự do"} · {pl.scouted ? `OVR ${pl.ovr} · POT ${pl.pot}` : "Chưa Scout"} · Giá: <strong className="text-amber-400">{pl.price} Tỷ</strong>
                     </p>
                   </div>
                   <div className="flex gap-1.5">
@@ -474,14 +518,13 @@ export function AovManager({ rows, catalog }) {
       )}
 
       {subTab === "tactics" && (
-        <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-4">
-          <h3 className="text-sm font-bold text-slate-100">Thiết lập Giáo án Chiến thuật Đội tuyển</h3>
-          {Object.entries(TACTIC_STYLES).map(([phase, opts]) => (
-            <div key={phase} className="space-y-1.5">
-              <p className="text-xs font-semibold text-emerald-400 uppercase">{phase === "early" ? "Đầu trận (Early Game)" : phase === "mid" ? "Giữa trận (Mid Game)" : "Cuối trận (Late Game)"}</p>
-              <div className="flex flex-wrap gap-2">
-                {opts.map((opt) => (
-                  <button key={opt.id} type="button" onClick={() => updateCareer({ ...career, tactics: { ...career.tactics, [phase]: opt.id } })} className={`px-3 py-2 rounded-lg text-xs border ${career.tactics[phase] === opt.id ? "bg-emerald-950/70 border-emerald-500 text-emerald-200 font-bold" : "bg-slate-950 border-slate-800 text-slate-400"}`}>{opt.label}</button>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          {TACTIC_GROUPS.map((grp) => (
+            <div key={grp.key} className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-2">
+              <p className="text-xs font-bold text-emerald-400">{grp.title}</p>
+              <div className="flex flex-col gap-1.5">
+                {grp.options.map((opt) => (
+                  <button key={opt.id} type="button" onClick={() => updateCareer({ ...career, tactics: { ...career.tactics, [grp.key]: opt.id } })} className={`px-3 py-2 rounded-lg text-xs text-left border ${career.tactics?.[grp.key] === opt.id ? "bg-emerald-950/70 border-emerald-500 text-emerald-200 font-bold" : "bg-slate-950 border-slate-800 text-slate-400"}`}>{opt.label}</button>
                 ))}
               </div>
             </div>
