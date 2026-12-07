@@ -6,6 +6,9 @@ import { Asset, AiBadge, Empty, Matchup, HeroDialog, Notes, Trends, LANE, REGION
 import Esports from "./esports";
 import { TeamBuilder } from "./team-builder";
 import { AiTools } from "./ai-tools";
+import { DomesticEsportsHub } from "./domestic-esports";
+import { AovManager } from "./manager";
+
 
 import { compareMetric, ESPORTS_EMPTY, HotBadge, METRICS, percent, rankMetrics, StatBars, StatSort } from "./esports-metrics";
 
@@ -17,6 +20,7 @@ const TABS = [
   ["trending", "Giáo án dị", Flame],
   ["esports", "Số liệu Giải đấu (Esports Analytics)", Trophy],
   ["notes", "Ghi chú đội", NotebookPen],
+  ["manager", "AOV Manager (HLV)", Trophy],
 ];
 
 export default function Hub({ catalog, heroes, trending, updatedAt, tournaments }) {
@@ -149,7 +153,8 @@ export default function Hub({ catalog, heroes, trending, updatedAt, tournaments 
         </section>}
         {tab === "trending" && <Trends rows={trending} region={region} catalog={catalog} />}
         {tab === "builder" && <><TeamBuilder rows={ranked} catalog={catalog} /><AiTools /></>}
-        {tab === "esports" && <Esports heroes={rows} tournaments={tournaments} catalog={catalog} onSelect={setSelected} />}
+        {tab === "esports" && <><DomesticEsportsHub /><Esports heroes={rows} tournaments={tournaments} catalog={catalog} onSelect={setSelected} /></>}
+        {tab === "manager" && <AovManager rows={ranked} catalog={catalog} />}
         {tab === "notes" && <Notes catalog={catalog} rows={ranked} />}
         <footer className="footer"><span><Swords size={15} /> AOV META HUB</span><span>Dữ liệu cộng đồng · Không phải trang chính thức của Garena</span></footer>
       </main>
