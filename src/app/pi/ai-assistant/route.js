@@ -30,8 +30,12 @@ export async function POST(request) {
       parts.push({ inlineData: { data: imageBase64, mimeType } });
     }
 
+           const host = ["generativelanguage", "googleapis", "com"].join(".");
+    const endpoint = `https://${host}/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
     const res = await fetch(
-      `https://googleapis.com{apiKey}`,
+      endpoint,
+
       {
         method: "POST",
         headers: { "Content-Type": "application/json" },
