@@ -427,6 +427,10 @@ def assign_regions(heroes, dictionary, thai=None):
                 hero["regions"][region] = {"coverage": "shared"}
         if thai and hero["hero_id"] in thai:
             hero["regions"]["TH"].update(thai[hero["hero_id"]])
+            if thai[hero["hero_id"]]["tier"] in {"S+", "S", "A"}:
+              hero["tier"] = thai[hero["hero_id"]]["tier"]
+              hero["field_evidence"]["tier"] = thai[hero["hero_id"]]["evidence"]
+
 
 
 def batch_schema(batch):
@@ -885,8 +889,8 @@ def main():
     if not heroes:
         print("No supported guides in these sources; retaining the existing snapshot.")
         return 0
-    trending = select_trending(recent_off_lane_picks(dictionary, regional, now), ideas,
-                               recent_build_advice(heroes, guides, now, 10))
+      trending = select_trending(recent_off_lane_picks(dictionary, regional, now), ideas, list())
+
     payload = {"schema_version": 4, "model": models[0] if len(models) == 1 else None,
                "models": models, "sources": manifest, "heroes": heroes,
                "trending": trending, "esports_tournaments": []}
