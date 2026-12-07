@@ -43,7 +43,7 @@ export default function Hub({ catalog, heroes, trending, updatedAt, tournaments 
     (a.tier ? TIERS.indexOf(a.tier) : TIERS.length) - (b.tier ? TIERS.indexOf(b.tier) : TIERS.length) ||
     (a.rank ?? Infinity) - (b.rank ?? Infinity));
   const pro = mode === "esports";
-  const statsFor = hero => pro ? hero.esports_stats : rankMetrics(hero, region);
+  const statsFor = hero => pro ? hero.esports_stats : rankMetrics(hero, "TH");
   const hasProStats = ranked.some(hero => METRICS.some(([key]) => percent(hero.esports_stats?.[key]) !== null)
     || percent(hero.esports_stats?.pro_presence) !== null);
   const leaderboard = [...ranked].sort((a, b) => {
