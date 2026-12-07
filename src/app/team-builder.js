@@ -6,12 +6,12 @@ import { Asset, LANE } from "./panels";
 
 const LANES_ORDER = ["top", "jungle", "mid", "adc", "support"];
 
-const ROLE_TRAITS = {
-  top: { damage: "Vật lý / Đấu sĩ", tank: 2, cc: 1, magic: 0, physical: 2 },
-  jungle: { damage: "Sát thủ / Cơ động", tank: 1, cc: 1, magic: 1, physical: 2 },
-  mid: { damage: "Sát thương Phép", tank: 0, cc: 2, magic: 3, physical: 0 },
-  adc: { damage: "Xạ thủ Chủ lực", tank: 0, cc: 0, magic: 0, physical: 3 },
-  support: { damage: "Mở giao tranh / Bảo kê", tank: 3, cc: 3, magic: 1, physical: 0 },
+const HERO_ARCHETYPE = {
+  top: { damage: "Đấu sĩ / Đẩy lẻ", tank: 2, cc: 1, magic: 0, physical: 2, late: 2 },
+  jungle: { damage: "Sát thủ / Cơ động", tank: 0.5, cc: 1, magic: 0.5, physical: 2.5, late: 1 },
+  mid: { damage: "Pháp sư / Cấu rỉa", tank: 0, cc: 2, magic: 3, physical: 0, late: 2 },
+  adc: { damage: "Xạ thủ Chủ lực", tank: 0, cc: 0, magic: 0, physical: 3, late: 3 },
+  support: { damage: "Trợ thủ / Mở giao tranh", tank: 2.5, cc: 2.5, magic: 0.5, physical: 0, late: 1 },
 };
 
 function normalizeText(str = "") {
@@ -91,30 +91,33 @@ export function TeamBuilder({ rows, catalog }) {
     lane,
     hero: rows.find((r) => r.hero_id === team[lane]),
   }));
-
   const filled = selectedEntries.filter((e) => e.hero);
   const missingLanes = selectedEntries.filter((e) => !e.hero).map((e) => e.lane);
-
-  const scores = filled.reduce(
-    (acc, { lane, hero }) => {
-      const trait = ROLE_TRAITS[lane] || ROLE_TRAITS.top;
+  const raw = filled.reduce(
+    (acc, { hero }) => {
+  const trait = HERO_ARCHETYPE[hero.lane] || HERO_ARCHETYPE.top;
       acc.physical += trait.physical;
       acc.magic += trait.magic;
       acc.tank += trait.tank;
       acc.cc += trait.cc;
-      return acc;
+  return acc;
     },
     { physical: 0, magic: 0, tank: 0, cc: 0 }
   );
-
+  const scores = {
+    physical: Math.min(100, Math.round((raw.physical / 8.5) * 100)),
+    magic: Math.min(100, Math.round((raw.magic / 6.5) * 100)),
+    tank: Math.min(100, Math.round((raw.tank / 5.5) * 100)),
+    cc: Math.min(100, Math.round((raw.cc / 6.0) * 100)),
+  };
   const targetLane = missingLanes[0];
   const suggestions = targetLane
     ? rows
         .filter((r) => r.lane === targetLane && !Object.values(team).includes(r.hero_id))
         .map((r) => {
-          const counterCount = enemies.filter((eId) => r.matchups?.favorable_against?.includes(eId)).length;
-          const tierWeight = r.tier === "S+" ? 4 : r.tier === "S" ? 3 : r.tier === "A" ? 2 : 1;
-          return { ...r, score: tierWeight + counterCount * 2, counterCount };
+  const counterCount = enemies.filter((eId) => r.matchups?.favorable_against?.includes(eId)).length;
+  const tierWeight = r.tier === "S+" ? 4 : r.tier === "S" ? 3 : r.tier === "A" ? 2 : 1;
+  return { ...r, score: tierWeight + counterCount * 2, counterCount };
         })
         .sort((a, b) => b.score - a.score)
         .slice(0, 4)
@@ -221,34 +224,30 @@ export function TeamBuilder({ rows, catalog }) {
             <h3 className="text-sm font-semibold text-emerald-400 flex items-center gap-2">
               <Shield size={16} /> Phân tích chỉ số đội hình
             </h3>
-            <div className="space-y-2 text-xs">
-              <div className="flex justify-between"><span>Sát thương Vật lý</span><span className="font-semibold text-amber-400">{Math.min(100, scores.physical * 15)}%</span></div>
-              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden"><div className="h-full bg-amber-500" style={{ width: `${Math.min(100, scores.physical * 15)}%` }} /></div>
+                       <div className="space-y-2 text-xs">
+              <div className="flex justify-between"><span>Sát thương Vật lý</span><span className="font-semibold text-amber-400">{scores.physical}%</span></div>
+              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden"><div className="h-full bg-amber-500" style={{ width: `${scores.physical}%` }} /></div>
 
-              <div className="flex justify-between"><span>Sát thương Phép</span><span className="font-semibold text-indigo-400">{Math.min(100, scores.magic * 22)}%</span></div>
-              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden"><div className="h-full bg-indigo-500" style={{ width: `${Math.min(100, scores.magic * 22)}%` }} /></div>
+              <div className="flex justify-between"><span>Sát thương Phép</span><span className="font-semibold text-indigo-400">{scores.magic}%</span></div>
+              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden"><div className="h-full bg-indigo-500" style={{ width: `${scores.magic}%` }} /></div>
 
-              <div className="flex justify-between"><span>Chống chịu & Mở giao tranh</span><span className="font-semibold text-emerald-400">{Math.min(100, scores.tank * 16)}%</span></div>
-              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden"><div className="h-full bg-emerald-500" style={{ width: `${Math.min(100, scores.tank * 16)}%` }} /></div>
+              <div className="flex justify-between"><span>Chống chịu & Mở giao tranh</span><span className="font-semibold text-emerald-400">{scores.tank}%</span></div>
+              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden"><div className="h-full bg-emerald-500" style={{ width: `${scores.tank}%` }} /></div>
 
-              <div className="flex justify-between"><span>Hiệu ứng khống chế (CC)</span><span className="font-semibold text-sky-400">{Math.min(100, scores.cc * 15)}%</span></div>
-              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden"><div className="h-full bg-sky-500" style={{ width: `${Math.min(100, scores.cc * 15)}%` }} /></div>
+              <div className="flex justify-between"><span>Hiệu ứng khống chế (CC)</span><span className="font-semibold text-sky-400">{scores.cc}%</span></div>
+              <div className="w-full h-2 bg-slate-800 rounded-full overflow-hidden"><div className="h-full bg-sky-500" style={{ width: `${scores.cc}%` }} /></div>
             </div>
 
             <div className="pt-2 border-t border-slate-800 space-y-1.5 text-xs">
-              {scores.tank < 3 && (
-                <p className="text-amber-400 flex items-center gap-1.5"><AlertTriangle size={14} /> Thiếu tuyến trên chống chịu, dễ bị team địch càn lướt.</p>
-              )}
-              {scores.magic < 2 && (
-                <p className="text-amber-400 flex items-center gap-1.5"><AlertTriangle size={14} /> Thiếu sát thương phép, địch lên nhiều giáp vật lý sẽ khó đánh.</p>
-              )}
-              {scores.tank >= 3 && scores.magic >= 2 && filled.length === 5 && (
-                <p className="text-emerald-400 flex items-center gap-1.5"><CheckCircle2 size={14} /> Đội hình cân bằng công thủ, đủ sát thương hỗn hợp và mở giao tranh!</p>
+              {scores.tank < 45 && <p className="text-amber-400 flex items-center gap-1.5"><AlertTriangle size={14} /> Đội hình mỏng, thiếu dàn chắn tuyến đầu để mở giao tranh hoặc che chủ lực.</p>}
+              {scores.magic < 35 && <p className="text-amber-400 flex items-center gap-1.5"><AlertTriangle size={14} /> Quá thiên về sát thương vật lý, dễ bị team địch lên nhiều giáp khắc chế.</p>}
+              {scores.physical < 35 && <p className="text-amber-400 flex items-center gap-1.5"><AlertTriangle size={14} /> Thiếu sát thương vật lý duy trì để ăn mục tiêu lớn (Caesar/Rồng) và đẩy trụ nhanh.</p>}
+              {scores.cc < 40 && <p className="text-amber-400 flex items-center gap-1.5"><AlertTriangle size={14} /> Thiếu khống chế cứng, rất khó bắt chết các sát thủ cơ động bên địch.</p>}
+              {scores.tank >= 45 && scores.magic >= 35 && scores.physical >= 35 && scores.cc >= 40 && filled.length === 5 && (
+                <p className="text-emerald-400 flex items-center gap-1.5"><CheckCircle2 size={14} /> Đội hình công thủ toàn diện, sát thương hỗn hợp chuẩn bài đánh giải!</p>
               )}
             </div>
-          </div>
-
-          <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-3">
+            <div className="p-4 rounded-xl bg-slate-900 border border-slate-800 space-y-3">
             <h3 className="text-sm font-semibold text-amber-400 flex items-center gap-2">
               <Sparkles size={16} /> {targetLane ? `Gợi ý chốt vị trí ${LANE[targetLane]}` : "Đội hình đã đủ 5 vị trí"}
             </h3>
