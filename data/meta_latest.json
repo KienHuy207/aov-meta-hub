@@ -9,21 +9,21 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Đấu Trường Danh Vọng",
-      "url": "https://www.youtube.com/watch?v=ucDAAVne9Tw",
-      "title": "Nhiều lúc muốn thế lắm nhưng cũng đành chịu....",
-      "published_at": "2026-12-07T14:30:21+00:00",
+      "url": "https://www.youtube.com/watch?v=X2TuxdTWScA",
+      "title": "Backdoor bất thành, SGP rơi vào thế đường cùng | Góc nhìn tuyển thủ",
+      "published_at": "2026-12-08T04:34:29+00:00",
       "status": "metadata_only",
-      "error": "YtDlpFailed"
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "Lai Bâng",
-      "url": "https://www.youtube.com/watch?v=ZO3Uxz9lc7Y",
-      "title": "🔴 LAI BÂNG: 8/12 21:00 vs DK Khi Bo5",
-      "published_at": "2026-12-07T15:09:41+00:00",
+      "url": "https://www.youtube.com/watch?v=f4CEv4qW-ow",
+      "title": "🔴 LAI BÂNG: 8/12 21:00 vs DK Khi Bo5 ,,,,,",
+      "published_at": "2026-12-07T19:14:50+00:00",
       "status": "metadata_only",
-      "error": "YtDlpFailed"
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "VN",
@@ -33,7 +33,7 @@
       "title": "🔴LIVE: TEAM HẾT THỜI vs SAIGON PHANTOM | SIÊU TÂM ĐIỂM CUỐI TUẦN.",
       "published_at": "2026-12-06T18:10:09+00:00",
       "status": "metadata_only",
-      "error": "YtDlpFailed"
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "VN",
@@ -47,11 +47,11 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=DKmM3n6HsPw",
-      "title": "แบงก์หาแก้! ส่องจอนักแข่ง EA NBank กับ Sinestrea & Astrid สับของสวนคืนอีกฝั่งในนาทีบาป! #RoV #Shorts",
-      "published_at": "2026-12-07T14:00:09+00:00",
+      "url": "https://www.youtube.com/watch?v=AZ0aJYY6Z1A",
+      "title": "ขอเจอสักแมตช์!🔥 มาดูกันว่าเหล่านักแข่ง RoV อยากเผชิญหน้ากับใครมากที่สุดในศึก AIC 2026🏆 #RoV #Shorts",
+      "published_at": "2026-12-08T04:00:14+00:00",
       "status": "metadata_only",
-      "error": "YtDlpFailed"
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "TH",
@@ -78,7 +78,7 @@
       "title": "【選手介紹】破風之刃！盤點 AIC 2026世界賽最具統治力的五位野王！⚡《Garena傳說對決》",
       "published_at": "2026-12-07T13:00:21+00:00",
       "status": "metadata_only",
-      "error": "YtDlpFailed"
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "TW",
@@ -88,7 +88,7 @@
       "title": "「Neil」｜好久不見來開一下聊天台~｜ROV.AOV 傳說對決 Liên Quân",
       "published_at": "2025-08-04T13:04:02+00:00",
       "status": "metadata_only",
-      "error": "YtDlpFailed"
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "TW",
@@ -98,7 +98,7 @@
       "title": "8/27 剛團練完 聽說新版達爾西超強",
       "published_at": "2026-08-27T16:40:09+00:00",
       "status": "metadata_only",
-      "error": "YtDlpFailed"
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "TW",
@@ -4110,13 +4110,17 @@
       ],
       "pro_tips": [
         {
-          "tip": "Giai đoạn đầu rất yếu nên cần ôm trụ farm lính thấp. Sử dụng đòn đánh thường thứ 4 để kích hoạt nội tại Sắc Lẻm giúp hồi máu và trụ đường bền bỉ cho đến khi có đủ trang bị.",
+          "tip": "Giai đoạn đầu rất yếu nên cần ôm trụ farm thấp. Sử dụng đòn đánh thường thứ 4 để kích hoạt nội tại Sắc Lẻm giúp hồi máu và trụ đường. Chỉ nên áp sát bằng Kiếm Vũ khi đã có đủ trang bị để gây sát thương chuẩn.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
               "source_url": "https://aov-builds.com/tuong/airi/",
               "quote": "Airi rất yếu ở giai đoạn đầu game vì vị tướng này cần đồ để có thể gây nhiều sát thương cũng như khả năng hồi phục vì vậy sự lựa chọn tốt nhất là anh em nên chọn đi solo đường tà thần Caesar. Airi rất khó để đi gank hoặc phòng thủ trước nhưng pha tấn công trong giai đoạn này nên anh em hãy tập trung farm lính thấp và ôm tru tránh giao tranh. Hãy khéo léo sử dụng đòn đánh thường thứ 4 để hồi máu từ nội tại Sắc Lẻm nhằm trụ đường. Anh em "
+            },
+            {
+              "source_url": "https://aov-builds.com/khac-che/airi/",
+              "quote": "Ryoma, Lữ Bố, Omen ở đường Caesar, Murad, Keera, Nakroth khi đi rừng, Aleister, Liliana ở đường giữa và Arum, Baldum, Gildur ở vị trí trợ thủ. Tướng Đấu Sĩ Đi Top Khắc Chế Airi Ryoma Lữ Bố Omen Ryoma Airi phải áp sát bằng Kiếm Vũ rồi mới tung được Long Kiếm , và đó chính là lúc Ryoma phản đòn tốt nhất. Chiêu 1 Thần Hành Bách Biến cho Ryoma nhảy lùi lại rồi chém một đường mạnh, vừa giãn khoảng cách vừa gây sát thương, trúng tướng địch cò"
             }
           ]
         }
@@ -4653,7 +4657,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng Chiêu 2 để dọn lính nhanh và đảo đường gank sớm với Giày Hermes. Nếu bị ép đường, dùng Chiêu 1 chặn lính từ xa để bảo vệ trụ.",
+          "tip": "Sử dụng chiêu 2 Ma trận thống khổ để dọn lính nhanh và đảo đường gank sớm với Giày Hermes. Nếu bị ép đường, dùng chiêu 1 Vách ngăn hắc ám để chặn lính từ xa, tránh để mất trụ quá sớm.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -5195,7 +5199,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng Chiêu 1 để kiểm tra bụi cỏ và cấu rỉa từ xa. Đầu trận nên đảo đường hỗ trợ rừng kiểm soát tầm nhìn sau khi dọn lính đường giữa, nhưng tránh đi lẻ do lượng máu khởi điểm thấp.",
+          "tip": "Tận dụng chiêu 1 để kiểm soát tầm nhìn và cấu rỉa đầu trận. Tránh đi lẻ do lượng máu giấy, ưu tiên bảo vệ chủ lực nếu họ bị săn đuổi hoặc đảo rừng kiểm soát vị trí đối phương khi đã dọn xong lính.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -5793,7 +5797,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng Chiêu 1 cường hóa để gây sát thương diện rộng và hồi máu khi đẩy lính. Sau khi dọn lính nhanh, hãy tận dụng cổng dịch chuyển hoặc quấy rối rừng đối phương để tạo lợi thế.",
+          "tip": "Ép đường ngay từ đầu bằng chiêu 1 Kiếm lưu ngân cường hóa để dọn lính và hồi máu. Sau khi đẩy lính nhanh, hãy tận dụng cổng dịch chuyển hoặc di chuyển vào rừng đối phương để quấy rối và hỗ trợ đồng đội.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -6634,7 +6638,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm an toàn đầu trận, dùng Chiêu 1 để cấu rỉa và hồi phục. Tận dụng khả năng hồi máu từ Chiêu 2 khi rời giao tranh để duy trì sự hiện diện tại đường mà không cần về tế đàn.",
+          "tip": "Tập trung farm an toàn đầu trận, dùng chiêu 1 Tàng đao kích để cấu rỉa và hồi phục. Tận dụng khả năng hồi máu từ chiêu 2 Liên hoàn cước khi rời giao tranh để có thể nhanh chóng quay lại tiếp tục bám trụ đường.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -7174,7 +7178,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Giữ khoảng cách an toàn, dùng Chiêu 1 và 2 để cấu rỉa hoặc kiểm tra bụi. Tận dụng khả năng vượt địa hình của Chiêu 2 để thực hiện các pha gank bất ngờ từ góc khuất.",
+          "tip": "Giữ khoảng cách và dùng chiêu 1, chiêu 2 để cấu rỉa hoặc check bụi từ xa. Tận dụng khả năng vượt địa hình của chiêu 2 để gank bất ngờ và tạo lá chắn bảo vệ chủ lực khi bị áp sát.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -7621,7 +7625,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng đòn đánh thường cường hóa sau khi dùng chiêu để tối ưu sát thương. Đầu trận nên ăn bùa xanh trước và dùng Chiêu 1 vào không trung để tích nội tại Long Lực lên mốc 3 giúp farm rừng nhanh hơn.",
+          "tip": "Tận dụng đòn đánh thường cường hóa vừa được tăng sát thương (90 + 0.5 công vật lý thêm). Khi farm rừng, dùng chiêu 1 vào không trung để tích 3 chấm nội tại, giúp tối ưu tốc độ dọn quái nhờ chí mạng và hồi chiêu.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -8115,7 +8119,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Khi đi trợ thủ, hãy đứng trước xạ thủ để nhận sát thương và nhặt vàng từ nội tại trang bị hỗ trợ. Đợi đối phương sơ hở khi ăn lính để tung Chiêu 1 làm chậm và hất tung chính xác.",
+          "tip": "Khi đi trợ thủ, ưu tiên lên Đại địa hồi huyết và đứng trước xạ thủ gánh sát thương. Chỉ tung chiêu 1 khi xạ thủ địch bước lên ăn lính để tối ưu khả năng làm chậm và hất văng, đồng thời không tranh last hit của đồng đội.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -8491,7 +8495,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chủ động trao đổi chiêu thức và đẩy lính nhanh bằng Chiêu 2 để đi gank hoặc quấy phá rừng địch. Nội tại Uy dũng cung cấp khả năng hồi phục tốt giúp Arthur trụ vững trong các pha va chạm sớm.",
+          "tip": "Chủ động trao đổi chiêu thức sớm nhờ nội tại hồi phục Uy dũng. Nâng chiêu 2 Thần vật hộ thân đầu tiên để dọn lính nhanh và quấy phá rừng địch, tạo áp lực khiến đối phương không thể thoải mái farm.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -9017,7 +9021,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tích đủ 3 linh thú từ Chiêu 1 để tối ưu hóa sát thương và khống chế từ Chiêu 2. Tận dụng khả năng hồi máu cận chiến từ nội tại để chủ động ép đường và trao đổi chiêu thức ngay từ cấp 1.",
+          "tip": "Đánh chủ động ngay từ cấp 1 để tích đủ 3 linh thú từ chiêu 1, sau đó dùng chiêu 2 gây sát thương diện rộng và hiệu ứng khống chế. Tận dụng khả năng hồi máu từ nội tại để liên tục trao đổi chiêu thức có lợi.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -9391,7 +9395,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Khi đi rừng, hãy kéo bùa và quái nhỏ lại gần nhau để dùng Chiêu 1 chém trúng cả hai, giúp tăng tốc độ farm. Phối hợp với đồng đội ăn mục tiêu lớn ngay khi đạt cấp 4.",
+          "tip": "Khi đi rừng, hãy kéo bùa xanh và bọ lại gần nhau để chiêu 1 Bạt Kiếm trúng cả hai, giúp tăng tốc độ farm. Cố gắng đạt cấp 4 sớm để phối hợp gank các đường địch đẩy cao hoặc ăn mục tiêu lớn.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -9779,7 +9783,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng cơ chế máu ảo từ nội tại để chủ động đổi máu với đối thủ. Sử dụng Chiêu 1 để làm choáng và đánh thường hồi lại lượng máu đã mất trong giao tranh.",
+          "tip": "Tận dụng nội tại Biển sâu chúc phúc để đổi máu liên tục; dùng chiêu 1 nhảy vào làm choáng rồi đánh thường để hồi lại máu ảo. Nếu địch gần tường, dùng chiêu 2 phóng vào địa hình để lướt tới và kéo mục tiêu.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -10149,7 +10153,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Nên đi theo hỗ trợ tướng đi rừng hoặc đường giữa có khả năng lăn cầu tuyết mạnh. Sử dụng Chiêu 2 để nhập thân và Chiêu 1 để hỗ trợ dọn lính, cấu rỉa và kiểm tra bụi an toàn.",
+          "tip": "Đi theo hỗ trợ rừng hoặc mid có chất tướng mạnh đầu trận để lăn cầu tuyết. Sử dụng chiêu 2 nhập thân và chiêu 1 để hỗ trợ dọn lính, cấu rỉa và check bụi an toàn cho đồng minh.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -10570,7 +10574,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Giữ vị trí an toàn phía sau và sử dụng kỹ năng tầm xa để dọn lính. Do lượng máu thấp, tuyệt đối không đẩy đường quá cao để tránh bị sát thủ đối phương bắt lẻ.",
+          "tip": "Giữ vị trí an toàn phía sau và dùng chiêu thức tầm xa để dọn lính do lượng máu rất mỏng. Tập trung farm và kiểm soát đường để sớm có trang bị, tránh đẩy cao quá mức dễ bị gank và lên bảng đếm số.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -12645,7 +12649,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng ưu thế sát thương và hồi phục mạnh đầu trận để ép đường Tà thần. Chủ động trao đổi chiêu thức liên tục nhằm tạo khoảng trống đảo đường hỗ trợ đồng đội.",
+          "tip": "Tận dụng sức mạnh lớn và khả năng hồi phục mạnh mẽ ở đầu và giữa trận để ép đường Tà thần. Chủ động tạo áp lực liên tục nhằm hạ gục đối thủ hoặc tạo khoảng trống để đảo đường hỗ trợ các khu vực khác.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -13302,7 +13306,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm lính và quái để đạt ngưỡng sức mạnh từ món đồ thứ 3. Sử dụng chiêu thức để kích hoạt đòn đánh thường cường hóa giúp dọn lính nhanh và tăng độ cơ động khi di chuyển qua các bãi quái.",
+          "tip": "Tập trung farm lính và quái ở đầu trận để đạt ngưỡng sức mạnh từ món đồ thứ 3. Sử dụng mọi chiêu thức để kích hoạt đòn đánh thường cường hóa giúp dọn lính nhanh hơn và tăng độ cơ động khi di chuyển qua các bãi quái.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -41190,8 +41194,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/mina-sp/",
-            "quote": "Mina đi Trợ thủ đang ở tier A (Mạnh) , hạng 10/34 trong đường Trợ thủ, điểm tổng hợp 3,52/5. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Mina Tank"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -41282,8 +41290,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/mina",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -41291,7 +41299,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -68128,12 +68136,44 @@
       "published_at": "2026-11-25T07:52:58+00:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tận dụng đợt tăng sát thương đòn đánh cường hóa (lên 90 + 0.5 công vật lý thêm) để thực hiện các pha dồn sát thương nhanh vào chủ lực đối phương.",
-      "counter": "Sử dụng các tướng có khống chế cứng hoặc bảo kê mạnh để ngắt nhịp đu dây của Aoi trước khi cô kịp tung đòn đánh cường hóa.",
+      "idea": "Tận dụng đợt tăng sức mạnh nội tại (tăng sát thương cơ bản và tỷ lệ công vật lý thêm) để dồn sát thương nhanh hơn trong các pha gank đầu trận.",
+      "counter": "Sử dụng các tướng có khống chế cứng hoặc bảo kê mạnh để ngăn chặn Aoi áp sát dồn combo đòn đánh thường cường hóa.",
       "citations": [
         {
           "source_url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-26-11-2026/",
           "quote": "Aoi Lý do chỉnh sửa: “ Tăng ST Đòn đánh thường cường hóa của Aoi “ Chỉnh cụ thể: Nội tại: ST thêm: 60(+10/cấp tướng)(+0.45 Công vật lý thêm) STVL → 90(+10/cấp tướng)(+0.5 Công vật lý thêm) STVL Preyta Lý do chỉnh sửa: “ Giảm ST do Dấu ấn bùng nổ của Preyta “ Chỉnh cụ thể: Nội tại: ST nổ Dấu ấn: 210(+15/cấp tướng)(+0.4 Công phép) ST Phép→ 180(+13/cấp tướng)(+0.3 Công"
+        }
+      ]
+    },
+    {
+      "hero_id": "aoi",
+      "region": "TH",
+      "lane": "jungle",
+      "published_at": "2026-11-26T00:00:00+00:00",
+      "kind": "synthesized",
+      "provenance": "ai",
+      "idea": "Khai thác việc tăng chỉ số cộng thêm từ công vật lý (lên 0.5) để ưu tiên các trang bị thuần sát thương, tối ưu hóa khả năng dứt điểm mục tiêu yếu máu.",
+      "counter": "Lên các trang bị tăng giáp sớm để giảm thiểu lượng sát thương vật lý cộng thêm rất lớn từ nội tại mới của Aoi.",
+      "citations": [
+        {
+          "source_url": "https://www.rov.in.th/patch-notes/hotfix261126",
+          "quote": "Aoi (Buff) ความคิดเห็นจากผู้พัฒนา: เพิ่มความเสียหายของการโจมตีปกติที่ได้รับการเสริมพลังของ Aoi รายละเอียด: สกิลติดตัว - โบนัสความเสียหาย: 60(+10/Lv)(+0.45 โบนัส AD) → 90(+10/Lv)(+0.5 โบนัส AD) Preyta (Nerf) ความคิดเห็นจากผู้พัฒนา: ลดความเสียหายที่เกิดจากเครื่องหมายของ Preyta โดยตรงลงเล็กน้อย รายละเอียด: สกิลติดตัว - ความเสียหายเบิร์ส: 210(+15/Lv)(+0.4Ap) → 180(+13/L"
+        }
+      ]
+    },
+    {
+      "hero_id": "aoi",
+      "region": "TW",
+      "lane": "jungle",
+      "published_at": "2026-11-26T00:00:00+00:00",
+      "kind": "synthesized",
+      "provenance": "ai",
+      "idea": "Tập trung vào việc tích lũy trang bị công vật lý để tận dụng tỷ lệ 50% công vật lý thêm từ nội tại Long Chúc, giúp các đòn đánh sau chiêu thức cực kỳ uy lực.",
+      "counter": "Cần chú ý né tránh các đòn đánh thường sau khi Aoi sử dụng chiêu thức để không phải nhận lượng sát thương đột biến vừa được tăng.",
+      "citations": [
+        {
+          "source_url": "https://moba.garena.tw/news/show/5793",
+          "quote": "星葵 提高了星葵強化普攻的傷害。 被動 龍祝 額外傷害：60 ( 每等級+10 )( +45% 額外物理加成 ) → 90 ( 每等級+10 )( +50%額外物理加成 ) 瘟疫騎士 普雷塔 適當降低了普雷塔由印記直接造成的傷害。 ​​ 被動 流毒衍變 印記爆發傷害：210（每等級+15）（+40% 魔法加成） → 180（每等級+13）（+30% 魔法加成） 印記持續傷害：16（每等級+1）（+3% 魔法加成） → 12（每等級+1）（+2.5% 魔法加成） 其他調整與改良 1. 修復了刀鋒寶貝神劍：凰來造型 一技能空放無鳳凰音效、全技能鳳凰音效不明顯的問題 2. 修復了衝浪過程中撞到野怪時偶現卡頓、遊戲卡住幾秒，並異常刷新衝浪冷卻的問題 3. 修復了凱撒先鋒最後一波兵線死亡後提示未消失的問題 4. 修復了司空震局內施放普"
         }
       ]
     },
@@ -68219,5 +68259,5 @@
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-07T17:55:25+00:00"
+  "updated_at": "2026-12-08T05:55:23+00:00"
 }
