@@ -9,9 +9,9 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Đấu Trường Danh Vọng",
-      "url": "https://www.youtube.com/watch?v=cwkkhCWpi_M",
-      "title": "🔴 TRỰC TIẾP: BANMEI GAMING vs HONG KONG ATTITUDE | SWISS STAGE | AIC 2026 (NGÀY 09/12)",
-      "published_at": "2026-12-09T17:42:30+00:00",
+      "url": "https://www.youtube.com/watch?v=HxUSMlF0LdY",
+      "title": "Xả sát thương cực gắt với Violet, Fong có được Mega kill đầu tiên tại AIC 2026 💪",
+      "published_at": "2026-12-10T06:59:37+00:00",
       "status": "metadata_only",
       "error": "YouTubeBlockedOrRateLimited"
     },
@@ -19,9 +19,9 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Lai Bâng",
-      "url": "https://www.youtube.com/watch?v=XC9GV9bVJHU",
-      "title": "🔴 LAI BÂNG REACTION: TEAM TRẦN BÌNH vs TEAM TÀI ENZO",
-      "published_at": "2026-12-09T17:36:04+00:00",
+      "url": "https://www.youtube.com/watch?v=m2OD5QfJc0g",
+      "title": "🔴 LAI BÂNG COSTREAM: BOOM ESPORTS vs BOX GAMING | SWISS STAGE | AIC 2026 (NGÀY 10/12)",
+      "published_at": "2026-12-10T10:10:52+00:00",
       "status": "metadata_only",
       "error": "YouTubeBlockedOrRateLimited"
     },
@@ -47,9 +47,9 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=x4sJyZiqiLA",
-      "title": "การแข่งขัน RoV นานาชาติ AIC 2026 | รอบ Swiss Stage Day 5",
-      "published_at": "2026-12-09T17:37:37+00:00",
+      "url": "https://www.youtube.com/watch?v=y_Om92Gg1Mk",
+      "title": "พะ...พี่เห็นหนูด้วยหรอคะ?😰 #RoV #Shorts",
+      "published_at": "2026-12-10T11:12:35+00:00",
       "status": "metadata_only",
       "error": "YouTubeBlockedOrRateLimited"
     },
@@ -74,9 +74,9 @@
       "region": "TW",
       "kind": "youtube",
       "name": "Garena 傳說對決",
-      "url": "https://www.youtube.com/watch?v=gPUWdqcO0Sc",
-      "title": "AIC 2026 瑞士輪W2D1－2026/12/09《Garena 傳說對決》",
-      "published_at": "2026-12-09T17:38:22+00:00",
+      "url": "https://www.youtube.com/watch?v=sCx8_1_Z4g0",
+      "title": "🌪️AIC 2026 ｜ONE 火車團丟丟 KOG，哎呦蹦康來​#AIC2026 #EPICliveson #傳說對決 #GCS起風了#INFO #訪問",
+      "published_at": "2026-12-10T08:55:27+00:00",
       "status": "metadata_only",
       "error": "YouTubeBlockedOrRateLimited"
     },
@@ -68776,46 +68776,6 @@
       ]
     },
     {
-      "hero_id": "evita",
-      "region": "TW",
-      "lane": "mid",
-      "published_at": "2026-11-26T00:00:00+00:00",
-      "kind": "synthesized",
-      "provenance": "ai",
-      "idea": "Duy trì vị trí an toàn phía sau lính và cắm mắt bụi cỏ hai bên để tránh bị gank bất ngờ.",
-      "counter": "Chọn Dirak sử dụng Lô cốt tử quang để chặn đứng các luồng đạn từ chiêu 1 của Evita, sau đó phản công bằng Pháo tử quang.",
-      "citations": [
-        {
-          "source_url": "https://moba.garena.tw/news/show/5793",
-          "quote": "艾薇塔指示器不顯示的問題 8. 修復了緋淚大招鏡頭偏移量不足的問題 9. 修復了刀鋒寶貝造型引發對戰前介面卡頓的問題"
-        },
-        {
-          "source_url": "https://aov-builds.com/khac-che/evita/",
-          "quote": "Dirak, D’Arcy ở đường giữa, Triệu Vân, Nakroth khi đi rừng, Amily ở đường Caesar và Grakk ở vị trí trợ thủ. Tướng Pháp Sư Đi Mid Khắc Chế Evita Dirak D'arcy Dirak Chiêu 3 Lô cốt tử quang của Dirak dựng tấm chắn năng lượng chặn đứng mọi phát đạn của kẻ địch, nên các đạn năng lượng bắn ra khi Bộc phá hắc ám của Evita phát nổ không làm gì được Dirak lúc này. Sau đó Dirak dùng chiêu 4 Pháo tử quang bắn Pháo tử quang, gây sát thương cực lớn "
-        }
-      ]
-    },
-    {
-      "hero_id": "ignis",
-      "region": "TW",
-      "lane": "mid",
-      "published_at": "2026-11-26T00:00:00+00:00",
-      "kind": "synthesized",
-      "provenance": "ai",
-      "idea": "Tận dụng đợt tăng sức mạnh cho nội tại Thánh Hỏa và chiêu 1 để trụ đường tốt hơn nhờ lượng hồi phục tăng theo cấp và sát thương phép cộng thêm cao hơn.",
-      "counter": "Sử dụng Liliana để né Hỏa Cầu bằng Biến ảnh hoán hình, tận dụng trạng thái miễn khống khi đổi dạng để vô hiệu hóa dấu ấn hỏa hồn.",
-      "citations": [
-        {
-          "source_url": "https://moba.garena.tw/news/show/5793",
-          "quote": "伊耿士 提高了伊耿士觸發印記時獲得的治療，同時提高了他的一技能傷害。 被動 聖焰 恢復自身生命值：90 ( 每等級+6 )( +14%魔法加成 ) → 95 ( 每等級+7 )( +15%魔法加成 ) 一技能 火焰衝擊 基礎傷害：425/475/525/575/625/675 ( +60%魔法傷害 ) → 425/510/595/680/765/850 ( +70%魔法加成 ) 琉影龍痕 星葵 提高了星葵強化普攻的傷害。 被動 龍祝 額外傷害：60 ( 每等級+10 )( +45% 額外物理加成 ) → 90 ( 每等級+10 )( +50%額外物理加成 ) 瘟疫騎士 普雷塔 適當降低了普雷塔由印記直接造成的傷害。 ​​ 被動 流毒衍變 印記爆發傷害：210（每等級+15）（+40% 魔法加成） → 180（每等級+13）（+"
-        },
-        {
-          "source_url": "https://aov-builds.com/khac-che/ignis/",
-          "quote": "Liliana, Lauriel ở đường giữa, Florentino ở đường Caesar, Ngộ Không khi đi rừng, Violet ở đường Rồng và Enzo ở vị trí trợ thủ. Tướng Pháp Sư Đi Mid Khắc Chế Ignis Liliana Lauriel Liliana Ignis phải ném trúng Hỏa Cầu mới gắn được Hỏa Hồn , còn Liliana có Biến ảnh hoán hình để lướt đi và đổi dạng, trong lúc tung chiêu được miễn khống và miễn thương, nên cú choáng 0.75 giây của Hỏa Hoạn hay một phát Hỏa trận đúng lúc đều có thể bị né. Ở dạ"
-        }
-      ]
-    },
-    {
       "hero_id": "lu-bo",
       "region": "VN",
       "lane": "top",
@@ -68856,42 +68816,6 @@
       ]
     },
     {
-      "hero_id": "rouie",
-      "region": "TW",
-      "lane": "support",
-      "published_at": "2026-11-26T00:00:00+00:00",
-      "kind": "synthesized",
-      "provenance": "ai",
-      "idea": "Tận dụng cơ chế mới của chiêu cuối Thánh vực giúp tạo lá chắn lớn cho đồng đội trong 8 giây để lật ngược thế cờ khi giao tranh tổng.",
-      "counter": "Sử dụng các tướng có khả năng đẩy lùi hoặc khống chế cứng để ngăn đồng đội của Rouie bước vào vòng dịch chuyển.",
-      "citations": [
-        {
-          "source_url": "https://moba.garena.tw/news/show/5793",
-          "quote": "若伊 大招新增護盾效果來強化團隊增益。 大招 聖域守心 新增效果： 範圍內友方獲得 300/450/600（+45% 魔法加成）護盾，持續 8 秒 獵魔者 凡恩 改良了凡恩的印記遞減機制。 被動 獵手 新增效果： 印記逐層遞減（每 1 秒掉落一層） 伴月舞者 葉娜 提高了葉娜從被動中獲得的護盾，並適當加強了二技能。 被動 月半而盈 基礎護盾：200（每等級+100）（+140% 物理加成） → 280（每等級+140）（+180% 物理加成） 二技能 月痕（環刃形態） 基礎傷害：130/150/170/190/210/230 ( +68%物理加成 ) → 140/168/196/224/252/280 ( +75%物理加成 ) 月旋（雙刃形態） 冷卻時間：12 秒（無隨等級變化）→ 12/11.6/11.2/10.8/10."
-        }
-      ]
-    },
-    {
-      "hero_id": "preyta",
-      "region": "TW",
-      "lane": "mid",
-      "published_at": "2026-11-26T00:00:00+00:00",
-      "kind": "synthesized",
-      "provenance": "ai",
-      "idea": "Tập trung farm lính giai đoạn đầu để bù đắp việc bị giảm sát thương nổ dấu ấn và sát thương duy trì từ nội tại Lưu độc diễn biến.",
-      "counter": "Sử dụng sát thủ tàng hình như Quillen để áp sát và hạ gục Preyta khi hắn đang đứng xa tụ lực chiêu thức.",
-      "citations": [
-        {
-          "source_url": "https://moba.garena.tw/news/show/5793",
-          "quote": "普雷塔 適當降低了普雷塔由印記直接造成的傷害。 ​​ 被動 流毒衍變 印記爆發傷害：210（每等級+15）（+40% 魔法加成） → 180（每等級+13）（+30% 魔法加成） 印記持續傷害：16（每等級+1）（+3% 魔法加成） → 12（每等級+1）（+2.5% 魔法加成） 其他調整與改良 1. 修復了刀鋒寶貝神劍：凰來造型 一技能空放無鳳凰音效、全技能鳳凰音效不明顯的問題 2. 修復了衝浪過程中撞到野怪時偶現卡頓、遊戲卡住幾秒，並異常刷新衝浪冷卻的問題 3. 修復了凱撒先鋒最後一波兵線死亡後提示未消失的問題 4. 修復了司空震局內施放普攻偶現愛麗絲一技能特效的問題 5. 修復了狂鐵不死傭兵造型衝浪結束後模型僵硬一段時間的問題 6. 修復了衝浪藍色方泉水左下位置無衝浪按鈕的問題 7. 修復了艾薇塔指示器不顯示的問題 8."
-        },
-        {
-          "source_url": "https://aov-builds.com/khac-che/preyta/",
-          "quote": "Quillen, Nakroth và Keera ở vị trí đi rừng, Tulen và Aleister ở đường giữa, cùng Omen ở đường đơn để kéo hắn ra khỏi vị trí an toàn phía sau. Tướng Sát Thủ Đi Rừng Khắc Chế Preyta Quillen Nakroth Keera Quillen Preyta thích đứng thật xa để tụ lực chiêu cuối Dịch Hạch , mà đó lại đúng là mồi ngon của một sát thủ tàng hình. Chiêu cuối Ẩn sát cho Quillen 3 giây ẩn thân kèm tốc chạy để vòng ra sau lưng hắn, và nội tại Đánh lén đảm bảo mọi đò"
-        }
-      ]
-    },
-    {
       "hero_id": "paine",
       "region": "VN",
       "lane": "jungle",
@@ -68926,28 +68850,8 @@
           "quote": "Bước vào đầu trận đấu bạn nên di chuyển ra mid để hỗ trợ tướng đường giữa dọn lính nhanh và cấu rỉa địch sau đó chạy về lane để bảo kê cho ad farm. Hãy giữ vị trí an toàn và dùng chiêu 1 Thần cảnh/Thần ấn chặn ngang đường của địch để xạ thủ có khoảng trống farm Khi thấy đồng đội còn thấp máu thì hỗ trợ vị tướng đó dọn lính thật nhanh rồi dùng chiêu 2 Thần môn đưa họ về tế đàn hồi phục. Cách chơi Rouie trợ thủ giai đoạn giữa game Đến gia"
         }
       ]
-    },
-    {
-      "hero_id": "valhein",
-      "region": "TW",
-      "lane": "adc",
-      "published_at": "2026-11-26T00:00:00+00:00",
-      "kind": "synthesized",
-      "provenance": "ai",
-      "idea": "Duy trì áp lực liên tục nhờ cơ chế nội tại mới giảm dần từng tầng, cho phép Valhein giữ được lượng tốc chạy cộng thêm lâu hơn để thả diều đối thủ hiệu quả trong các pha giao tranh kéo dài.",
-      "counter": "Sử dụng Stuart để khắc chế nhờ khả năng cơ động và chiêu thức thay đổi khoảng cách, khiến Valhein khó tích tầng nội tại.",
-      "citations": [
-        {
-          "source_url": "https://moba.garena.tw/news/show/5793",
-          "quote": "凡恩 改良了凡恩的印記遞減機制。 被動 獵手 新增效果： 印記逐層遞減（每 1 秒掉落一層） 伴月舞者 葉娜 提高了葉娜從被動中獲得的護盾，並適當加強了二技能。 被動 月半而盈 基礎護盾：200（每等級+100）（+140% 物理加成） → 280（每等級+140）（+180% 物理加成） 二技能 月痕（環刃形態） 基礎傷害：130/150/170/190/210/230 ( +68%物理加成 ) → 140/168/196/224/252/280 ( +75%物理加成 ) 月旋（雙刃形態） 冷卻時間：12 秒（無隨等級變化）→ 12/11.6/11.2/10.8/10.4/10 秒 光明聖焰 伊耿士 提高了伊耿士觸發印記時獲得的治療，同時提高了他的一技能傷害。 被動 聖焰 恢復自身生命值：90 ( 每等級+6 )( +14"
-        },
-        {
-          "source_url": "https://aov-builds.com/khac-che/valhein/",
-          "quote": "Stuart, Elsu ở đường Rồng, Y’bneth ở vị trí trợ thủ, Triệu Vân, Murad, Rourke khi đi rừng, Veera, Ignis, Raz ở đường giữa và Bijan ở đường Caesar. Tướng Xạ Thủ Đường Rồng Khắc Chế Valhein Stuart Elsu Stuart Valhein không có chiêu lướt nào, chỉ nhận tốc chạy từ đòn đánh thường thứ ba của Ám khí , còn Stuart có tới hai cách thay đổi khoảng cách. Hủy diệt bộc phá lướt thẳng tới mục tiêu, làm chậm và gây sát thương, đủ để bắt một xạ thủ khô"
-        }
-      ]
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-09T19:42:39+00:00"
+  "updated_at": "2026-12-10T12:05:54+00:00"
 }
