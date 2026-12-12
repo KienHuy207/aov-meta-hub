@@ -9,31 +9,25 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Đấu Trường Danh Vọng",
-      "url": "https://www.youtube.com/watch?v=Q3Ooiu4gn5k",
-      "title": "“ĐỘI NÀO GẶP BỌN EM THÌ CŨNG QUỲ XUỐNG” - BME ANNE | ĐẤU XONG THẤY SAO?",
-      "published_at": "2026-12-11T05:41:28+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/channel/UCpnQwjzvDm1MOMtZV2zkVpA",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "Lai Bâng",
-      "url": "https://www.youtube.com/watch?v=T_Ri0phgvTI",
-      "title": "🔴 LAI BÂNG COSTREAM: SGP vs TEN | SWISS STAGE | AIC 2026 (NGÀY 10/12)",
-      "published_at": "2026-12-10T17:55:55+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@laibang2001",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "ADC",
-      "url": "https://www.youtube.com/watch?v=hza88CMIMUs",
-      "title": "🔴ADC REACTION: SGP vs TEN | SWISS STAGE | AIC 2026 | CỔ VŨ ĐỘI TUYỂN AOG",
-      "published_at": "2026-12-10T17:29:07+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@adcgaming99",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
@@ -47,9 +41,9 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=ndCK0FTc6ks",
-      "title": "เช็กเกลียวกับแพะระวังโดนเช็กบิลนะจ๊ะ😏🐐 #RoV #Shorts",
-      "published_at": "2026-12-11T07:01:25+00:00",
+      "url": "https://www.youtube.com/watch?v=Zb_OZ_4zc_Q",
+      "title": "วิธีเก็บ 'โทเคนเกล็ดหิมะ' แลกสกินใหม่ Roxie และอีกเพียบ!",
+      "published_at": "2026-12-12T04:00:06+00:00",
       "status": "metadata_only",
       "error": "YouTubeBlockedOrRateLimited"
     },
@@ -57,11 +51,9 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Erez",
-      "url": "https://www.youtube.com/watch?v=odD2trFUZpc",
-      "title": "rov คนอื่นหลับผมเก็บดาวกลับ100",
-      "published_at": "2026-11-30T16:33:13+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@erez6368",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TH",
@@ -74,21 +66,17 @@
       "region": "TW",
       "kind": "youtube",
       "name": "Garena 傳說對決",
-      "url": "https://www.youtube.com/watch?v=Fvbvx4colTU",
-      "title": "🌪️AIC 2026 ｜ONE INU 今日依舊大狗子哥開秀！​#AIC2026 #EPICliveson #傳說對決 #GCS起風了#INFO #操作精華",
-      "published_at": "2026-12-11T08:23:48+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@garenaaovtw",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
       "kind": "youtube",
       "name": "Neil",
-      "url": "https://www.youtube.com/watch?v=LOgRCyrNdHc",
-      "title": "「Neil」｜好久不見來開一下聊天台~｜ROV.AOV 傳說對決 Liên Quân",
-      "published_at": "2025-08-04T13:04:02+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@neil5065",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
@@ -4542,7 +4530,7 @@
     {
       "hero_id": "aleister",
       "lane": "mid",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Công phép-Giảm hồi chiêu",
       "trending_region": [
         "VN"
@@ -4862,8 +4850,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/aleister-mid/",
-            "quote": "Aleister đi Giữa đang ở tier C (Tình huống) , hạng 24/39 trong đường Giữa, điểm tổng hợp 2,01/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Aleister Mage"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -5064,8 +5056,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/aleister",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -5073,7 +5065,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -5586,7 +5578,7 @@
     {
       "hero_id": "allain",
       "lane": "top",
-      "tier": "B",
+      "tier": "A",
       "arcana": "Bảng Ngọc Allain full dame x10 Đỏ III Tỉ lệ chí mạng-Sát thương chí mạng x10 Tím III Công vật lý-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp Bảng Ngọc Allain công thủ toàn diện x10 Đỏ III Tốc Đánh-Máu-Giáp x10 Tím III Công vật lý-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp Bảng",
       "trending_region": [
         "VN"
@@ -6134,8 +6126,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/allain-top/",
-            "quote": "Allain đi Tà Thần đang ở tier C (Tình huống) , hạng 32/45 trong đường Tà Thần, điểm tổng hợp 2,00/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Allain Fighter"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -6470,8 +6466,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/allain",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -6479,7 +6475,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -6520,7 +6516,7 @@
     {
       "hero_id": "amily",
       "lane": "top",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Tỉ lệ chí mạng x10 Tím III Công vật lý-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -6839,8 +6835,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/amily-top/",
-            "quote": "Amily đi Tà Thần đang ở tier D (Yếu) , hạng 39/45 trong đường Tà Thần, điểm tổng hợp 1,75/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Amily Fighter"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -7043,8 +7043,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/amily",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -7052,7 +7052,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -7462,7 +7462,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/annette",
           "tier": "B",
-          "source_tier": "B",
+          "source_tier": "C",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -7470,7 +7470,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "C"
             }
           ]
         },
@@ -8066,7 +8066,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đứng phía trước xạ thủ để nhận sát thương và nhặt vàng từ nội tại Hậu cần. Chỉ tung chiêu 1 khi xạ thủ địch bước lên ăn lính để tối ưu khả năng làm chậm và hất văng.",
+          "tip": "Tận dụng nội tại Hậu cần của trang bị trợ thủ để nhặt vàng rơi từ lính mà không cần tranh last hit. Dùng chiêu 1 Hồn trảm khi xạ thủ địch bước lên ăn lính để tối ưu khả năng làm chậm và hất văng.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -9227,7 +9227,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/arum",
           "tier": "B",
-          "source_tier": "B",
+          "source_tier": "C",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -9235,7 +9235,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "C"
             }
           ]
         },
@@ -9589,7 +9589,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/astrid",
           "tier": "B",
-          "source_tier": "B",
+          "source_tier": "C",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -9597,7 +9597,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "C"
             }
           ]
         },
@@ -9963,7 +9963,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/ata",
           "tier": "B",
-          "source_tier": "C",
+          "source_tier": "B",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -9971,7 +9971,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "C"
+              "quote": "B"
             }
           ]
         },
@@ -10521,7 +10521,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm lính và giữ vị trí thấp ở đầu trận do chất tướng yếu. Sử dụng chiêu thức tầm xa để cấu rỉa và dọn lính an toàn, tránh đẩy cao vì lượng máu giấy dễ bị gank.",
+          "tip": "Tập trung farm lính và giữ vị trí thấp ở giai đoạn đầu do chất tướng yếu và máu giấy. Sử dụng chiêu thức tầm xa để cấu rỉa và dọn lính an toàn, tránh đẩy cao để không bị gank bất ngờ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -10851,7 +10851,7 @@
     {
       "hero_id": "baldum",
       "lane": "support",
-      "tier": "S",
+      "tier": "A",
       "arcana": "x10 Đỏ III Tốc Đánh-Máu-Giáp x10 Tím III Máu-Hồi máu-Tốc chạy x10 Xanh III Máu tối đa-Giám hồi chiêu",
       "trending_region": [
         "VN"
@@ -10946,7 +10946,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng khả năng dùng chiêu 1 xuyên tường để tấn công bất ngờ. Chiêu 2 hiện đã được tăng sát thương dựa trên giáp vật lý, hãy ưu tiên các trang bị tăng giáp.",
+          "tip": "Tận dụng khả năng dùng chiêu 1 xuyên tường để tấn công bất ngờ. Chiêu 2 hiện đã được tăng sát thương cơ bản và tỷ lệ cộng thêm theo giáp, giúp tăng khả năng dọn lính và gây áp lực trong giao tranh.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -11127,7 +11127,7 @@
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "S"
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -11306,8 +11306,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/baldum",
-          "tier": "S",
-          "source_tier": "S",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -11315,7 +11315,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "S"
+              "quote": "A"
             }
           ]
         },
@@ -11348,42 +11348,10 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": [
-          {
-            "hero_id": "baldum",
-            "player": "Pro Player",
-            "team": "AIC 2026",
-            "tournament": "AIC 2026",
-            "played_at": "2026-12-07T00:00:00Z",
-            "game": "Main Stage",
-            "item_ids": [
-              "dai-dia-mo-troi",
-              "giay-kien-cuong",
-              "khien-that-truyen",
-              "huan-chuong-troy",
-              "phu-chu-truong-sinh",
-              "giap-thong-kho"
-            ],
-            "source_url": "https://aovdb.com"
-          }
-        ],
+        "pro_builds": null,
         "sample_games": null,
         "source_urls": null,
-        "tournaments": [
-          {
-            "tournament": "AIC 2026 & Pro Leagues",
-            "games_played": 14,
-            "wins": 8,
-            "picks": 14,
-            "bans": 12,
-            "total_games": 60,
-            "win_rate": "48.13%",
-            "pick_rate": "4.25%",
-            "ban_rate": "1.27%",
-            "presence_rate": "1.27%",
-            "source_url": "https://aovdb.com"
-          }
-        ]
+        "tournaments": null
       }
     },
     {
@@ -11509,7 +11477,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng sức mạnh đầu trận để ép đường và farm nhanh. Khi đạt cấp 4, dùng chiêu 3 Sa mạc thần thú để di chuyển tốc độ cao, hỗ trợ đồng đội hoặc bắt lẻ mục tiêu.",
+          "tip": "Tận dụng sức mạnh đầu trận để ép đường, sau đó dùng chiêu 3 Sa mạc thần thú với tốc độ cao để đảo đường hỗ trợ đồng đội hoặc chở thêm một tướng đồng minh đi gank tạo đột biến.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -12059,7 +12027,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Bắt đầu từ bùa xanh để hồi năng lượng. Kéo quái lại gần nhau để dùng chiêu 2 tấn công hai mục tiêu cùng lúc. Tận dụng chiêu 1 hoặc chiêu 2 nhảy vượt địa hình để tối ưu tốc độ dọn rừng.",
+          "tip": "Khởi đầu tại bùa xanh để tối ưu năng lượng. Dùng chiêu 2 tấn công cùng lúc bùa và quái nhỏ, kết hợp lặn chiêu 1 hoặc nhảy chiêu 2 vượt địa hình để tăng tốc độ dọn rừng lên mức cao nhất.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -12662,7 +12630,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng ưu thế sát thương và hồi phục mạnh đầu trận để ép đường Tà thần. Chủ động trao đổi chiêu thức liên tục nhằm tạo khoảng trống đảo đường hỗ trợ đồng đội.",
+          "tip": "Tận dụng sức mạnh đầu và giữa game để ép đường liên tục. Khi có lợi thế, hãy chủ động đảo đường hỗ trợ đồng đội hoặc xâm lăng rừng đối phương để tối ưu hóa khả năng hồi phục và chống chịu.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -12882,8 +12850,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/biron-top/",
-            "quote": "Biron đi Tà Thần đang ở tier A (Mạnh) , hạng 6/45 trong đường Tà Thần, điểm tổng hợp 3,27/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Biron Fighter"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -13096,8 +13068,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://rovguide.com/th/heroes/biron",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -13105,7 +13077,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -13147,7 +13119,7 @@
     {
       "hero_id": "bolt-baron",
       "lane": "top",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -13315,7 +13287,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm lính và quái để đạt ngưỡng sức mạnh từ món đồ thứ 3. Sử dụng chiêu thức để kích hoạt đòn đánh thường cường hóa giúp dọn lính nhanh và tăng độ cơ động khi di chuyển qua các bãi quái.",
+          "tip": "Tập trung farm lính và quái để đạt ngưỡng sức mạnh 3-4 món đồ. Sử dụng chiêu thức để kích hoạt đòn đánh thường cường hóa giúp dọn lính nhanh và tăng độ cơ động khi di chuyển qua các bãi quái.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -13611,8 +13583,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/boltbaron-top/",
-            "quote": "Bolt Baron đi Tà Thần đang ở tier B (Ổn) , hạng 20/45 trong đường Tà Thần, điểm tổng hợp 2,53/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Bolt Baron Fighter"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -13899,8 +13875,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://rovguide.com/th/heroes/bolt-baron",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -13908,7 +13884,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -13949,7 +13925,7 @@
     {
       "hero_id": "bonnie",
       "lane": "mid",
-      "tier": "B",
+      "tier": "S",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Tốc đánh-Tốc chạy x10 Xanh II Tốc đánh/Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -14095,8 +14071,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/bonnie-mid/",
-            "quote": "Bonnie đi Giữa đang ở tier D (Yếu) , hạng 35/39 trong đường Giữa, điểm tổng hợp 1,65/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Bonnie Mage"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "S"
           }
         ],
         "builds.standard.items": [
@@ -14193,8 +14173,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://rovguide.com/th/heroes/bonnie",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "S",
+          "source_tier": "S",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -14202,7 +14182,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "S"
             }
           ]
         },
@@ -14232,16 +14212,48 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "bonnie",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-thuat-si",
+              "mat-na-berith",
+              "vuong-mien-hecate",
+              "truong-hon-mang",
+              "qua-cau-bang-suong",
+              "sach-thanh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "48.88%",
+            "pick_rate": "3.23%",
+            "ban_rate": "0.17%",
+            "presence_rate": "0.17%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
       "hero_id": "bright",
       "lane": "jungle",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Tỉ lệ chí mạng-Sát thương chí mạng x8 Tím III Tốc đánh-Tốc chạy x2 Tím III Hút máu x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -14293,7 +14305,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Lên Cung Bão Tố đầu tiên để lấy hiệu ứng cướp tốc chạy từ Trừng Trị. Tích nội tại Thần lực ánh sáng bằng cách đánh xa (tối đa 5 tầng) kết hợp chiêu 1 trước khi áp sát đánh gần.",
+          "tip": "Lên Cung Bão Tố đầu tiên để lấy hiệu ứng cướp tốc chạy từ Trừng Trị. Tích nội tại bằng cách đánh xa và chiêu 1 trước khi áp sát đánh gần để tối đa hóa sát thương dọn rừng.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -14433,8 +14445,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/bright-jg/",
-            "quote": "Bright đi Rừng đang ở tier D (Yếu) , hạng 36/40 trong đường Rừng, điểm tổng hợp 1,56/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Bright Assassin"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -14561,8 +14577,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/bright",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -14570,7 +14586,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -14609,7 +14625,7 @@
     {
       "hero_id": "butterfly",
       "lane": "jungle",
-      "tier": "A",
+      "tier": "S",
       "arcana": "x10 Đỏ III Công vật lý-Xuyên giáp x10 Tím III Công vật lý-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -14687,7 +14703,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Bắt đầu vòng rừng từ hướng ngược lại với lane dễ gank nhất để đạt cấp 4 đúng lúc. Lưu ý chiêu 2 và 3 vừa bị giảm nhẹ sát thương cộng thêm từ công vật lý.",
+          "tip": "Lưu ý sát thương phép từ chiêu 2 và sát thương chiêu cuối đã bị giảm. Hãy bắt đầu vòng rừng từ hướng ngược lại với đường dễ gank nhất để đạt cấp 4 đúng lúc cần hỗ trợ đồng đội.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -14868,7 +14884,7 @@
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "quote": "S"
           }
         ],
         "builds.standard.items": [
@@ -15043,8 +15059,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/butterfly",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "S",
+          "source_tier": "S",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -15052,7 +15068,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "S"
             }
           ]
         },
@@ -15085,16 +15101,48 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "butterfly",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "kiem-truy-hon",
+              "giay-kien-cuong",
+              "thuong-xuyen-pha",
+              "phuc-hop-kiem",
+              "nanh-fenrir",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "50.75%",
+            "pick_rate": "12.62%",
+            "ban_rate": "11.02%",
+            "presence_rate": "11.02%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
       "hero_id": "capheny",
       "lane": "adc",
-      "tier": "A",
+      "tier": "S",
       "arcana": "x10 Đỏ III Tỉ lệ chí mạng-Sát thương chí mạng x7 Tím III Tốc đánh-Tốc chạy x3 Tím III Hút máu x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -15451,7 +15499,7 @@
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "quote": "S"
           }
         ],
         "builds.standard.items": [
@@ -15664,8 +15712,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/capheny",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "S",
+          "source_tier": "S",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -15673,7 +15721,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "S"
             }
           ]
         },
@@ -15706,10 +15754,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "capheny",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-kien-cuong",
+              "thanh-kiem",
+              "vuot-hung-tan",
+              "cung-ta-ma",
+              "diet-than-cung",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "49.02%",
+            "pick_rate": "8.76%",
+            "ban_rate": "0.16%",
+            "presence_rate": "0.16%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -16109,7 +16189,7 @@
     {
       "hero_id": "charlotte",
       "lane": "top",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Công vật lý-Xuyên giáp x10 Tím III Công vật lý-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -16429,8 +16509,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/charlotte-top/",
-            "quote": "Charlotte đi Tà Thần đang ở tier C (Tình huống) , hạng 36/45 trong đường Tà Thần, điểm tổng hợp 1,70/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Charlotte Fighter"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -16627,8 +16711,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://rovguide.com/th/heroes/charlotte",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -16636,7 +16720,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -17072,7 +17156,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/chaugnar",
           "tier": "B",
-          "source_tier": "C",
+          "source_tier": "B",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -17080,7 +17164,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "C"
+              "quote": "B"
             }
           ]
         },
@@ -17877,7 +17961,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/darcy",
           "tier": "B",
-          "source_tier": "B",
+          "source_tier": "C",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -17885,7 +17969,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "C"
             }
           ]
         },
@@ -17927,7 +18011,7 @@
     {
       "hero_id": "dextra",
       "lane": "top",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Tỉ lệ chí mạng x10 Tím III Hút máu x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -18127,8 +18211,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/dextra-top/",
-            "quote": "Dextra đi Tà Thần đang ở tier D (Yếu) , hạng 44/45 trong đường Tà Thần, điểm tổng hợp 1,50/5. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Dextra Fighter"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -18239,8 +18327,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/dextra",
-          "tier": "B",
-          "source_tier": "C",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -18248,7 +18336,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "C"
+              "quote": "A"
             }
           ]
         },
@@ -18287,7 +18375,7 @@
     {
       "hero_id": "dieu-thuyen",
       "lane": "mid",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -18583,8 +18671,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/dieuthuyen-mid/",
-            "quote": "Điêu Thuyền đi Giữa đang ở tier D (Yếu) , hạng 34/39 trong đường Giữa, điểm tổng hợp 1,75/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Diao Chan Mage"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "spells": [
@@ -18773,8 +18865,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/diao-chan",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -18782,7 +18874,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -19451,7 +19543,7 @@
     {
       "hero_id": "dolia",
       "lane": "support",
-      "tier": "S+",
+      "tier": "A",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x7 Tím III Tốc đánh-Tốc chạy x3 Tím III Máu-Hồi máu-Tốc chạy x10 Xanh III Công phép-Giảm hồi chiêu",
       "trending_region": [
         "VN"
@@ -19492,7 +19584,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Hỗ trợ Mid dọn lính sớm rồi kiểm soát bụi cỏ hai bên sông. Tận dụng địa hình nước ở đường giữa để liên tục hồi phục và cấu rỉa tạo áp lực lên Pháp sư đối phương.",
+          "tip": "Tận dụng địa thế nước ở đường giữa để liên tục hồi phục và cấu rỉa tạo sức ép. Đầu game nên hỗ trợ Mid dọn lính nhanh và kiểm soát tầm nhìn hai bên cánh sông để xác định vị trí rừng địch.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -19593,11 +19685,11 @@
         "tier": [
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Dolia"
+            "quote": "Dolia Support"
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "— S+ TIER —"
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -19682,16 +19774,16 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://rovguide.com/th/heroes/dolia",
-          "tier": "S+",
-          "source_tier": "S+",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "Dolia"
+              "quote": "Dolia Support"
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "— S+ TIER —"
+              "quote": "A"
             }
           ]
         },
@@ -19720,42 +19812,10 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": [
-          {
-            "hero_id": "dolia",
-            "player": "Pro Player",
-            "team": "AIC 2026",
-            "tournament": "AIC 2026",
-            "played_at": "2026-12-07T00:00:00Z",
-            "game": "Main Stage",
-            "item_ids": [
-              "dai-dia-mo-troi",
-              "giay-thuat-si",
-              "truong-bang",
-              "sach-truy-hon",
-              "huan-chuong-troy",
-              "bang-nhan-skadi"
-            ],
-            "source_url": "https://aovdb.com"
-          }
-        ],
+        "pro_builds": null,
         "sample_games": null,
         "source_urls": null,
-        "tournaments": [
-          {
-            "tournament": "AIC 2026 & Pro Leagues",
-            "games_played": 24,
-            "wins": 14,
-            "picks": 24,
-            "bans": 28,
-            "total_games": 60,
-            "win_rate": "51.41%",
-            "pick_rate": "10.93%",
-            "ban_rate": "59.12%",
-            "presence_rate": "59.12%",
-            "source_url": "https://aovdb.com"
-          }
-        ]
+        "tournaments": null
       }
     },
     {
@@ -19821,7 +19881,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung kiểm soát nhịp độ và làm kinh tế thay vì đánh hổ báo đầu game. Luôn giữ vị trí an toàn sau lính, có thể buff sẵn chiêu 1 Trao Lương Duyên cho xạ thủ để bảo kê hiệu quả.",
+          "tip": "Tập trung kiểm soát nhịp độ và làm kinh tế thay vì đánh hổ báo đầu game. Luôn giữ vị trí an toàn sau lính, có thể buff sẵn chiêu 1 Trao Lương Duyên cho xạ thủ để bảo kê và hồi máu hiệu quả.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -20034,7 +20094,7 @@
           "coverage": "source",
           "source_url": "https://rovguide.com/th/heroes/dyadia",
           "tier": "B",
-          "source_tier": "C",
+          "source_tier": "B",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -20042,7 +20102,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "C"
+              "quote": "B"
             }
           ]
         },
@@ -20113,7 +20173,7 @@
     {
       "hero_id": "edras",
       "lane": "top",
-      "tier": "A",
+      "tier": "S",
       "arcana": "Bảng Ngọc Edras dạng thần x7 Đỏ III Công Vật lý x3 Đỏ III Công vật lý-Xuyên giáp x10 Tím III Công vật lý-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp Bảng Ngọc Edras dạng ma x10 Đỏ III Tốc đánh-Tỉ lệ chí mạng x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -20249,7 +20309,7 @@
           }
         },
         {
-          "tip": "Ở dạng Thần, hãy dùng chiêu kết hợp đánh thường để kích hoạt nội tại Thần khí Quang minh giúp cường hóa đòn đánh và giảm hồi chiêu. Dạng Ma cần giữ chiêu 1 để áp sát trước khi dùng chiêu 2.",
+          "tip": "Ở dạng Thần, hãy xen kẽ đánh thường giữa các chiêu thức để kích hoạt nội tại Thần khí Quang minh giúp cường hóa đòn đánh và giảm hồi chiêu. Dạng Ma nên giữ chiêu 1 để tăng tốc áp sát mục tiêu.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -20453,12 +20513,8 @@
         ],
         "tier": [
           {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Edras Fighter"
-          },
-          {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "source_url": "https://tierlq.com/tuong/edras-top/",
+            "quote": "Edras đi Tà Thần đang ở tier S (Rất mạnh) , hạng 3/45 trong đường Tà Thần, điểm tổng hợp 3,83/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
           }
         ],
         "builds.standard.items": [
@@ -20655,8 +20711,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://rovguide.com/th/heroes/edras",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "B",
+          "source_tier": "B",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -20664,7 +20720,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "B"
             }
           ]
         },
@@ -20696,10 +20752,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "edras",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-ho-ve",
+              "thuong-longinus",
+              "thuong-khung-kiem",
+              "kiem-muramasa",
+              "huan-chuong-troy",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "50.27%",
+            "pick_rate": "16.87%",
+            "ban_rate": "13.39%",
+            "presence_rate": "13.39%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -21501,7 +21589,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dùng chiêu 1 Ưng trạm đặt bẫy ở bụi cỏ bờ sông để lấy tầm nhìn. Chiêu 2 có sát thương rất lớn, nếu trúng 2-3 lần có thể dùng Tốc Biến để kết liễu mục tiêu ngay lập tức.",
+          "tip": "Đặt Ưng trạm tại các bụi cỏ bờ sông để lấy tầm nhìn. Tận dụng sải tay dài của Viễn trình kích để cấu rỉa liên tục; chỉ cần trúng 2-3 lần là mục tiêu sẽ rơi vào trạng thái nguy hiểm.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -22191,7 +22279,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Bắt đầu vòng rừng từ bùa xanh. Dùng chiêu 2 Câu hồn móc bùa hất về phía quái nhỏ để đánh thường trúng cả hai mục tiêu, giúp tăng tốc độ dọn rừng đáng kể.",
+          "tip": "Bắt đầu vòng rừng từ bùa xanh để đảm bảo năng lượng. Dùng chiêu 2 móc bùa hất về phía quái nhỏ để đánh thường trúng cả hai, giúp tối ưu tốc độ dọn rừng.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -22632,7 +22720,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/enzo",
           "tier": "B",
-          "source_tier": "B",
+          "source_tier": "C",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -22640,7 +22728,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "C"
             }
           ]
         },
@@ -22756,7 +22844,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Ưu tiên nâng chiêu 1 để dọn lính diện rộng và tích lũy điểm Nguyệt Quế. Giữ khoảng cách an toàn, spam chiêu thức kết hợp đánh thường để cấu rỉa trước khi dùng chiêu cuối.",
+          "tip": "Ưu tiên nâng tối đa chiêu 1 Diệp vũ kim quang để dọn lính diện rộng và cấu rỉa. Giữ khoảng cách an toàn, spam chiêu thức kết hợp đánh thường để tích lũy điểm Nguyệt Quế trước khi dồn sát thương.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -23290,7 +23378,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Cố gắng dọn lính nhanh bằng chiêu 2 để đạt cấp độ 2 trước đối thủ nhằm lấy chiến công đầu. Tận dụng khả năng hồi phục lớn để chơi chủ động, chèn ép đối phương tạo khoảng trống gank.",
+          "tip": "Sử dụng chiêu 2 Tay đại đao để dọn nhanh đợt lính đầu nhằm đạt cấp độ 2 trước đối thủ, tạo lợi thế tranh chấp chiến công đầu nhờ lượng sát thương và hồi phục lớn.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -23675,7 +23763,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/errol",
           "tier": "B",
-          "source_tier": "B",
+          "source_tier": "C",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -23683,7 +23771,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "C"
             }
           ]
         },
@@ -23804,7 +23892,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dùng chiêu 1 dọn lính từ xa. Chỉ tung chiêu 2 khi địch bị lính chặn đường hoặc đang dính khống chế từ đồng đội để bù đắp độ trễ của kỹ năng.",
+          "tip": "Đứng sau lính dùng chiêu 1 dọn đường và cấu rỉa. Do chiêu 2 có độ trễ, chỉ nên tung ra khi đối thủ bị lính chặn đường hoặc đang dính khống chế từ đồng đội.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -24126,7 +24214,7 @@
     {
       "hero_id": "fennik",
       "lane": "jungle",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Công vật lý-Xuyên giáp x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -24223,7 +24311,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Khởi đầu với bùa xanh để tối ưu hồi chiêu. Nhờ tốc độ farm nhanh, hãy chủ động ăn Rồng/Caesar sớm hoặc xâm nhập cướp rừng đối phương để lấy lợi thế vàng.",
+          "tip": "Khởi đầu với bùa xanh để giảm hồi chiêu. Nhờ tốc độ farm rất nhanh, hãy chủ động ăn Rồng/Caesar sớm hoặc xâm lấn rừng đối phương ngay sau khi hoàn thành vòng rừng đầu tiên.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -24407,8 +24495,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/fennik-jg/",
-            "quote": "Fennik đi Rừng đang ở tier C (Tình huống) , hạng 20/40 trong đường Rừng, điểm tổng hợp 2,95/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Fennik Carry"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -24585,8 +24677,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/fennik",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -24594,7 +24686,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -24880,7 +24972,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đánh nhấp nhả để tận dụng khả năng hồi máu. Sử dụng combo chiêu 2 Thưởng hoa rồi chiêu 1 Hào hoa để cấu rỉa trước khi quyết định dồn sát thương kết liễu.",
+          "tip": "Đánh nhấp nhả ở đường để tận dụng khả năng hồi phục. Cấu rỉa bằng combo chiêu 2 Thưởng hoa và chiêu 1 Hào hoa, chờ đợi thời cơ nhặt hoa để dồn sát thương kết liễu.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -25850,7 +25942,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Ưu tiên cường hóa công vật lý và tập trung farm chuẩn xác. Chiêu 1 rất đa dụng giúp đẩy lùi kẻ địch áp sát và tự hồi phục, không nên đánh quá hổ báo ở giai đoạn đầu.",
+          "tip": "Chọn cường hóa công vật lý và tập trung farm chuẩn xác ở đầu trận. Chiêu 1 Dòng chảy hội tụ rất đa dụng, dùng để đẩy lùi kẻ địch áp sát và tự hồi phục khi cần thiết.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -26333,7 +26425,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Kích hoạt chiêu 1 hệ phép rồi spam chiêu 2 để dọn lính cực nhanh. Lưu ý chiêu 1 chỉ tích nội tại nhanh khi đứng gần mục tiêu, hãy tận dụng điều này để tối ưu sát thương.",
+          "tip": "Kích hoạt chiêu 1 dạng phép rồi dùng liên tiếp 2 lần chiêu 2 để dọn sạch lính cực nhanh. Lưu ý chiêu 1 chỉ tích nội tại nhanh khi đứng gần mục tiêu.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -26771,7 +26863,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Căn điểm cuối của chiêu 2 Vụ nổ vàng chính xác vào mục tiêu để vùng cháy sau đó tiếp tục gây sát thương thiêu đốt. Dùng chiêu 1 để linh hoạt dồn dame hoặc rút lui.",
+          "tip": "Căn điểm cuối của chiêu 2 Vụ nổ vàng chính xác vào mục tiêu để tối ưu sát thương từ vùng cháy sau vụ nổ. Dùng chiêu 1 linh hoạt để dồn sát thương hoặc rút lui.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -27160,7 +27252,7 @@
     {
       "hero_id": "goverra",
       "lane": "mid",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x6 Đỏ III Công phép x4 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Công phép-Giảm hồi chiêu",
       "trending_region": [
         "VN"
@@ -27230,7 +27322,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tích trữ chiêu 2 Mệnh lệnh tập kích để sẵn sàng giao tranh. Do thiếu cơ động, cần giữ vị trí tốt và tránh đẩy quá cao để không bị rừng đối phương hỏi thăm.",
+          "tip": "Tích trữ sẵn chiêu 2 Mệnh lệnh tập kích để sẵn sàng giao tranh. Do thiếu cơ động, cần giữ vị trí cẩn thận và tránh đẩy quá cao để không bị rừng đối phương gank.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -27386,8 +27478,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/goverra-mid/",
-            "quote": "Goverra đi Giữa đang ở tier B (Ổn) , hạng 16/39 trong đường Giữa, điểm tổng hợp 2,36/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Goverra Mage"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -27534,8 +27630,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://rovguide.com/th/heroes/goverra",
-          "tier": "B",
-          "source_tier": "C",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -27543,7 +27639,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "C"
+              "quote": "A"
             }
           ]
         },
@@ -27634,7 +27730,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Nấp bụi đường giữa sớm để kéo địch khi chúng dâng cao. Sau đó chủ động di chuyển quấy rối bùa đối phương hoặc đứng vị trí cao ở lane để bảo kê xạ thủ farm an toàn.",
+          "tip": "Nấp bụi đường giữa sớm để kéo đối thủ khi họ dâng cao dọn lính. Sau đó chủ động di chuyển ra sông để kéo bùa hoặc quấy rối rừng địch, làm chậm nhịp tăng trưởng của họ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -27938,7 +28034,7 @@
     {
       "hero_id": "hayate",
       "lane": "adc",
-      "tier": "S",
+      "tier": "S+",
       "arcana": "x10 Đỏ III Tốc đánh-Tỉ lệ chí mạng x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -28056,7 +28152,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung hoàn toàn vào việc farm và trụ đường để sớm có trang bị trấn phái. Dùng chiêu 1 dọn lính từ xa và luôn giữ chiêu 2 Ảnh biến để thoát thân khi bị gank.",
+          "tip": "Tập trung hoàn toàn vào việc farm lính và trụ đường để sớm có trang bị trấn phái. Dùng chiêu 1 dọn lính từ xa và luôn giữ chiêu 2 Ảnh biến để thoát thân khi bị gank.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -28261,11 +28357,11 @@
         "tier": [
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Hayate Carry"
+            "quote": "Hayate"
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "S"
+            "quote": "— S+ TIER —"
           }
         ],
         "spells": [
@@ -28462,16 +28558,16 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/hayate",
-          "tier": "S",
-          "source_tier": "S",
+          "tier": "S+",
+          "source_tier": "S+",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "Hayate Carry"
+              "quote": "Hayate"
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "S"
+              "quote": "— S+ TIER —"
             }
           ]
         },
@@ -28528,10 +28624,10 @@
         "tournaments": [
           {
             "tournament": "AIC 2026 & Pro Leagues",
-            "games_played": 14,
-            "wins": 8,
-            "picks": 14,
-            "bans": 12,
+            "games_played": 24,
+            "wins": 14,
+            "picks": 24,
+            "bans": 28,
             "total_games": 60,
             "win_rate": "49.02%",
             "pick_rate": "29.91%",
@@ -28545,7 +28641,7 @@
     {
       "hero_id": "heino",
       "lane": "mid",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Công phép-Hút máu phép x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -28755,8 +28851,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/heino-mid/",
-            "quote": "Heino đi Giữa đang ở tier B (Ổn) , hạng 18/39 trong đường Giữa, điểm tổng hợp 1,85/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Heino Mage"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "spells": [
@@ -28891,8 +28991,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://rovguide.com/th/heroes/heino",
-          "tier": "B",
-          "source_tier": "C",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -28900,7 +29000,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "C"
+              "quote": "A"
             }
           ]
         },
@@ -30070,8 +30170,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/ignis-mid/",
-            "quote": "Ignis đi Giữa đang ở tier A (Mạnh) , hạng 5/39 trong đường Giữa, điểm tổng hợp 3,10/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Ignis Mage"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -30228,8 +30332,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/ignis",
-          "tier": "B",
-          "source_tier": "C",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -30237,7 +30341,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "C"
+              "quote": "A"
             }
           ]
         },
@@ -30279,7 +30383,7 @@
     {
       "hero_id": "ilumia",
       "lane": "mid",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -30528,8 +30632,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/ilumia-mid/",
-            "quote": "Ilumia đi Giữa đang ở tier C (Tình huống) , hạng 25/39 trong đường Giữa, điểm tổng hợp 1,90/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Ilumia Mage"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -30686,8 +30794,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/ilumia",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -30695,7 +30803,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -31525,7 +31633,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/jinna",
           "tier": "B",
-          "source_tier": "B",
+          "source_tier": "C",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -31533,7 +31641,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "C"
             }
           ]
         },
@@ -32131,7 +32239,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/kahlii",
           "tier": "B",
-          "source_tier": "B",
+          "source_tier": "C",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -32139,7 +32247,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "C"
             }
           ]
         },
@@ -32181,7 +32289,7 @@
     {
       "hero_id": "kaine",
       "lane": "jungle",
-      "tier": "A",
+      "tier": "B",
       "arcana": "x1 Đỏ III Tỉ lệ chí mạng x9 Đỏ III Công vật lý-Xuyên giáp x10 Tím III Công vật lý-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -32434,12 +32542,8 @@
         ],
         "tier": [
           {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Kaine Assassin"
-          },
-          {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "source_url": "https://tierlq.com/tuong/kaine-jg/",
+            "quote": "Kaine đi Rừng đang ở tier D (Yếu) , hạng 34/40 trong đường Rừng, điểm tổng hợp 1,78/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
           }
         ],
         "builds.standard.items": [
@@ -32598,8 +32702,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://rovguide.com/th/heroes/kaine",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "B",
+          "source_tier": "B",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -32607,7 +32711,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "B"
             }
           ]
         },
@@ -32648,7 +32752,7 @@
     {
       "hero_id": "keera",
       "lane": "jungle",
-      "tier": "S",
+      "tier": "S+",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -32893,11 +32997,11 @@
         "tier": [
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Keera Assassin"
+            "quote": "Keera"
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "S"
+            "quote": "— S+ TIER —"
           }
         ],
         "spells": [
@@ -33054,16 +33158,16 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/keera",
-          "tier": "S",
-          "source_tier": "S",
+          "tier": "S+",
+          "source_tier": "S+",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "Keera Assassin"
+              "quote": "Keera"
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "S"
+              "quote": "— S+ TIER —"
             }
           ]
         },
@@ -33120,10 +33224,10 @@
         "tournaments": [
           {
             "tournament": "AIC 2026 & Pro Leagues",
-            "games_played": 14,
-            "wins": 8,
-            "picks": 14,
-            "bans": 12,
+            "games_played": 24,
+            "wins": 14,
+            "picks": 24,
+            "bans": 28,
             "total_games": 60,
             "win_rate": "46.79%",
             "pick_rate": "5.64%",
@@ -33137,7 +33241,7 @@
     {
       "hero_id": "kilgroth",
       "lane": "top",
-      "tier": "B",
+      "tier": "A",
       "arcana": "Bảng Ngọc Kil’Groth chí mạng x10 Đỏ III Tỉ lệ chí mạng-Sát thương chí mạng x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp Bảng Ngọc Kil’Groth tank/dame x10 Đỏ III Tốc đánh-Tỉ lệ chí mạng x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -33460,8 +33564,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/kilgroth-top/",
-            "quote": "Kil'Groth đi Tà Thần đang ở tier D (Yếu) , hạng 40/45 trong đường Tà Thần, điểm tổng hợp 1,69/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Kil'Groth Fighter"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -33658,8 +33766,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/kilgroth",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -33667,7 +33775,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -34980,8 +35088,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/krizzix-sp/",
-            "quote": "Krizzix đi Trợ thủ đang ở tier A (Mạnh) , hạng 13/34 trong đường Trợ thủ, điểm tổng hợp 2,91/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Krizzix Support"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -35066,8 +35178,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/krizzix",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -35075,7 +35187,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -35113,7 +35225,7 @@
     {
       "hero_id": "lauriel",
       "lane": "mid",
-      "tier": "A",
+      "tier": "B",
       "arcana": "x10 Đỏ III Công phép x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Giảm hồi chiêu",
       "trending_region": [
         "VN"
@@ -35585,12 +35697,8 @@
         ],
         "tier": [
           {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Lauriel Mage"
-          },
-          {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "source_url": "https://tierlq.com/tuong/lauriel-mid/",
+            "quote": "Lauriel đi Giữa đang ở tier C (Tình huống) , hạng 29/39 trong đường Giữa, điểm tổng hợp 1,75/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
           }
         ],
         "builds.standard.items": [
@@ -35879,8 +35987,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/lauriel",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "B",
+          "source_tier": "B",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -35888,7 +35996,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "B"
             }
           ]
         },
@@ -36416,7 +36524,7 @@
     {
       "hero_id": "liliana",
       "lane": "mid",
-      "tier": "S+",
+      "tier": "S",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -36772,11 +36880,11 @@
         "tier": [
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Liliana"
+            "quote": "Liliana Mage"
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "— S+ TIER —"
+            "quote": "S"
           }
         ],
         "spells": [
@@ -36987,16 +37095,16 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/liliana",
-          "tier": "S+",
-          "source_tier": "S+",
+          "tier": "S",
+          "source_tier": "S",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "Liliana"
+              "quote": "Liliana Mage"
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "— S+ TIER —"
+              "quote": "S"
             }
           ]
         },
@@ -37053,10 +37161,10 @@
         "tournaments": [
           {
             "tournament": "AIC 2026 & Pro Leagues",
-            "games_played": 24,
-            "wins": 14,
-            "picks": 24,
-            "bans": 28,
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
             "total_games": 60,
             "win_rate": "49.12%",
             "pick_rate": "13.57%",
@@ -37478,7 +37586,7 @@
     {
       "hero_id": "lorion",
       "lane": "mid",
-      "tier": "S",
+      "tier": "S+",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Máu-Hồi máu-Tốc chạy x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -37776,11 +37884,11 @@
         "tier": [
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Lorion Mage"
+            "quote": "Lorion"
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "S"
+            "quote": "— S+ TIER —"
           }
         ],
         "spells": [
@@ -37959,16 +38067,16 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/lorion",
-          "tier": "S",
-          "source_tier": "S",
+          "tier": "S+",
+          "source_tier": "S+",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "Lorion Mage"
+              "quote": "Lorion"
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "S"
+              "quote": "— S+ TIER —"
             }
           ]
         },
@@ -38025,10 +38133,10 @@
         "tournaments": [
           {
             "tournament": "AIC 2026 & Pro Leagues",
-            "games_played": 14,
-            "wins": 8,
-            "picks": 14,
-            "bans": 12,
+            "games_played": 24,
+            "wins": 14,
+            "picks": 24,
+            "bans": 28,
             "total_games": 60,
             "win_rate": "49.68%",
             "pick_rate": "3.49%",
@@ -38042,7 +38150,7 @@
     {
       "hero_id": "lu-bo",
       "lane": "top",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x2 Đỏ III Tỉ lệ chí mạng x8 Đỏ III Công vật lý-Xuyên giáp x10 Tím III Công vật lý-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -38359,8 +38467,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/lubo-top/",
-            "quote": "Lữ Bố đi Tà Thần đang ở tier C (Tình huống) , hạng 34/45 trong đường Tà Thần, điểm tổng hợp 1,85/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "▲ Lu Bu Fighter"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -38567,8 +38679,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/lu-bu",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -38576,7 +38688,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -38928,7 +39040,7 @@
     {
       "hero_id": "maloch",
       "lane": "top",
-      "tier": "B",
+      "tier": "A",
       "arcana": "Bảng Ngọc Maloch tối ưu công x2 Đỏ III Tỉ lệ chí mạng x8 Đỏ III Công Vật lý x10 Tím III Công vật lý-Tốc chạy x10 Xanh III Giảm hồi chiêu Bảng Ngọc Maloch tối ưu thủ x2 Đỏ III Tỉ lệ chí mạng x8 Đỏ III Tốc Đánh-Máu-Giáp x10 Tím III Máu-Hồi máu-Tốc chạy x10 Xanh III Máu tối đa-Giám ",
       "trending_region": [
         "VN"
@@ -39274,8 +39386,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/maloch-top/",
-            "quote": "Maloch đi Tà Thần đang ở tier B (Ổn) , hạng 13/45 trong đường Tà Thần, điểm tổng hợp 3,30/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Maloch Fighter"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -39488,8 +39604,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/maloch",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -39497,7 +39613,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -39539,7 +39655,7 @@
     {
       "hero_id": "marja",
       "lane": "top",
-      "tier": "A",
+      "tier": "S",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -39961,12 +40077,8 @@
         ],
         "tier": [
           {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Marja Mage"
-          },
-          {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "source_url": "https://tierlq.com/tuong/marja-top/",
+            "quote": "Marja đi Tà Thần đang ở tier S (Rất mạnh) , hạng 1/45 trong đường Tà Thần, điểm tổng hợp 4,52/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
           }
         ],
         "spells": [
@@ -40225,8 +40337,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/marja",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "B",
+          "source_tier": "B",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -40234,7 +40346,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "B"
             }
           ]
         },
@@ -40266,10 +40378,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "marja",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-du-muc",
+              "thap-tu-kiem",
+              "guom-tan-the",
+              "truong-hon-mang",
+              "sach-thanh",
+              "qua-cau-bang-suong"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "52.18%",
+            "pick_rate": "11.18%",
+            "ban_rate": "16.98%",
+            "presence_rate": "16.98%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -42130,7 +42274,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/moren",
           "tier": "B",
-          "source_tier": "C",
+          "source_tier": "B",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -42138,7 +42282,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "C"
+              "quote": "B"
             }
           ]
         },
@@ -42179,7 +42323,7 @@
     {
       "hero_id": "murad",
       "lane": "jungle",
-      "tier": "A",
+      "tier": "B",
       "arcana": "x2 Đỏ III Tỉ lệ chí mạng x8 Đỏ III Công vật lý-Xuyên giáp x10 Tím III Công vật lý-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -42553,12 +42697,8 @@
         ],
         "tier": [
           {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Murad Assassin"
-          },
-          {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "source_url": "https://tierlq.com/tuong/murad-jg/",
+            "quote": "Murad đi Rừng đang ở tier B (Ổn) , hạng 14/40 trong đường Rừng, điểm tổng hợp 3,10/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
           }
         ],
         "builds.standard.items": [
@@ -42783,8 +42923,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/murad",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "B",
+          "source_tier": "B",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -42792,7 +42932,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "B"
             }
           ]
         },
@@ -42834,7 +42974,7 @@
     {
       "hero_id": "nakroth",
       "lane": "jungle",
-      "tier": "S+",
+      "tier": "S",
       "arcana": "x5 Đỏ III Tỉ lệ chí mạng-Sát thương chí mạng x5 Đỏ III Tỉ lệ chí mạng x10 Tím III Hút máu x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -43213,11 +43353,11 @@
         "tier": [
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "▼ Nakroth"
+            "quote": "▼ Nakroth Assassin"
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "— S+ TIER —"
+            "quote": "S"
           }
         ],
         "builds.standard.items": [
@@ -43454,16 +43594,16 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/nakroth",
-          "tier": "S+",
-          "source_tier": "S+",
+          "tier": "S",
+          "source_tier": "S",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "▼ Nakroth"
+              "quote": "▼ Nakroth Assassin"
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "— S+ TIER —"
+              "quote": "S"
             }
           ]
         },
@@ -43521,10 +43661,10 @@
         "tournaments": [
           {
             "tournament": "AIC 2026 & Pro Leagues",
-            "games_played": 24,
-            "wins": 14,
-            "picks": 24,
-            "bans": 28,
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
             "total_games": 60,
             "win_rate": "50.19%",
             "pick_rate": "21.99%",
@@ -45802,7 +45942,7 @@
     {
       "hero_id": "ormarr",
       "lane": "support",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Tốc Đánh-Máu-Giáp x10 Tím III Máu-Hồi máu-Tốc chạy x10 Xanh III Máu tối đa-Giám hồi chiêu",
       "trending_region": [
         "VN"
@@ -45954,8 +46094,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/ormarr-sp/",
-            "quote": "Ormarr đi Trợ thủ đang ở tier B (Ổn) , hạng 22/34 trong đường Trợ thủ, điểm tổng hợp 2,03/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Ormarr Tank"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -46046,8 +46190,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/ormarr",
-          "tier": "B",
-          "source_tier": "C",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -46055,7 +46199,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "C"
+              "quote": "A"
             }
           ]
         },
@@ -46094,7 +46238,7 @@
     {
       "hero_id": "paine",
       "lane": "jungle",
-      "tier": "A",
+      "tier": "S",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Hút máu phép x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -46368,7 +46512,7 @@
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "quote": "S"
           }
         ],
         "spells": [
@@ -46537,8 +46681,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/paine",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "S",
+          "source_tier": "S",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -46546,7 +46690,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "S"
             }
           ]
         },
@@ -46579,10 +46723,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "paine",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "guom-loki",
+              "giay-phu-thuy",
+              "thap-tu-kiem",
+              "sach-thanh",
+              "vuong-mien-hecate",
+              "truong-hon-mang"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "47.00%",
+            "pick_rate": "4.51%",
+            "ban_rate": "1.24%",
+            "presence_rate": "1.24%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -47661,7 +47837,7 @@
     {
       "hero_id": "quillen",
       "lane": "jungle",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Tỉ lệ chí mạng-Sát thương chí mạng x5 Tím III Tốc đánh-Tốc chạy x5 Tím III Công vật lý-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -47909,8 +48085,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/quillen-jg/",
-            "quote": "Quillen đi Rừng đang ở tier D (Yếu) , hạng 33/40 trong đường Rừng, điểm tổng hợp 1,88/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Quillen Assassin"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -48069,8 +48249,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/quillen",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -48078,7 +48258,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -49579,7 +49759,7 @@
     {
       "hero_id": "rourke",
       "lane": "jungle",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Tốc đánh-Tỉ lệ chí mạng x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -49792,8 +49972,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/rourke-jg/",
-            "quote": "Rourke đi Rừng đang ở tier C (Tình huống) , hạng 29/40 trong đường Rừng, điểm tổng hợp 2,03/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Rourke Fighter"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -49924,8 +50108,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/rourke",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -49933,7 +50117,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -51937,7 +52121,7 @@
     {
       "hero_id": "skud",
       "lane": "top",
-      "tier": "A",
+      "tier": "B",
       "arcana": "x10 Đỏ III Tốc Đánh-Máu-Giáp x5 Tím III Tốc đánh-Tốc chạy x5 Tím III Máu tối đa x10 Xanh III Máu tối đa-Giám hồi chiêu",
       "trending_region": [
         "VN"
@@ -52262,12 +52446,8 @@
         ],
         "tier": [
           {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "▲ Skud Fighter"
-          },
-          {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "source_url": "https://tierlq.com/tuong/skud-top/",
+            "quote": "Skud đi Tà Thần đang ở tier B (Ổn) , hạng 16/45 trong đường Tà Thần, điểm tổng hợp 2,93/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
           }
         ],
         "builds.standard.items": [
@@ -52482,8 +52662,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/skud",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "B",
+          "source_tier": "B",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -52491,7 +52671,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "B"
             }
           ]
         },
@@ -53956,7 +54136,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/super-man",
           "tier": "B",
-          "source_tier": "C",
+          "source_tier": "B",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -53964,7 +54144,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "C"
+              "quote": "B"
             }
           ]
         },
@@ -54411,7 +54591,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/taara",
           "tier": "B",
-          "source_tier": "B",
+          "source_tier": "C",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -54419,7 +54599,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "C"
             }
           ]
         },
@@ -55394,7 +55574,7 @@
     {
       "hero_id": "teemee",
       "lane": "support",
-      "tier": "A",
+      "tier": "S+",
       "arcana": "x10 Đỏ III Tốc Đánh-Máu-Giáp x10 Tím III Máu-Hồi máu-Tốc chạy x10 Xanh III Máu tối đa-Giám hồi chiêu",
       "trending_region": [
         "VN"
@@ -55545,11 +55725,11 @@
         "tier": [
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "TeeMee Support"
+            "quote": "TeeMee"
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "quote": "— S+ TIER —"
           }
         ],
         "builds.standard.items": [
@@ -55644,16 +55824,16 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/teemee",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "S+",
+          "source_tier": "S+",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "TeeMee Support"
+              "quote": "TeeMee"
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "— S+ TIER —"
             }
           ]
         },
@@ -55682,10 +55862,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "teemee",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "dai-dia-mo-troi",
+              "giay-kien-cuong",
+              "khien-huyen-thoai",
+              "huan-chuong-troy",
+              "khien-that-truyen",
+              "phu-chu-truong-sinh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 24,
+            "wins": 14,
+            "picks": 24,
+            "bans": 28,
+            "total_games": 60,
+            "win_rate": "51.52%",
+            "pick_rate": "2.53%",
+            "ban_rate": "4.87%",
+            "presence_rate": "4.87%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -56523,7 +56735,7 @@
     {
       "hero_id": "thane",
       "lane": "support",
-      "tier": "S",
+      "tier": "S+",
       "arcana": "x10 Đỏ III Tốc Đánh-Máu-Giáp x10 Tím III Máu-Hồi máu-Tốc chạy x10 Xanh III Máu tối đa-Giám hồi chiêu",
       "trending_region": [
         "VN"
@@ -56659,11 +56871,11 @@
         "tier": [
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Thane Tank"
+            "quote": "Thane"
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "S"
+            "quote": "— S+ TIER —"
           }
         ],
         "builds.standard.items": [
@@ -56754,16 +56966,16 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/thane",
-          "tier": "S",
-          "source_tier": "S",
+          "tier": "S+",
+          "source_tier": "S+",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "Thane Tank"
+              "quote": "Thane"
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "S"
+              "quote": "— S+ TIER —"
             }
           ]
         },
@@ -56816,10 +57028,10 @@
         "tournaments": [
           {
             "tournament": "AIC 2026 & Pro Leagues",
-            "games_played": 14,
-            "wins": 8,
-            "picks": 14,
-            "bans": 12,
+            "games_played": 24,
+            "wins": 14,
+            "picks": 24,
+            "bans": 28,
             "total_games": 60,
             "win_rate": "50.37%",
             "pick_rate": "4.52%",
@@ -56833,7 +57045,7 @@
     {
       "hero_id": "the-flash",
       "lane": "jungle",
-      "tier": "B",
+      "tier": "A",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x3 Tím III Hút máu phép x7 Tím III Tốc đánh-Tốc chạy x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -56983,8 +57195,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/theflash-jg/",
-            "quote": "The Flash đi Rừng đang ở tier D (Yếu) , hạng 37/40 trong đường Rừng, điểm tổng hợp 1,50/5. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "The Flash Mage"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "spells": [
@@ -57079,8 +57295,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/the-flash",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -57088,7 +57304,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -58565,7 +58781,7 @@
     {
       "hero_id": "tulen",
       "lane": "mid",
-      "tier": "S",
+      "tier": "A",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -58855,7 +59071,7 @@
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "S"
+            "quote": "A"
           }
         ],
         "spells": [
@@ -59046,8 +59262,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/tulen",
-          "tier": "S",
-          "source_tier": "S",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -59055,7 +59271,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "S"
+              "quote": "A"
             }
           ]
         },
@@ -59086,42 +59302,10 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": [
-          {
-            "hero_id": "tulen",
-            "player": "Pro Player",
-            "team": "AIC 2026",
-            "tournament": "AIC 2026",
-            "played_at": "2026-12-07T00:00:00Z",
-            "game": "Main Stage",
-            "item_ids": [
-              "giay-kien-cuong",
-              "mat-na-berith",
-              "truong-hon-mang",
-              "vuong-mien-hecate",
-              "quyen-truong-rhea",
-              "qua-cau-bang-suong"
-            ],
-            "source_url": "https://aovdb.com"
-          }
-        ],
+        "pro_builds": null,
         "sample_games": null,
         "source_urls": null,
-        "tournaments": [
-          {
-            "tournament": "AIC 2026 & Pro Leagues",
-            "games_played": 14,
-            "wins": 8,
-            "picks": 14,
-            "bans": 12,
-            "total_games": 60,
-            "win_rate": "47.72%",
-            "pick_rate": "4.80%",
-            "ban_rate": "0.12%",
-            "presence_rate": "0.12%",
-            "source_url": "https://aovdb.com"
-          }
-        ]
+        "tournaments": null
       }
     },
     {
@@ -60763,7 +60947,7 @@
     {
       "hero_id": "violet",
       "lane": "adc",
-      "tier": "S+",
+      "tier": "S",
       "arcana": "Tối ưu dame chiêu x10 Đỏ III Tỉ lệ chí mạng x7 Tím III Tốc đánh-Tốc chạy x3 Tím III Hút máu x10 Xanh III Công vật lý-Xuyên giáp Tối ưu dame đánh thường x10 Đỏ III Tỉ lệ chí mạng-Sát thương chí mạng x7 Tím III Tốc đánh-Tốc chạy x3 Tím III Hút máu x10 Xanh III Công vật lý-Xuyên giá",
       "trending_region": [
         "VN"
@@ -61149,11 +61333,11 @@
         "tier": [
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Violet"
+            "quote": "Violet Carry"
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "— S+ TIER —"
+            "quote": "S"
           }
         ],
         "builds.standard.items": [
@@ -61382,16 +61566,16 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/violet",
-          "tier": "S+",
-          "source_tier": "S+",
+          "tier": "S",
+          "source_tier": "S",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "Violet"
+              "quote": "Violet Carry"
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "— S+ TIER —"
+              "quote": "S"
             }
           ]
         },
@@ -61448,10 +61632,10 @@
         "tournaments": [
           {
             "tournament": "AIC 2026 & Pro Leagues",
-            "games_played": 24,
-            "wins": 14,
-            "picks": 24,
-            "bans": 28,
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
             "total_games": 60,
             "win_rate": "49.80%",
             "pick_rate": "25.90%",
@@ -62505,7 +62689,7 @@
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/wisp",
           "tier": "B",
-          "source_tier": "C",
+          "source_tier": "B",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -62513,7 +62697,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "C"
+              "quote": "B"
             }
           ]
         },
@@ -62550,7 +62734,7 @@
     {
       "hero_id": "wonder-woman",
       "lane": "jungle",
-      "tier": "A",
+      "tier": "S",
       "arcana": "x10 Đỏ III Tốc đánh-Tỉ lệ chí mạng x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -62760,7 +62944,7 @@
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "quote": "S"
           }
         ],
         "builds.standard.items": [
@@ -62895,8 +63079,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/wonder-woman",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "S",
+          "source_tier": "S",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -62904,7 +63088,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "S"
             }
           ]
         },
@@ -62935,16 +63119,48 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "wonder-woman",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "kiem-truy-hon",
+              "giay-kien-cuong",
+              "thuong-longinus",
+              "phuc-hop-kiem",
+              "nanh-fenrir",
+              "giap-ho-menh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "47.67%",
+            "pick_rate": "0.51%",
+            "ban_rate": "0.10%",
+            "presence_rate": "0.10%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
       "hero_id": "xeniel",
       "lane": "support",
-      "tier": "S",
+      "tier": "A",
       "arcana": "full tank x10 Đỏ III Tốc Đánh-Máu-Giáp x10 Tím III Máu-Hồi máu-Tốc chạy x10 Xanh III Máu tối đa-Giám hồi chiêu full dame x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Công phép-Hút máu phép x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -63136,7 +63352,7 @@
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "S"
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -63247,8 +63463,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/xeniel",
-          "tier": "S",
-          "source_tier": "S",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -63256,7 +63472,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "S"
+              "quote": "A"
             }
           ]
         },
@@ -63285,42 +63501,10 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": [
-          {
-            "hero_id": "xeniel",
-            "player": "Pro Player",
-            "team": "AIC 2026",
-            "tournament": "AIC 2026",
-            "played_at": "2026-12-07T00:00:00Z",
-            "game": "Main Stage",
-            "item_ids": [
-              "dai-dia-mo-troi",
-              "giay-kien-cuong",
-              "khien-huyen-thoai",
-              "huan-chuong-troy",
-              "giap-thong-kho",
-              "nham-thuan"
-            ],
-            "source_url": "https://aovdb.com"
-          }
-        ],
+        "pro_builds": null,
         "sample_games": null,
         "source_urls": null,
-        "tournaments": [
-          {
-            "tournament": "AIC 2026 & Pro Leagues",
-            "games_played": 14,
-            "wins": 8,
-            "picks": 14,
-            "bans": 12,
-            "total_games": 60,
-            "win_rate": "50.87%",
-            "pick_rate": "1.78%",
-            "ban_rate": "0.10%",
-            "presence_rate": "0.10%",
-            "source_url": "https://aovdb.com"
-          }
-        ]
+        "tournaments": null
       }
     },
     {
@@ -63787,7 +63971,7 @@
     {
       "hero_id": "ybneth",
       "lane": "support",
-      "tier": "S+",
+      "tier": "A",
       "arcana": "x10 Đỏ III Tốc Đánh-Máu-Giáp x10 Tím III Máu-Hồi máu-Tốc chạy x10 Xanh III Máu tối đa-Giám hồi chiêu",
       "trending_region": [
         "VN"
@@ -63944,11 +64128,11 @@
         "tier": [
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Y'bneth"
+            "quote": "Y'bneth Tank"
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "— S+ TIER —"
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -64049,16 +64233,16 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/ybneth",
-          "tier": "S+",
-          "source_tier": "S+",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "Y'bneth"
+              "quote": "Y'bneth Tank"
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "— S+ TIER —"
+              "quote": "A"
             }
           ]
         },
@@ -64088,42 +64272,10 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": [
-          {
-            "hero_id": "ybneth",
-            "player": "Pro Player",
-            "team": "AIC 2026",
-            "tournament": "AIC 2026",
-            "played_at": "2026-12-07T00:00:00Z",
-            "game": "Main Stage",
-            "item_ids": [
-              "dai-dia-mo-troi",
-              "giay-kien-cuong",
-              "giap-gaia",
-              "khien-that-truyen",
-              "ao-choang-than-ra",
-              "nham-thuan"
-            ],
-            "source_url": "https://aovdb.com"
-          }
-        ],
+        "pro_builds": null,
         "sample_games": null,
         "source_urls": null,
-        "tournaments": [
-          {
-            "tournament": "AIC 2026 & Pro Leagues",
-            "games_played": 24,
-            "wins": 14,
-            "picks": 24,
-            "bans": 28,
-            "total_games": 60,
-            "win_rate": "51.91%",
-            "pick_rate": "7.91%",
-            "ban_rate": "31.76%",
-            "presence_rate": "31.76%",
-            "source_url": "https://aovdb.com"
-          }
-        ]
+        "tournaments": null
       }
     },
     {
@@ -64768,7 +64920,7 @@
     {
       "hero_id": "yorn",
       "lane": "adc",
-      "tier": "A",
+      "tier": "B",
       "arcana": "x10 Đỏ III Tỉ lệ chí mạng-Sát thương chí mạng x7 Tím III Tốc đánh-Tốc chạy x3 Tím III Hút máu x10 Xanh III Công vật lý-Xuyên giáp",
       "trending_region": [
         "VN"
@@ -65011,12 +65163,8 @@
         ],
         "tier": [
           {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "Yorn Carry"
-          },
-          {
-            "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "source_url": "https://tierlq.com/tuong/yorn-ad/",
+            "quote": "Yorn đi Rồng đang ở tier B (Ổn) , hạng 15/23 trong đường Rồng, điểm tổng hợp 2,00/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
           }
         ],
         "builds.standard.items": [
@@ -65175,8 +65323,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/yorn",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "B",
+          "source_tier": "B",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -65184,7 +65332,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "B"
             }
           ]
         },
@@ -65224,7 +65372,7 @@
     {
       "hero_id": "yue",
       "lane": "mid",
-      "tier": "A",
+      "tier": "S",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x3 Tím III Hút máu phép x7 Tím III Tốc đánh-Tốc chạy x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -65536,7 +65684,7 @@
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "quote": "S"
           }
         ],
         "builds.standard.items": [
@@ -65735,8 +65883,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/yue",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "S",
+          "source_tier": "S",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -65744,7 +65892,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "S"
             }
           ]
         },
@@ -65777,16 +65925,48 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "yue",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-thuat-si",
+              "mat-na-berith",
+              "truong-bung-no",
+              "vuong-mien-hecate",
+              "truong-hon-mang",
+              "qua-cau-bang-suong"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "49.33%",
+            "pick_rate": "14.01%",
+            "ban_rate": "61.12%",
+            "presence_rate": "61.12%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
       "hero_id": "zata",
       "lane": "mid",
-      "tier": "A",
+      "tier": "S",
       "arcana": "x10 Đỏ III Công phép-Xuyên giáp phép x10 Tím III Tốc đánh-Tốc chạy x10 Xanh III Tốc đánh-Xuyên giáp phép",
       "trending_region": [
         "VN"
@@ -66208,7 +66388,7 @@
           },
           {
             "source_url": "https://rovmeta.com/tier-list",
-            "quote": "A"
+            "quote": "S"
           }
         ],
         "builds.standard.items": [
@@ -66481,8 +66661,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/zata",
-          "tier": "A",
-          "source_tier": "A",
+          "tier": "S",
+          "source_tier": "S",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -66490,7 +66670,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "A"
+              "quote": "S"
             }
           ]
         },
@@ -66522,10 +66702,42 @@
         "win_rate": null,
         "pro_presence": null,
         "recent_tournaments": null,
-        "pro_builds": null,
+        "pro_builds": [
+          {
+            "hero_id": "zata",
+            "player": "Pro Player",
+            "team": "AIC 2026",
+            "tournament": "AIC 2026",
+            "played_at": "2026-12-07T00:00:00Z",
+            "game": "Main Stage",
+            "item_ids": [
+              "giay-thuat-si",
+              "ngoc-dai-phap-su",
+              "vuong-mien-hecate",
+              "truong-bung-no",
+              "ma-phap-truong-bao",
+              "sach-thanh"
+            ],
+            "source_url": "https://aovdb.com"
+          }
+        ],
         "sample_games": null,
         "source_urls": null,
-        "tournaments": null
+        "tournaments": [
+          {
+            "tournament": "AIC 2026 & Pro Leagues",
+            "games_played": 14,
+            "wins": 8,
+            "picks": 14,
+            "bans": 12,
+            "total_games": 60,
+            "win_rate": "51.92%",
+            "pick_rate": "8.92%",
+            "ban_rate": "45.22%",
+            "presence_rate": "45.22%",
+            "source_url": "https://aovdb.com"
+          }
+        ]
       }
     },
     {
@@ -66763,8 +66975,12 @@
         ],
         "tier": [
           {
-            "source_url": "https://tierlq.com/tuong/zephys-jg/",
-            "quote": "Zephys đi Rừng đang ở tier A (Mạnh) , hạng 9/40 trong đường Rừng, điểm tổng hợp 3,52/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 04/12/2026, bản 26/11."
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "Zephys Fighter"
+          },
+          {
+            "source_url": "https://rovmeta.com/tier-list",
+            "quote": "A"
           }
         ],
         "builds.standard.items": [
@@ -66921,8 +67137,8 @@
         "TH": {
           "coverage": "source",
           "source_url": "https://www.rov.in.th/hero/zephys",
-          "tier": "B",
-          "source_tier": "B",
+          "tier": "A",
+          "source_tier": "A",
           "evidence": [
             {
               "source_url": "https://rovmeta.com/tier-list",
@@ -66930,7 +67146,7 @@
             },
             {
               "source_url": "https://rovmeta.com/tier-list",
-              "quote": "B"
+              "quote": "A"
             }
           ]
         },
@@ -68541,19 +68757,31 @@
   ],
   "trending": [
     {
+      "hero_id": "arduin",
+      "region": "VN",
+      "lane": "support",
+      "published_at": "2026-12-02T21:58:03+07:00",
+      "kind": "synthesized",
+      "provenance": "ai",
+      "idea": "Lên Đại địa hồi huyết đầu tiên, đứng tuyến đầu nhận sát thương và dùng chiêu 1 ép góc xạ thủ đối phương khi họ cố gắng ăn lính.",
+      "counter": "Sử dụng các tướng có khả năng cấu rỉa tầm xa để bào máu Arduin trước khi hắn kịp áp sát tung chiêu 1.",
+      "citations": [
+        {
+          "source_url": "https://aov-builds.com/tuong/arduin/",
+          "quote": "Khi đi trợ thủ, Arduin lên Đại địa hồi huyết đầu tiên và đứng phía trước xạ thủ để nhận sát thương thay. Nội tại Hậu cần của trang bị trợ thủ cho phép bạn nhặt phần vàng rơi từ lính không ai nhận, vì vậy đừng tranh last hit với đồng đội. Chiêu 1 Hồn trảm là nguồn khống chế dễ dùng nhất: vòng cung năng lượng làm chậm, và nếu trúng tướng thì bạn có thể nện rìu xuống đất để hất văng. Hãy chờ xạ thủ địch bước lên ăn lính rồi mới tung chiêu,"
+        }
+      ]
+    },
+    {
       "hero_id": "baldum",
       "region": "VN",
       "lane": "support",
       "published_at": "2026-12-09T08:59:03+00:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Di chuyển ra đường giữa sớm để hỗ trợ đẩy lính và hất ngược pháp sư đối phương, tạo lợi thế cho đồng đội lấy mạng hoặc đi gank sớm.",
-      "counter": "Sử dụng Chaugnar hoặc Annette; chiêu cuối Mắt bão của Annette có thể tự hóa giải khống chế ngay khi tung ra để thoát khỏi vòng vây.",
+      "idea": "Tận dụng cơ chế chiêu 1 mới có thể xuyên tường để thực hiện các pha hất ngược mục tiêu từ bụi cỏ hoặc địa hình hiểm trở.",
+      "counter": "Sử dụng khống chế cứng hoặc các chiêu thức giam giữ như Địa giam của chính Baldum để ngăn hắn áp sát xuyên tường.",
       "citations": [
-        {
-          "source_url": "https://aov-builds.com/tuong/baldum/",
-          "quote": "Trong giai đoạn đầu game nếu bạn đi sp hãy chạy ra mid trước hỗ trợ đẩy lính nhanh cũng như khống chế, hất ngược tướng đường giữa đối phương nhằm tạo lợi thế cho pháp sư bên mình ăn mạng cũng như đi gank sớm. Vì Baldum có lượng máu lớn ngay từ những cấp độ đầu nên bạn có thể thoải mái kiểm soát khu vực cánh sông và quấy rối hoặc gọi đội cướp bùa trong rừng địch. Cách chơi Baldum trợ thủ giai đoạn giữa game Khi tới giữa trận thì Baldum t"
-        },
         {
           "source_url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-10-12-2026/",
           "quote": "Baldum Lý do chỉnh sửa: “ Baldum đã thể hiện khả năng chịu sát thương và khống chế rất tốt và lần này chúng tôi sẽ tăng nhẹ tiếp sát thương của chiêu 2. “ Chỉnh cụ thể: Chiêu 1: ST thêm: Tối ưu hóa trải nghiệm chiêu, giờ đây có thể dùng chiêu 1 tấn công kẻ địch xuyên tường. Chiêu 2: Sát thương cơ bản 50 (+10/cấp chiêu)(+0.4 công vật lý)(+0.15 giáp) -> 60 (+12/cấp chiêu"
@@ -68564,15 +68792,15 @@
       "hero_id": "butterfly",
       "region": "VN",
       "lane": "jungle",
-      "published_at": "2026-12-02T21:58:03+07:00",
+      "published_at": "2026-12-09T08:59:03+00:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tập trung gank các xạ thủ không có chiêu thức cơ động sau khi hoàn thành vòng rừng để tận dụng lượng sát thương ổn định đầu trận.",
-      "counter": "Sử dụng Triệu Vân với chiêu cuối Long kích gây sát thương chuẩn và làm chậm, khiến Butterfly không thể xóa bỏ trạng thái khống chế.",
+      "idea": "Tập trung ăn mục tiêu lớn sớm khi có khoảng trống để bù đắp lượng sát thương combo vừa bị giảm trong bản cập nhật mới.",
+      "counter": "Sử dụng Triệu Vân với chiêu cuối gây sát thương chuẩn kèm choáng để ngắt chuỗi combo và khả năng hồi phục của Butterfly.",
       "citations": [
         {
-          "source_url": "https://aov-builds.com/tuong/butterfly/",
-          "quote": "Bắt đầu vào trận đấu, hãy xem xét tướng địch phía nào dễ gank nhất để kết thúc vòng rừng tại hướng đó ví dụ bạn thấy xạ thủ team địch không có chiêu chạy trốn thì hãy bắt đầu vòng rừng ở đường Tà Thần Caesar và kết thúc ở đường Rồng, khi đó Butterfly đã đạt cấp độ 4 và bạn sẽ xuống gank xạ thủ team địch. Giai đoạn này Butterfly cũng đã có lượng dame khá ổn nên nếu có khoảng trống hãy ăn các mục tiêu lớn sớm để giành lợi thế. Cách chơi B"
+          "source_url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-10-12-2026/",
+          "quote": "Butterfly Lý do chỉnh sửa: “ Sau khi được nâng cấp, Butterfly có khả năng gây sát thương và dọn lính tốt hơn. Lần này chúng tôi sẽ giảm một chút khả năng gây sát thương nhanh từ chuỗi combo của cô ấy “ Chỉnh cụ thể: Chiêu 2: 20 (+4/cấp chiêu) (+0.3 công vật lý) -> 15 (+3/cấp chiêu) (+0.15 công vật lý) sát thương phép . Chiêu 3: Sát thương cơ bản 350 (+175/cấp chiêu) (+1.1"
         },
         {
           "source_url": "https://aov-builds.com/khac-che/butterfly/",
@@ -68718,5 +68946,5 @@
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-11T08:45:47+00:00"
+  "updated_at": "2026-12-12T04:49:01+00:00"
 }
