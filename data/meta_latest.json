@@ -1,17 +1,18 @@
 {
   "schema_version": 4,
-  "model": "gemini-3-flash-preview",
+  "model": null,
   "models": [
-    "gemini-3-flash-preview"
+    "gemini-3-flash-preview",
+    "gemini-flash-latest"
   ],
   "sources": [
     {
       "region": "VN",
       "kind": "youtube",
       "name": "Đấu Trường Danh Vọng",
-      "url": "https://www.youtube.com/watch?v=1Fgc9vN8qc0",
-      "title": "“Bình tĩnh thôi… la quá trời luôn á…” | Góc nhìn tuyển thủ",
-      "published_at": "2026-12-14T14:13:20+00:00",
+      "url": "https://www.youtube.com/watch?v=somErGHJtCM",
+      "title": "Mic check BOX - FS: Rời giải ngẩng cao đầu",
+      "published_at": "2026-12-15T13:29:23+00:00",
       "status": "metadata_only",
       "error": "YouTubeBlockedOrRateLimited"
     },
@@ -19,9 +20,9 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Lai Bâng",
-      "url": "https://www.youtube.com/watch?v=gyBC564UJxM",
-      "title": "🔴 Live: Nay Var Căng Team 2 Giải Nghệ Nha!!!!!!",
-      "published_at": "2026-12-14T18:28:13+00:00",
+      "url": "https://www.youtube.com/watch?v=xP3cRllfZ08",
+      "title": "TEAM HẾT THỜI ĐÁ GIAO LƯU LẤY MỒ HÔI VỚI TEAM TOP 9 ĐTDV RRQ",
+      "published_at": "2026-12-15T10:39:40+00:00",
       "status": "metadata_only",
       "error": "YouTubeBlockedOrRateLimited"
     },
@@ -47,9 +48,9 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=YcGgJJolPqY",
-      "title": "ตัวแรงช่วงนี้! ถามเหล่านักแข่ง RoV ศึก AIC 2026 ฮีโร่ตัวไหนเทพสุดสำหรับลงแรงก์ตอนนี้?🔥 #RoV #Shorts",
-      "published_at": "2026-12-14T12:00:15+00:00",
+      "url": "https://www.youtube.com/watch?v=IJKvUtL-mlI",
+      "title": "ใบ้จนสุดทาง จะทายถูกยัง!🤣 เมื่อนักแข่งไทยใบ้ท่าฮีโร่ RoV ให้นักแข่งต่างชาติทาย EP.1 #RoV #Shorts",
+      "published_at": "2026-12-15T13:01:12+00:00",
       "status": "metadata_only",
       "error": "YouTubeBlockedOrRateLimited"
     },
@@ -58,10 +59,10 @@
       "kind": "youtube",
       "name": "Erez",
       "url": "https://www.youtube.com/watch?v=odD2trFUZpc",
-      "title": "rov คนอื่นหลับผมเก็บดาวกลับ100",
-      "published_at": "2026-11-30T16:33:13+00:00",
+      "title": "rov ข้ากลับมาจากนรก",
+      "published_at": "2026-12-15T10:16:51+00:00",
       "status": "metadata_only",
-      "error": "YtDlpFailed"
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "TH",
@@ -4129,7 +4130,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/airi-top/",
-          "quote": "Airi đi Tà Thần đang ở tier S (Rất mạnh) , hạng 2/45 trong đường Tà Thần, điểm tổng hợp 4,08/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Airi đi Tà Thần đang ở tier S (Rất mạnh) , hạng 2/45 trong đường Tà Thần, điểm tổng hợp 4,08/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/airi-top/",
@@ -4292,7 +4293,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/airi-top/",
-            "quote": "Airi đi Tà Thần đang ở tier S (Rất mạnh) , hạng 2/45 trong đường Tà Thần, điểm tổng hợp 4,08/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Airi đi Tà Thần đang ở tier S (Rất mạnh) , hạng 2/45 trong đường Tà Thần, điểm tổng hợp 4,08/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -4672,7 +4673,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/aleister-mid/",
-          "quote": "Aleister đi Giữa đang ở tier C (Tình huống) , hạng 24/39 trong đường Giữa, điểm tổng hợp 2,01/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Aleister đi Giữa đang ở tier C (Tình huống) , hạng 24/39 trong đường Giữa, điểm tổng hợp 2,01/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/aleister-mid/",
@@ -5214,7 +5215,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/alice-sp/",
-          "quote": "Alice đi Trợ thủ đang ở tier B (Ổn) , hạng 17/34 trong đường Trợ thủ, điểm tổng hợp 3,29/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Alice đi Trợ thủ đang ở tier B (Ổn) , hạng 17/34 trong đường Trợ thủ, điểm tổng hợp 3,29/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/alice-sp/",
@@ -5373,7 +5374,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/alice-sp/",
-            "quote": "Alice đi Trợ thủ đang ở tier B (Ổn) , hạng 17/34 trong đường Trợ thủ, điểm tổng hợp 3,29/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Alice đi Trợ thủ đang ở tier B (Ổn) , hạng 17/34 trong đường Trợ thủ, điểm tổng hợp 3,29/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -5812,7 +5813,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/allain-top/",
-          "quote": "Allain đi Tà Thần đang ở tier C (Tình huống) , hạng 32/45 trong đường Tà Thần, điểm tổng hợp 2,00/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Allain đi Tà Thần đang ở tier C (Tình huống) , hạng 32/45 trong đường Tà Thần, điểm tổng hợp 2,00/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/allain-top/",
@@ -6653,7 +6654,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/amily-top/",
-          "quote": "Amily đi Tà Thần đang ở tier D (Yếu) , hạng 39/45 trong đường Tà Thần, điểm tổng hợp 1,75/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Amily đi Tà Thần đang ở tier D (Yếu) , hạng 39/45 trong đường Tà Thần, điểm tổng hợp 1,75/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/amily-top/",
@@ -7193,7 +7194,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/annette-sp/",
-          "quote": "Annette đi Trợ thủ đang ở tier A (Mạnh) , hạng 7/34 trong đường Trợ thủ, điểm tổng hợp 4,05/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Annette đi Trợ thủ đang ở tier A (Mạnh) , hạng 7/34 trong đường Trợ thủ, điểm tổng hợp 4,05/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/annette-sp/",
@@ -7328,7 +7329,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/annette-sp/",
-            "quote": "Annette đi Trợ thủ đang ở tier A (Mạnh) , hạng 7/34 trong đường Trợ thủ, điểm tổng hợp 4,05/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Annette đi Trợ thủ đang ở tier A (Mạnh) , hạng 7/34 trong đường Trợ thủ, điểm tổng hợp 4,05/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -7624,11 +7625,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/rung/",
-          "quote": "Aoi hạng 20/40 2,61/5 chỉnh tay Bản 26/11: sát thương thêm của nội tại thành 90 (+10/cấp tướng, +0,5 công vật lý cộng thêm), trước là 60 (+10/cấp tướng, +0,45)."
+          "quote": "Aoi hạng 20/40 2,61/5 chỉnh tay"
         },
         {
           "source_url": "https://tierlq.com/tuong/aoi-jg/",
-          "quote": "Aoi đi Rừng đang ở tier C (Tình huống) , hạng 20/40 trong đường Rừng, điểm tổng hợp 2,61/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Aoi đi Rừng đang ở tier C (Tình huống) , hạng 20/40 trong đường Rừng, điểm tổng hợp 2,61/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/aoi-jg/",
@@ -7775,31 +7776,31 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Aoi hạng 20/40 2,61/5 chỉnh tay Bản 26/11: sát thương thêm của nội tại thành 90 (+10/cấp tướng, +0,5 công vật lý cộng thêm), trước là 60 (+10/cấp tướng, +0,45)."
+            "quote": "Aoi hạng 20/40 2,61/5 chỉnh tay"
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Aoi hạng 20/40 2,61/5 chỉnh tay Bản 26/11: sát thương thêm của nội tại thành 90 (+10/cấp tướng, +0,5 công vật lý cộng thêm), trước là 60 (+10/cấp tướng, +0,45)."
+            "quote": "Aoi hạng 20/40 2,61/5 chỉnh tay"
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Aoi hạng 20/40 2,61/5 chỉnh tay Bản 26/11: sát thương thêm của nội tại thành 90 (+10/cấp tướng, +0,5 công vật lý cộng thêm), trước là 60 (+10/cấp tướng, +0,45)."
+            "quote": "Aoi hạng 20/40 2,61/5 chỉnh tay"
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Aoi hạng 20/40 2,61/5 chỉnh tay Bản 26/11: sát thương thêm của nội tại thành 90 (+10/cấp tướng, +0,5 công vật lý cộng thêm), trước là 60 (+10/cấp tướng, +0,45)."
+            "quote": "Aoi hạng 20/40 2,61/5 chỉnh tay"
           }
         ],
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/aoi-jg/",
-            "quote": "Aoi đi Rừng đang ở tier C (Tình huống) , hạng 20/40 trong đường Rừng, điểm tổng hợp 2,61/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Aoi đi Rừng đang ở tier C (Tình huống) , hạng 20/40 trong đường Rừng, điểm tổng hợp 2,61/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -8096,7 +8097,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/arduin-sp/",
-          "quote": "Arduin đi Trợ thủ đang ở tier B (Ổn) , hạng 23/34 trong đường Trợ thủ, điểm tổng hợp 1,85/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Arduin đi Trợ thủ đang ở tier B (Ổn) , hạng 23/34 trong đường Trợ thủ, điểm tổng hợp 1,85/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/arduin-sp/",
@@ -8183,7 +8184,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/arduin-sp/",
-            "quote": "Arduin đi Trợ thủ đang ở tier B (Ổn) , hạng 23/34 trong đường Trợ thủ, điểm tổng hợp 1,85/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Arduin đi Trợ thủ đang ở tier B (Ổn) , hạng 23/34 trong đường Trợ thủ, điểm tổng hợp 1,85/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -8472,7 +8473,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/arthur-top/",
-          "quote": "Arthur đi Tà Thần đang ở tier B (Ổn) , hạng 22/45 trong đường Tà Thần, điểm tổng hợp 2,14/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Arthur đi Tà Thần đang ở tier B (Ổn) , hạng 22/45 trong đường Tà Thần, điểm tổng hợp 2,14/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/arthur-top/",
@@ -8663,7 +8664,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/arthur-top/",
-            "quote": "Arthur đi Tà Thần đang ở tier B (Ổn) , hạng 22/45 trong đường Tà Thần, điểm tổng hợp 2,14/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Arthur đi Tà Thần đang ở tier B (Ổn) , hạng 22/45 trong đường Tà Thần, điểm tổng hợp 2,14/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -8998,7 +8999,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/arum-sp/",
-          "quote": "Arum đi Trợ thủ đang ở tier D (Yếu) , hạng 32/34 trong đường Trợ thủ, điểm tổng hợp 1,78/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Arum đi Trợ thủ đang ở tier D (Yếu) , hạng 32/34 trong đường Trợ thủ, điểm tổng hợp 1,78/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/arum-sp/",
@@ -9113,7 +9114,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/arum-sp/",
-            "quote": "Arum đi Trợ thủ đang ở tier D (Yếu) , hạng 32/34 trong đường Trợ thủ, điểm tổng hợp 1,78/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Arum đi Trợ thủ đang ở tier D (Yếu) , hạng 32/34 trong đường Trợ thủ, điểm tổng hợp 1,78/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -9372,7 +9373,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/astrid-jg/",
-          "quote": "Astrid đi Rừng đang ở tier S (Rất mạnh) , hạng 3/40 trong đường Rừng, điểm tổng hợp 3,72/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Astrid đi Rừng đang ở tier S (Rất mạnh) , hạng 3/40 trong đường Rừng, điểm tổng hợp 3,72/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/astrid-jg/",
@@ -9483,7 +9484,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/astrid-jg/",
-            "quote": "Astrid đi Rừng đang ở tier S (Rất mạnh) , hạng 3/40 trong đường Rừng, điểm tổng hợp 3,72/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Astrid đi Rừng đang ở tier S (Rất mạnh) , hạng 3/40 trong đường Rừng, điểm tổng hợp 3,72/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -9760,7 +9761,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/ata-top/",
-          "quote": "Ata đi Tà Thần đang ở tier A (Mạnh) , hạng 11/45 trong đường Tà Thần, điểm tổng hợp 1,63/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Ata đi Tà Thần đang ở tier A (Mạnh) , hạng 11/45 trong đường Tà Thần, điểm tổng hợp 1,63/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/ata-top/",
@@ -9863,7 +9864,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/ata-top/",
-            "quote": "Ata đi Tà Thần đang ở tier A (Mạnh) , hạng 11/45 trong đường Tà Thần, điểm tổng hợp 1,63/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Ata đi Tà Thần đang ở tier A (Mạnh) , hạng 11/45 trong đường Tà Thần, điểm tổng hợp 1,63/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -10130,7 +10131,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/aya-sp/",
-          "quote": "Aya đi Trợ thủ đang ở tier C (Tình huống) , hạng 24/34 trong đường Trợ thủ, điểm tổng hợp 2,46/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Aya đi Trợ thủ đang ở tier C (Tình huống) , hạng 24/34 trong đường Trợ thủ, điểm tổng hợp 2,46/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/aya-sp/",
@@ -10533,7 +10534,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm lính và giữ vị trí thấp ở đầu trận do lượng máu giấy. Sử dụng chiêu thức tầm xa để cấu rỉa và dọn lính an toàn, tránh đẩy cao để không bị gank.",
+          "tip": "Đầu trận Azzen’Ka khá yếu và máu giấy. Hãy giữ vị trí thấp, tận dụng kỹ năng tầm xa dọn lính và cấu rỉa an toàn, tránh dâng cao để không bị gank.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -10551,7 +10552,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/azzenka-mid/",
-          "quote": "Azzen'Ka đi Giữa đang ở tier C (Tình huống) , hạng 20/39 trong đường Giữa, điểm tổng hợp 2,30/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Azzen'Ka đi Giữa đang ở tier C (Tình huống) , hạng 20/39 trong đường Giữa, điểm tổng hợp 2,30/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/azzenka-mid/",
@@ -10678,7 +10679,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/azzenka-mid/",
-            "quote": "Azzen'Ka đi Giữa đang ở tier C (Tình huống) , hạng 20/39 trong đường Giữa, điểm tổng hợp 2,30/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Azzen'Ka đi Giữa đang ở tier C (Tình huống) , hạng 20/39 trong đường Giữa, điểm tổng hợp 2,30/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -10972,11 +10973,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/tro-thu/",
-          "quote": "Baldum hạng 20/34 2,60/5 chỉnh tay"
+          "quote": "Baldum hạng 20/34 2,60/5 chỉnh tay Bản 10/12: chiêu 1 đánh được địch xuyên tường; chiêu 2 sát thương 60 (+12/cấp, +0,45 công vật lý, +0,15 giáp), trước là 50 (+10/cấp, +0,4, +0,15 giáp)."
         },
         {
           "source_url": "https://tierlq.com/tuong/baldum-sp/",
-          "quote": "Baldum đi Trợ thủ đang ở tier B (Ổn) , hạng 20/34 trong đường Trợ thủ, điểm tổng hợp 2,60/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Baldum đi Trợ thủ đang ở tier B (Ổn) , hạng 20/34 trong đường Trợ thủ, điểm tổng hợp 2,60/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/baldum-sp/",
@@ -11111,25 +11112,25 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/tro-thu/",
-            "quote": "Baldum hạng 20/34 2,60/5 chỉnh tay"
+            "quote": "Baldum hạng 20/34 2,60/5 chỉnh tay Bản 10/12: chiêu 1 đánh được địch xuyên tường; chiêu 2 sát thương 60 (+12/cấp, +0,45 công vật lý, +0,15 giáp), trước là 50 (+10/cấp, +0,4, +0,15 giáp)."
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/tro-thu/",
-            "quote": "Baldum hạng 20/34 2,60/5 chỉnh tay"
+            "quote": "Baldum hạng 20/34 2,60/5 chỉnh tay Bản 10/12: chiêu 1 đánh được địch xuyên tường; chiêu 2 sát thương 60 (+12/cấp, +0,45 công vật lý, +0,15 giáp), trước là 50 (+10/cấp, +0,4, +0,15 giáp)."
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/tro-thu/",
-            "quote": "Baldum hạng 20/34 2,60/5 chỉnh tay"
+            "quote": "Baldum hạng 20/34 2,60/5 chỉnh tay Bản 10/12: chiêu 1 đánh được địch xuyên tường; chiêu 2 sát thương 60 (+12/cấp, +0,45 công vật lý, +0,15 giáp), trước là 50 (+10/cấp, +0,4, +0,15 giáp)."
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/tro-thu/",
-            "quote": "Baldum hạng 20/34 2,60/5 chỉnh tay"
+            "quote": "Baldum hạng 20/34 2,60/5 chỉnh tay Bản 10/12: chiêu 1 đánh được địch xuyên tường; chiêu 2 sát thương 60 (+12/cấp, +0,45 công vật lý, +0,15 giáp), trước là 50 (+10/cấp, +0,4, +0,15 giáp)."
           }
         ],
         "tier": [
@@ -11489,7 +11490,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng sức mạnh đầu trận để farm nhanh và ép đường. Giữa trận, dùng chiêu 3 Sa mạc thần thú để tăng tốc độ di chuyển và chở đồng đội đi gank hiệu quả.",
+          "tip": "Bijan đầu trận rất mạnh, hãy dùng chiêu dọn lính thật nhanh rồi ép đối thủ hoặc cướp rừng. Giữa trận, tận dụng Sa mạc thần thú chở đồng đội di chuyển tốc độ cao để gank.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -11507,7 +11508,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/bijan-top/",
-          "quote": "Bijan đi Tà Thần đang ở tier C (Tình huống) , hạng 31/45 trong đường Tà Thần, điểm tổng hợp 2,02/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Bijan đi Tà Thần đang ở tier C (Tình huống) , hạng 31/45 trong đường Tà Thần, điểm tổng hợp 2,02/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/bijan-top/",
@@ -12039,7 +12040,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Khởi đầu tại bùa xanh để lấy hồi năng lượng. Dùng chiêu 2 tấn công cùng lúc bùa và quái nhỏ, kết hợp chiêu 1 lặn xuống để vượt địa hình giúp dọn rừng nhanh nhất.",
+          "tip": "Khởi đầu ở bùa xanh, kéo quái bọ lại gần dùng chiêu 2 tấn công cả hai. Kết hợp lặn tái kích hoạt chiêu 1 hoặc chiêu 2 vượt địa hình qua các bãi quái để tối đa tốc độ dọn rừng.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -12057,7 +12058,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/billow-jg/",
-          "quote": "Billow đi Rừng đang ở tier S (Rất mạnh) , hạng 1/40 trong đường Rừng, điểm tổng hợp 4,54/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Billow đi Rừng đang ở tier S (Rất mạnh) , hạng 1/40 trong đường Rừng, điểm tổng hợp 4,54/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/billow-jg/",
@@ -12642,7 +12643,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng khả năng hồi phục và sát thương lớn để ép đường Tà thần ngay từ đầu. Đánh chủ động để hạ gục đối thủ hoặc tạo khoảng trống đảo đường hỗ trợ đồng đội.",
+          "tip": "Tận dụng lợi thế sát thương lớn và hồi phục mạnh đầu trận để đánh chủ động, ép đường tà thần tạo khoảng trống đảo gank hỗ trợ các đường khác.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -12660,7 +12661,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/biron-top/",
-          "quote": "Biron đi Tà Thần đang ở tier A (Mạnh) , hạng 6/45 trong đường Tà Thần, điểm tổng hợp 3,27/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Biron đi Tà Thần đang ở tier A (Mạnh) , hạng 6/45 trong đường Tà Thần, điểm tổng hợp 3,27/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/biron-top/",
@@ -13299,7 +13300,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm quái và lính để đạt ngưỡng sức mạnh sau 3-4 món đồ. Dùng chiêu thức để kích hoạt đòn đánh thường cường hóa giúp dọn lính nhanh và tăng độ cơ động.",
+          "tip": "Đầu game Bolt Baron cần trang bị nên hãy tập trung farm; dùng các chiêu thức để kích hoạt đòn đánh thường cường hóa dọn nhanh đợt lính và lướt qua bãi quái.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -13317,7 +13318,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/boltbaron-top/",
-          "quote": "Bolt Baron đi Tà Thần đang ở tier B (Ổn) , hạng 20/45 trong đường Tà Thần, điểm tổng hợp 2,40/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Bolt Baron đi Tà Thần đang ở tier B (Ổn) , hạng 20/45 trong đường Tà Thần, điểm tổng hợp 2,40/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/boltbaron-top/",
@@ -13987,7 +13988,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Liên tục dùng chiêu 1 dọn lính nhanh rồi đảo đường hỗ trợ. Do máu giấy, nên đi cùng rừng để gank hoặc kiểm soát các mục tiêu lớn như Rồng và Caesar.",
+          "tip": "Đầu trận dùng liên tục chiêu 1 Thỏ vàng xuất kích dọn lính nhanh, sau đó chủ động đi cùng người đi rừng kiểm soát mục tiêu lớn hoặc đảo đường gank.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -14005,7 +14006,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/bonnie-mid/",
-          "quote": "Bonnie đi Giữa đang ở tier D (Yếu) , hạng 35/39 trong đường Giữa, điểm tổng hợp 1,65/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Bonnie đi Giữa đang ở tier D (Yếu) , hạng 35/39 trong đường Giữa, điểm tổng hợp 1,65/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/bonnie-mid/",
@@ -14330,7 +14331,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Lên Cung Bão Tố đầu tiên để Trừng Trị có thể cướp tốc chạy địch. Tích nội tại bằng cách đánh thường xa và chiêu 1 trước khi áp sát đánh gần để tối ưu sát thương.",
+          "tip": "Lên Cung Bão Tố đầu tiên để Trừng Trị hút tốc chạy. Khi dọn quái, đánh xa kết hợp chiêu 1 tích đủ 5 tầng Thần lực ánh sáng rồi mới áp sát đánh cận chiến.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -14348,7 +14349,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/bright-jg/",
-          "quote": "Bright đi Rừng đang ở tier D (Yếu) , hạng 36/40 trong đường Rừng, điểm tổng hợp 1,56/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Bright đi Rừng đang ở tier D (Yếu) , hạng 36/40 trong đường Rừng, điểm tổng hợp 1,56/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/bright-jg/",
@@ -14746,11 +14747,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/rung/",
-          "quote": "Butterfly hạng 5/40 3,51/5 chỉnh tay"
+          "quote": "Butterfly hạng 5/40 3,51/5 chỉnh tay Bản 10/12: chiêu 2 còn 15 (+3/cấp, +0,15 công vật lý) sát thương phép, trước là 20 (+4/cấp, +0,3); chiêu cuối sát thương gốc còn 320 (+160/cấp, +1,05 công vật lý), trước là 350 (+175/cấp, +1,15)."
         },
         {
           "source_url": "https://tierlq.com/tuong/butterfly-jg/",
-          "quote": "Butterfly đi Rừng đang ở tier S (Rất mạnh) , hạng 5/40 trong đường Rừng, điểm tổng hợp 3,51/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Butterfly đi Rừng đang ở tier S (Rất mạnh) , hạng 5/40 trong đường Rừng, điểm tổng hợp 3,51/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/butterfly-jg/",
@@ -14881,25 +14882,25 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Butterfly hạng 5/40 3,51/5 chỉnh tay"
+            "quote": "Butterfly hạng 5/40 3,51/5 chỉnh tay Bản 10/12: chiêu 2 còn 15 (+3/cấp, +0,15 công vật lý) sát thương phép, trước là 20 (+4/cấp, +0,3); chiêu cuối sát thương gốc còn 320 (+160/cấp, +1,05 công vật lý), trước là 350 (+175/cấp, +1,15)."
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Butterfly hạng 5/40 3,51/5 chỉnh tay"
+            "quote": "Butterfly hạng 5/40 3,51/5 chỉnh tay Bản 10/12: chiêu 2 còn 15 (+3/cấp, +0,15 công vật lý) sát thương phép, trước là 20 (+4/cấp, +0,3); chiêu cuối sát thương gốc còn 320 (+160/cấp, +1,05 công vật lý), trước là 350 (+175/cấp, +1,15)."
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Butterfly hạng 5/40 3,51/5 chỉnh tay"
+            "quote": "Butterfly hạng 5/40 3,51/5 chỉnh tay Bản 10/12: chiêu 2 còn 15 (+3/cấp, +0,15 công vật lý) sát thương phép, trước là 20 (+4/cấp, +0,3); chiêu cuối sát thương gốc còn 320 (+160/cấp, +1,05 công vật lý), trước là 350 (+175/cấp, +1,15)."
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Butterfly hạng 5/40 3,51/5 chỉnh tay"
+            "quote": "Butterfly hạng 5/40 3,51/5 chỉnh tay Bản 10/12: chiêu 2 còn 15 (+3/cấp, +0,15 công vật lý) sát thương phép, trước là 20 (+4/cấp, +0,3); chiêu cuối sát thương gốc còn 320 (+160/cấp, +1,05 công vật lý), trước là 350 (+175/cấp, +1,15)."
           }
         ],
         "tier": [
@@ -15299,7 +15300,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng sải tay dài để cấu rỉa bằng trạng thái Đại Bác khi đầy nội năng. Nếu đối phương thấp máu, hãy đột ngột dồn sát thương để kết liễu mục tiêu.",
+          "tip": "Đầu game đánh chủ động, khi thanh nội năng đầy hãy chuyển sang dạng Đại Bác Mưa liên thanh để cấu rỉa máu và dồn sát thương kết liễu đối thủ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -15317,7 +15318,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/capheny-ad/",
-          "quote": "Capheny đi Rồng đang ở tier A (Mạnh) , hạng 8/23 trong đường Rồng, điểm tổng hợp 3,21/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Capheny đi Rồng đang ở tier A (Mạnh) , hạng 8/23 trong đường Rồng, điểm tổng hợp 3,21/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/capheny-ad/",
@@ -15893,7 +15894,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đặt chiêu 2 Mìn định vị vào bụi cỏ ven sông để kiểm soát tầm nhìn. Đầu trận nên farm an toàn, giữ mạng để đạt cấp 4 nhanh nhất nhằm lấy chiêu cuối Pháo thần công.",
+          "tip": "Đầu trận Celica yếu, hãy giữ vị trí an toàn farm lính lên cấp 4 và dùng Mìn định vị đặt vào các bụi ven sông kiểm soát tầm nhìn tránh bị gank.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -15911,7 +15912,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/celica-ad/",
-          "quote": "Celica đi Rồng đang ở tier D (Yếu) , hạng 23/23 trong đường Rồng, điểm tổng hợp 1,50/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Celica đi Rồng đang ở tier D (Yếu) , hạng 23/23 trong đường Rồng, điểm tổng hợp 1,50/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/celica-ad/",
@@ -16038,7 +16039,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/celica-ad/",
-            "quote": "Celica đi Rồng đang ở tier D (Yếu) , hạng 23/23 trong đường Rồng, điểm tổng hợp 1,50/5. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Celica đi Rồng đang ở tier D (Yếu) , hạng 23/23 trong đường Rồng, điểm tổng hợp 1,50/5. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -16330,7 +16331,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dùng chiêu 1 cấu rỉa và chiêu 2 áp sát khi gặp tướng máu giấy. Nếu đối đầu tướng hồi phục mạnh, dùng chiêu 2 để hồi máu và trụ đường an toàn.",
+          "tip": "Gặp kèo máu giấy, dùng chiêu 1 cấu rỉa rồi áp sát bằng chiêu 2. Đối đầu kèo hồi phục cứng cáp, đánh an toàn trao đổi chiêu và tận dụng chiêu 2 hồi máu trụ đường.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -16348,7 +16349,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/charlotte-top/",
-          "quote": "Charlotte đi Tà Thần đang ở tier C (Tình huống) , hạng 36/45 trong đường Tà Thần, điểm tổng hợp 1,70/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Charlotte đi Tà Thần đang ở tier C (Tình huống) , hạng 36/45 trong đường Tà Thần, điểm tổng hợp 1,70/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/charlotte-top/",
@@ -16876,7 +16877,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chơi chủ động, đứng cao che chắn cho xạ thủ và dùng chiêu 1 quấy rối. Trong giao tranh, áp sát tướng máu giấy địch và dùng chiêu 2 liên tục để gây áp lực.",
+          "tip": "Tận dụng chất tướng trâu bò đầu trận để đứng cao che chắn cho xạ thủ, liên tục dùng Thủy triều quấy rối và xả Nước xoáy ép góc tướng máu giấy của địch.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -16894,7 +16895,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/chaugnar-sp/",
-          "quote": "Chaugnar đi Trợ thủ đang ở tier B (Ổn) , hạng 21/34 trong đường Trợ thủ, điểm tổng hợp 2,24/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Chaugnar đi Trợ thủ đang ở tier B (Ổn) , hạng 21/34 trong đường Trợ thủ, điểm tổng hợp 2,24/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/chaugnar-sp/",
@@ -17033,7 +17034,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/chaugnar-sp/",
-            "quote": "Chaugnar đi Trợ thủ đang ở tier B (Ổn) , hạng 21/34 trong đường Trợ thủ, điểm tổng hợp 2,24/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Chaugnar đi Trợ thủ đang ở tier B (Ổn) , hạng 21/34 trong đường Trợ thủ, điểm tổng hợp 2,24/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -17271,7 +17272,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đánh chủ động và trao đổi chiêu thức sớm nhờ độ chống chịu tốt. Giữ vị trí cao tạo khoảng trống cho xạ thủ farm và sẵn sàng xâm lăng rừng đối phương.",
+          "tip": "Đầu trận chơi chủ động, dâng cao lấy vị trí cho xạ thủ farm và tích cực trao đổi chiêu thức; kêu gọi đồng đội ăn Rồng sớm hoặc xâm lăng rừng đối phương.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -17289,7 +17290,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/cresht-sp/",
-          "quote": "Cresht đi Trợ thủ đang ở tier A (Mạnh) , hạng 11/34 trong đường Trợ thủ, điểm tổng hợp 3,25/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Cresht đi Trợ thủ đang ở tier A (Mạnh) , hạng 11/34 trong đường Trợ thủ, điểm tổng hợp 3,25/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/cresht-sp/",
@@ -17372,7 +17373,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/cresht-sp/",
-            "quote": "Cresht đi Trợ thủ đang ở tier A (Mạnh) , hạng 11/34 trong đường Trợ thủ, điểm tổng hợp 3,25/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Cresht đi Trợ thủ đang ở tier A (Mạnh) , hạng 11/34 trong đường Trợ thủ, điểm tổng hợp 3,25/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -17599,7 +17600,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dùng chiêu 2 dọn lính từ xa và tích nội tại cường hóa chiêu 1 để hồi máu. Khi bị gank, bật ngay chiêu 1 để giảm sát thương và tăng tốc chạy thoát thân.",
+          "tip": "Đầu trận yếu nên giữ an toàn, dùng chiêu 2 dọn lính từ xa. Tích đủ nội tại để cường hóa chiêu 1 giúp hồi phục máu trụ đường và bật chiêu 1 giảm sát thương rút lui khi bị gank.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -17617,7 +17618,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/darcy-mid/",
-          "quote": "D'Arcy đi Giữa đang ở tier A (Mạnh) , hạng 7/39 trong đường Giữa, điểm tổng hợp 2,88/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "D'Arcy đi Giữa đang ở tier A (Mạnh) , hạng 7/39 trong đường Giữa, điểm tổng hợp 2,88/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/darcy-mid/",
@@ -17796,7 +17797,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/darcy-mid/",
-            "quote": "D'Arcy đi Giữa đang ở tier A (Mạnh) , hạng 7/39 trong đường Giữa, điểm tổng hợp 2,88/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "D'Arcy đi Giữa đang ở tier A (Mạnh) , hạng 7/39 trong đường Giữa, điểm tổng hợp 2,88/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "spells": [
@@ -18112,7 +18113,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Giữ vị trí thấp và farm an toàn ở đầu trận. Sử dụng chiêu 1 Luân hồi cưa để xóa hiệu ứng làm chậm và tăng tốc chạy khi bị đối phương phục kích.",
+          "tip": "Đầu trận chống chịu và sát thương đều yếu, hãy giữ vị trí thấp farm cẩn thận; dùng Luân hồi cưa để giải làm chậm và tăng tốc tẩu thoát khi bị gank bất ngờ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -18130,7 +18131,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/dextra-top/",
-          "quote": "Dextra đi Tà Thần đang ở tier D (Yếu) , hạng 44/45 trong đường Tà Thần, điểm tổng hợp 1,50/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Dextra đi Tà Thần đang ở tier D (Yếu) , hạng 44/45 trong đường Tà Thần, điểm tổng hợp 1,50/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/dextra-top/",
@@ -18500,7 +18501,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Nâng chiêu 2 trước để dọn lính nhanh đạt cấp 2, sau đó ưu tiên nâng tối đa chiêu 1 để cấu rỉa liên tục do tốn ít năng lượng và dễ trúng hơn.",
+          "tip": "Cộng chiêu 2 cấp 1 để dọn lính nhanh, sau đó ưu tiên nâng tối đa chiêu 1 Sương giá nhằm tối ưu năng lượng và hồi chiêu để cấu rỉa liên tục trước khi đảo gank.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -18518,7 +18519,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/dieuthuyen-mid/",
-          "quote": "Điêu Thuyền đi Giữa đang ở tier D (Yếu) , hạng 33/39 trong đường Giữa, điểm tổng hợp 1,88/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Điêu Thuyền đi Giữa đang ở tier D (Yếu) , hạng 33/39 trong đường Giữa, điểm tổng hợp 1,88/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/dieuthuyen-mid/",
@@ -19063,7 +19064,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chơi an toàn trước cấp 4. Khi có chiêu cuối, hãy tổ chức giao tranh tại các địa hình hẹp như hang Rồng hoặc Caesar để tối ưu hóa sức mạnh của Lô cốt tử quang.",
+          "tip": "Khi chưa có chiêu cuối, giữ vị trí thấp dùng chiêu cấu rỉa dọn lính an toàn. Khi đạt cấp 4 cùng Lô cốt tử quang, hãy chủ động ép giao tranh tại các địa hình hẹp.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -19081,7 +19082,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/dirak-mid/",
-          "quote": "Dirak đi Giữa đang ở tier C (Tình huống) , hạng 27/39 trong đường Giữa, điểm tổng hợp 1,83/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Dirak đi Giữa đang ở tier C (Tình huống) , hạng 27/39 trong đường Giữa, điểm tổng hợp 1,83/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/dirak-mid/",
@@ -19627,7 +19628,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/dolia-sp/",
-          "quote": "Dolia đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 2/34 trong đường Trợ thủ, điểm tổng hợp 4,40/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Dolia đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 2/34 trong đường Trợ thủ, điểm tổng hợp 4,40/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/dolia-sp/",
@@ -19924,7 +19925,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/dyadia-sp/",
-          "quote": "Dyadia đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 4/34 trong đường Trợ thủ, điểm tổng hợp 2,55/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Dyadia đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 4/34 trong đường Trợ thủ, điểm tổng hợp 2,55/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/dyadia-sp/",
@@ -20019,7 +20020,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/dyadia-sp/",
-            "quote": "Dyadia đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 4/34 trong đường Trợ thủ, điểm tổng hợp 2,55/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Dyadia đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 4/34 trong đường Trợ thủ, điểm tổng hợp 2,55/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -20352,7 +20353,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/edras-top/",
-          "quote": "Edras đi Tà Thần đang ở tier S (Rất mạnh) , hạng 3/45 trong đường Tà Thần, điểm tổng hợp 3,83/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Edras đi Tà Thần đang ở tier S (Rất mạnh) , hạng 3/45 trong đường Tà Thần, điểm tổng hợp 3,83/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/edras-top/",
@@ -20539,7 +20540,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/edras-top/",
-            "quote": "Edras đi Tà Thần đang ở tier S (Rất mạnh) , hạng 3/45 trong đường Tà Thần, điểm tổng hợp 3,83/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Edras đi Tà Thần đang ở tier S (Rất mạnh) , hạng 3/45 trong đường Tà Thần, điểm tổng hợp 3,83/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -20959,7 +20960,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/elandorr-jg/",
-          "quote": "Eland'orr đi Rừng đang ở tier A (Mạnh) , hạng 7/40 trong đường Rừng, điểm tổng hợp 4,30/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Eland'orr đi Rừng đang ở tier A (Mạnh) , hạng 7/40 trong đường Rừng, điểm tổng hợp 4,30/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/elandorr-jg/",
@@ -21632,7 +21633,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/elsu-ad/",
-          "quote": "Elsu đi Rồng đang ở tier A (Mạnh) , hạng 10/23 trong đường Rồng, điểm tổng hợp 2,45/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Elsu đi Rồng đang ở tier A (Mạnh) , hạng 10/23 trong đường Rồng, điểm tổng hợp 2,45/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/elsu-ad/",
@@ -22322,7 +22323,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/enzo-jg/",
-          "quote": "Enzo đi Rừng đang ở tier C (Tình huống) , hạng 17/40 trong đường Rừng, điểm tổng hợp 2,92/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Enzo đi Rừng đang ở tier C (Tình huống) , hạng 17/40 trong đường Rừng, điểm tổng hợp 2,92/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/enzo-jg/",
@@ -22529,7 +22530,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/enzo-jg/",
-            "quote": "Enzo đi Rừng đang ở tier C (Tình huống) , hạng 17/40 trong đường Rừng, điểm tổng hợp 2,92/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Enzo đi Rừng đang ở tier C (Tình huống) , hạng 17/40 trong đường Rừng, điểm tổng hợp 2,92/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -22887,7 +22888,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/erin-ad/",
-          "quote": "Erin đi Rồng đang ở tier B (Ổn) , hạng 14/23 trong đường Rồng, điểm tổng hợp 2,14/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Erin đi Rồng đang ở tier B (Ổn) , hạng 14/23 trong đường Rồng, điểm tổng hợp 2,14/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/erin-ad/",
@@ -23421,7 +23422,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/errol-top/",
-          "quote": "Errol đi Tà Thần đang ở tier C (Tình huống) , hạng 33/45 trong đường Tà Thần, điểm tổng hợp 1,97/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Errol đi Tà Thần đang ở tier C (Tình huống) , hạng 33/45 trong đường Tà Thần, điểm tổng hợp 1,97/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/errol-top/",
@@ -23600,7 +23601,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/errol-top/",
-            "quote": "Errol đi Tà Thần đang ở tier C (Tình huống) , hạng 33/45 trong đường Tà Thần, điểm tổng hợp 1,97/5. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Errol đi Tà Thần đang ở tier C (Tình huống) , hạng 33/45 trong đường Tà Thần, điểm tổng hợp 1,97/5. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -23935,7 +23936,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/evita-mid/",
-          "quote": "Evita đi Giữa đang ở tier A (Mạnh) , hạng 6/39 trong đường Giữa, điểm tổng hợp 3,05/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Evita đi Giữa đang ở tier A (Mạnh) , hạng 6/39 trong đường Giữa, điểm tổng hợp 3,05/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/evita-mid/",
@@ -24058,7 +24059,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/evita-mid/",
-            "quote": "Evita đi Giữa đang ở tier A (Mạnh) , hạng 6/39 trong đường Giữa, điểm tổng hợp 3,05/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Evita đi Giữa đang ở tier A (Mạnh) , hạng 6/39 trong đường Giữa, điểm tổng hợp 3,05/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "spells": [
@@ -24354,7 +24355,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/fennik-jg/",
-          "quote": "Fennik đi Rừng đang ở tier C (Tình huống) , hạng 18/40 trong đường Rừng, điểm tổng hợp 3,06/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Fennik đi Rừng đang ở tier C (Tình huống) , hạng 18/40 trong đường Rừng, điểm tổng hợp 3,06/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/fennik-jg/",
@@ -25015,7 +25016,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/florentino-top/",
-          "quote": "Florentino đi Tà Thần đang ở tier S (Rất mạnh) , hạng 4/45 trong đường Tà Thần, điểm tổng hợp 3,47/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Florentino đi Tà Thần đang ở tier S (Rất mạnh) , hạng 4/45 trong đường Tà Thần, điểm tổng hợp 3,47/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/florentino-top/",
@@ -26906,7 +26907,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/gildur-mid/",
-          "quote": "Gildur đi Giữa đang ở tier B (Ổn) , hạng 13/39 trong đường Giữa, điểm tổng hợp 2,93/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Gildur đi Giữa đang ở tier B (Ổn) , hạng 13/39 trong đường Giữa, điểm tổng hợp 2,93/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/gildur-mid/",
@@ -27061,7 +27062,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/gildur-mid/",
-            "quote": "Gildur đi Giữa đang ở tier B (Ổn) , hạng 13/39 trong đường Giữa, điểm tổng hợp 2,93/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Gildur đi Giữa đang ở tier B (Ổn) , hạng 13/39 trong đường Giữa, điểm tổng hợp 2,93/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -27365,7 +27366,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/goverra-mid/",
-          "quote": "Goverra đi Giữa đang ở tier B (Ổn) , hạng 16/39 trong đường Giữa, điểm tổng hợp 2,36/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Goverra đi Giữa đang ở tier B (Ổn) , hạng 16/39 trong đường Giữa, điểm tổng hợp 2,36/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/goverra-mid/",
@@ -27773,7 +27774,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/grakk-sp/",
-          "quote": "Grakk đi Trợ thủ đang ở tier C (Tình huống) , hạng 25/34 trong đường Trợ thủ, điểm tổng hợp 2,15/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Grakk đi Trợ thủ đang ở tier C (Tình huống) , hạng 25/34 trong đường Trợ thủ, điểm tổng hợp 2,15/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/grakk-sp/",
@@ -28195,7 +28196,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/hayate-ad/",
-          "quote": "Hayate đi Rồng đang ở tier S (Rất mạnh) , hạng 2/23 trong đường Rồng, điểm tổng hợp 4,50/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Hayate đi Rồng đang ở tier S (Rất mạnh) , hạng 2/23 trong đường Rồng, điểm tổng hợp 4,50/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/hayate-ad/",
@@ -28750,7 +28751,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/heino-mid/",
-          "quote": "Heino đi Giữa đang ở tier B (Ổn) , hạng 18/39 trong đường Giữa, điểm tổng hợp 1,85/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Heino đi Giữa đang ở tier B (Ổn) , hạng 18/39 trong đường Giữa, điểm tổng hợp 1,85/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/heino-mid/",
@@ -29130,7 +29131,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/helen-sp/",
-          "quote": "Helen đi Trợ thủ đang ở tier C (Tình huống) , hạng 30/34 trong đường Trợ thủ, điểm tổng hợp 1,66/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Helen đi Trợ thủ đang ở tier C (Tình huống) , hạng 30/34 trong đường Trợ thủ, điểm tổng hợp 1,66/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/helen-sp/",
@@ -29480,7 +29481,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/iggy-mid/",
-          "quote": "Iggy đi Giữa đang ở tier B (Ổn) , hạng 11/39 trong đường Giữa, điểm tổng hợp 3,09/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Iggy đi Giữa đang ở tier B (Ổn) , hạng 11/39 trong đường Giữa, điểm tổng hợp 3,09/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/iggy-mid/",
@@ -30041,11 +30042,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/giua/",
-          "quote": "Ignis hạng 5/39 3,10/5 chỉnh tay Bản 26/11: hồi máu gốc của nội tại thành 95 (+7/cấp tướng, +0,15 SMPT), trước là 90 (+6/cấp tướng, +0,14); sát thương gốc chiêu 1 thành 425 (+85/cấp, +0,7 SMPT), trước là 425 (+50/cấp, +0,6)."
+          "quote": "Ignis hạng 5/39 3,10/5 chỉnh tay"
         },
         {
           "source_url": "https://tierlq.com/tuong/ignis-mid/",
-          "quote": "Ignis đi Giữa đang ở tier A (Mạnh) , hạng 5/39 trong đường Giữa, điểm tổng hợp 3,10/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Ignis đi Giữa đang ở tier A (Mạnh) , hạng 5/39 trong đường Giữa, điểm tổng hợp 3,10/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/ignis-mid/",
@@ -30168,25 +30169,25 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/giua/",
-            "quote": "Ignis hạng 5/39 3,10/5 chỉnh tay Bản 26/11: hồi máu gốc của nội tại thành 95 (+7/cấp tướng, +0,15 SMPT), trước là 90 (+6/cấp tướng, +0,14); sát thương gốc chiêu 1 thành 425 (+85/cấp, +0,7 SMPT), trước là 425 (+50/cấp, +0,6)."
+            "quote": "Ignis hạng 5/39 3,10/5 chỉnh tay"
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/giua/",
-            "quote": "Ignis hạng 5/39 3,10/5 chỉnh tay Bản 26/11: hồi máu gốc của nội tại thành 95 (+7/cấp tướng, +0,15 SMPT), trước là 90 (+6/cấp tướng, +0,14); sát thương gốc chiêu 1 thành 425 (+85/cấp, +0,7 SMPT), trước là 425 (+50/cấp, +0,6)."
+            "quote": "Ignis hạng 5/39 3,10/5 chỉnh tay"
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/giua/",
-            "quote": "Ignis hạng 5/39 3,10/5 chỉnh tay Bản 26/11: hồi máu gốc của nội tại thành 95 (+7/cấp tướng, +0,15 SMPT), trước là 90 (+6/cấp tướng, +0,14); sát thương gốc chiêu 1 thành 425 (+85/cấp, +0,7 SMPT), trước là 425 (+50/cấp, +0,6)."
+            "quote": "Ignis hạng 5/39 3,10/5 chỉnh tay"
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/giua/",
-            "quote": "Ignis hạng 5/39 3,10/5 chỉnh tay Bản 26/11: hồi máu gốc của nội tại thành 95 (+7/cấp tướng, +0,15 SMPT), trước là 90 (+6/cấp tướng, +0,14); sát thương gốc chiêu 1 thành 425 (+85/cấp, +0,7 SMPT), trước là 425 (+50/cấp, +0,6)."
+            "quote": "Ignis hạng 5/39 3,10/5 chỉnh tay"
           }
         ],
         "tier": [
@@ -30507,7 +30508,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/ilumia-mid/",
-          "quote": "Ilumia đi Giữa đang ở tier C (Tình huống) , hạng 25/39 trong đường Giữa, điểm tổng hợp 1,90/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Ilumia đi Giữa đang ở tier C (Tình huống) , hạng 25/39 trong đường Giữa, điểm tổng hợp 1,90/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/ilumia-mid/",
@@ -30955,7 +30956,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/ishar-mid/",
-          "quote": "Ishar đi Giữa đang ở tier D (Yếu) , hạng 36/39 trong đường Giữa, điểm tổng hợp 1,65/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Ishar đi Giữa đang ở tier D (Yếu) , hạng 36/39 trong đường Giữa, điểm tổng hợp 1,65/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/ishar-mid/",
@@ -31094,7 +31095,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/ishar-mid/",
-            "quote": "Ishar đi Giữa đang ở tier D (Yếu) , hạng 36/39 trong đường Giữa, điểm tổng hợp 1,65/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Ishar đi Giữa đang ở tier D (Yếu) , hạng 36/39 trong đường Giữa, điểm tổng hợp 1,65/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "spells": [
@@ -31389,7 +31390,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/jinna-mid/",
-          "quote": "Jinna đi Giữa đang ở tier D (Yếu) , hạng 37/39 trong đường Giữa, điểm tổng hợp 1,54/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Jinna đi Giữa đang ở tier D (Yếu) , hạng 37/39 trong đường Giữa, điểm tổng hợp 1,54/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/jinna-mid/",
@@ -31516,7 +31517,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/jinna-mid/",
-            "quote": "Jinna đi Giữa đang ở tier D (Yếu) , hạng 37/39 trong đường Giữa, điểm tổng hợp 1,54/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Jinna đi Giữa đang ở tier D (Yếu) , hạng 37/39 trong đường Giữa, điểm tổng hợp 1,54/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "spells": [
@@ -31847,7 +31848,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/kahlii-mid/",
-          "quote": "Kahlii đi Giữa đang ở tier C (Tình huống) , hạng 28/39 trong đường Giữa, điểm tổng hợp 1,78/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Kahlii đi Giữa đang ở tier C (Tình huống) , hạng 28/39 trong đường Giữa, điểm tổng hợp 1,78/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/kahlii-mid/",
@@ -32046,7 +32047,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/kahlii-mid/",
-            "quote": "Kahlii đi Giữa đang ở tier C (Tình huống) , hạng 28/39 trong đường Giữa, điểm tổng hợp 1,78/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Kahlii đi Giữa đang ở tier C (Tình huống) , hạng 28/39 trong đường Giữa, điểm tổng hợp 1,78/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -32413,7 +32414,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/kaine-jg/",
-          "quote": "Kaine đi Rừng đang ở tier D (Yếu) , hạng 34/40 trong đường Rừng, điểm tổng hợp 1,78/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Kaine đi Rừng đang ở tier D (Yếu) , hạng 34/40 trong đường Rừng, điểm tổng hợp 1,78/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/kaine-jg/",
@@ -32564,7 +32565,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/kaine-jg/",
-            "quote": "Kaine đi Rừng đang ở tier D (Yếu) , hạng 34/40 trong đường Rừng, điểm tổng hợp 1,78/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Kaine đi Rừng đang ở tier D (Yếu) , hạng 34/40 trong đường Rừng, điểm tổng hợp 1,78/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -32871,7 +32872,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/keera-jg/",
-          "quote": "Keera đi Rừng đang ở tier B (Ổn) , hạng 15/40 trong đường Rừng, điểm tổng hợp 2,61/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Keera đi Rừng đang ở tier B (Ổn) , hạng 15/40 trong đường Rừng, điểm tổng hợp 2,61/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/keera-jg/",
@@ -33399,7 +33400,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/kilgroth-top/",
-          "quote": "Kil'Groth đi Tà Thần đang ở tier D (Yếu) , hạng 40/45 trong đường Tà Thần, điểm tổng hợp 1,69/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Kil'Groth đi Tà Thần đang ở tier D (Yếu) , hạng 40/45 trong đường Tà Thần, điểm tổng hợp 1,69/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/kilgroth-top/",
@@ -33975,7 +33976,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/kriknak-jg/",
-          "quote": "Kriknak đi Rừng đang ở tier D (Yếu) , hạng 35/40 trong đường Rừng, điểm tổng hợp 1,66/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Kriknak đi Rừng đang ở tier D (Yếu) , hạng 35/40 trong đường Rừng, điểm tổng hợp 1,66/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/kriknak-jg/",
@@ -34541,7 +34542,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/krixi-mid/",
-          "quote": "Krixi đi Giữa đang ở tier C (Tình huống) , hạng 21/39 trong đường Giữa, điểm tổng hợp 2,14/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Krixi đi Giữa đang ở tier C (Tình huống) , hạng 21/39 trong đường Giữa, điểm tổng hợp 2,14/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/krixi-mid/",
@@ -35023,7 +35024,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/krizzix-sp/",
-          "quote": "Krizzix đi Trợ thủ đang ở tier A (Mạnh) , hạng 13/34 trong đường Trợ thủ, điểm tổng hợp 2,91/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Krizzix đi Trợ thủ đang ở tier A (Mạnh) , hạng 13/34 trong đường Trợ thủ, điểm tổng hợp 2,91/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/krizzix-sp/",
@@ -35432,7 +35433,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/lauriel-mid/",
-          "quote": "Lauriel đi Giữa đang ở tier C (Tình huống) , hạng 29/39 trong đường Giữa, điểm tổng hợp 1,75/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Lauriel đi Giữa đang ở tier C (Tình huống) , hạng 29/39 trong đường Giữa, điểm tổng hợp 1,75/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/lauriel-mid/",
@@ -35711,7 +35712,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/lauriel-mid/",
-            "quote": "Lauriel đi Giữa đang ở tier C (Tình huống) , hạng 29/39 trong đường Giữa, điểm tổng hợp 1,75/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Lauriel đi Giữa đang ở tier C (Tình huống) , hạng 29/39 trong đường Giữa, điểm tổng hợp 1,75/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -36169,7 +36170,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/laville-ad/",
-          "quote": "Laville đi Rồng đang ở tier C (Tình huống) , hạng 19/23 trong đường Rồng, điểm tổng hợp 1,75/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Laville đi Rồng đang ở tier C (Tình huống) , hạng 19/23 trong đường Rồng, điểm tổng hợp 1,75/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/laville-ad/",
@@ -36324,7 +36325,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/laville-ad/",
-            "quote": "Laville đi Rồng đang ở tier C (Tình huống) , hạng 19/23 trong đường Rồng, điểm tổng hợp 1,75/5. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Laville đi Rồng đang ở tier C (Tình huống) , hạng 19/23 trong đường Rồng, điểm tổng hợp 1,75/5. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -36694,7 +36695,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/liliana-mid/",
-          "quote": "Liliana đi Giữa đang ở tier A (Mạnh) , hạng 4/39 trong đường Giữa, điểm tổng hợp 3,91/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Liliana đi Giữa đang ở tier A (Mạnh) , hạng 4/39 trong đường Giữa, điểm tổng hợp 3,91/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/liliana-mid/",
@@ -37279,7 +37280,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/lindis-jg/",
-          "quote": "Lindis đi Rừng đang ở tier D (Yếu) , hạng 40/40 trong đường Rừng, điểm tổng hợp 1,53/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Lindis đi Rừng đang ở tier D (Yếu) , hạng 40/40 trong đường Rừng, điểm tổng hợp 1,53/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/lindis-jg/",
@@ -37410,7 +37411,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/lindis-jg/",
-            "quote": "Lindis đi Rừng đang ở tier D (Yếu) , hạng 40/40 trong đường Rừng, điểm tổng hợp 1,53/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Lindis đi Rừng đang ở tier D (Yếu) , hạng 40/40 trong đường Rừng, điểm tổng hợp 1,53/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -37730,7 +37731,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/lorion-mid/",
-          "quote": "Lorion đi Giữa đang ở tier S (Rất mạnh) , hạng 1/39 trong đường Giữa, điểm tổng hợp 4,21/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Lorion đi Giữa đang ở tier S (Rất mạnh) , hạng 1/39 trong đường Giữa, điểm tổng hợp 4,21/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/lorion-mid/",
@@ -38290,11 +38291,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/ta-than/",
-          "quote": "Lữ Bố hạng 34/45 1,97/5 chỉnh tay"
+          "quote": "Lữ Bố hạng 34/45 1,97/5 chỉnh tay Bản 10/12: hồi chiêu chiêu 1 thành 10s (−0,4s/cấp), trước là 11s (−0,6s/cấp); chiêu cuối hồi chiêu 40s (−5s/cấp), trước là 42s (−6s/cấp), hồi máu 150 (+75/cấp, +0,45 công vật lý), trước là 130 (+65/cấp, +0,35)."
         },
         {
           "source_url": "https://tierlq.com/tuong/lubo-top/",
-          "quote": "Lữ Bố đi Tà Thần đang ở tier C (Tình huống) , hạng 34/45 trong đường Tà Thần, điểm tổng hợp 1,97/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Lữ Bố đi Tà Thần đang ở tier C (Tình huống) , hạng 34/45 trong đường Tà Thần, điểm tổng hợp 1,97/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/lubo-top/",
@@ -38457,25 +38458,25 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/ta-than/",
-            "quote": "Lữ Bố hạng 34/45 1,97/5 chỉnh tay"
+            "quote": "Lữ Bố hạng 34/45 1,97/5 chỉnh tay Bản 10/12: hồi chiêu chiêu 1 thành 10s (−0,4s/cấp), trước là 11s (−0,6s/cấp); chiêu cuối hồi chiêu 40s (−5s/cấp), trước là 42s (−6s/cấp), hồi máu 150 (+75/cấp, +0,45 công vật lý), trước là 130 (+65/cấp, +0,35)."
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/ta-than/",
-            "quote": "Lữ Bố hạng 34/45 1,97/5 chỉnh tay"
+            "quote": "Lữ Bố hạng 34/45 1,97/5 chỉnh tay Bản 10/12: hồi chiêu chiêu 1 thành 10s (−0,4s/cấp), trước là 11s (−0,6s/cấp); chiêu cuối hồi chiêu 40s (−5s/cấp), trước là 42s (−6s/cấp), hồi máu 150 (+75/cấp, +0,45 công vật lý), trước là 130 (+65/cấp, +0,35)."
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/ta-than/",
-            "quote": "Lữ Bố hạng 34/45 1,97/5 chỉnh tay"
+            "quote": "Lữ Bố hạng 34/45 1,97/5 chỉnh tay Bản 10/12: hồi chiêu chiêu 1 thành 10s (−0,4s/cấp), trước là 11s (−0,6s/cấp); chiêu cuối hồi chiêu 40s (−5s/cấp), trước là 42s (−6s/cấp), hồi máu 150 (+75/cấp, +0,45 công vật lý), trước là 130 (+65/cấp, +0,35)."
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/ta-than/",
-            "quote": "Lữ Bố hạng 34/45 1,97/5 chỉnh tay"
+            "quote": "Lữ Bố hạng 34/45 1,97/5 chỉnh tay Bản 10/12: hồi chiêu chiêu 1 thành 10s (−0,4s/cấp), trước là 11s (−0,6s/cấp); chiêu cuối hồi chiêu 40s (−5s/cấp), trước là 42s (−6s/cấp), hồi máu 150 (+75/cấp, +0,45 công vật lý), trước là 130 (+65/cấp, +0,35)."
           }
         ],
         "tier": [
@@ -38815,7 +38816,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/lumburr-sp/",
-          "quote": "Lumburr đi Trợ thủ đang ở tier C (Tình huống) , hạng 29/34 trong đường Trợ thủ, điểm tổng hợp 1,70/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Lumburr đi Trợ thủ đang ở tier C (Tình huống) , hạng 29/34 trong đường Trợ thủ, điểm tổng hợp 1,70/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/lumburr-sp/",
@@ -39197,7 +39198,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/maloch-top/",
-          "quote": "Maloch đi Tà Thần đang ở tier B (Ổn) , hạng 13/45 trong đường Tà Thần, điểm tổng hợp 3,30/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Maloch đi Tà Thần đang ở tier B (Ổn) , hạng 13/45 trong đường Tà Thần, điểm tổng hợp 3,30/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/maloch-top/",
@@ -39840,7 +39841,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/marja-top/",
-          "quote": "Marja đi Tà Thần đang ở tier S (Rất mạnh) , hạng 1/45 trong đường Tà Thần, điểm tổng hợp 4,52/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Marja đi Tà Thần đang ở tier S (Rất mạnh) , hạng 1/45 trong đường Tà Thần, điểm tổng hợp 4,52/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/marja-top/",
@@ -40091,7 +40092,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/marja-top/",
-            "quote": "Marja đi Tà Thần đang ở tier S (Rất mạnh) , hạng 1/45 trong đường Tà Thần, điểm tổng hợp 4,52/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Marja đi Tà Thần đang ở tier S (Rất mạnh) , hạng 1/45 trong đường Tà Thần, điểm tổng hợp 4,52/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "spells": [
@@ -40523,7 +40524,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/max-top/",
-          "quote": "Max đi Tà Thần đang ở tier C (Tình huống) , hạng 35/45 trong đường Tà Thần, điểm tổng hợp 1,83/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Max đi Tà Thần đang ở tier C (Tình huống) , hạng 35/45 trong đường Tà Thần, điểm tổng hợp 1,83/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/max-top/",
@@ -40634,7 +40635,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/max-top/",
-            "quote": "Max đi Tà Thần đang ở tier C (Tình huống) , hạng 35/45 trong đường Tà Thần, điểm tổng hợp 1,83/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Max đi Tà Thần đang ở tier C (Tình huống) , hạng 35/45 trong đường Tà Thần, điểm tổng hợp 1,83/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -40910,11 +40911,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/giua/",
-          "quote": "Mganga hạng 12/39 3,03/5 chỉnh tay"
+          "quote": "Mganga hạng 12/39 3,03/5 chỉnh tay Bản 10/12: sát thương liên tục của nội tại thành 28 (+2/cấp, +0,05 SMPT), trước là 27 (+1/cấp, +0,06)."
         },
         {
           "source_url": "https://tierlq.com/tuong/mganga-mid/",
-          "quote": "Mganga đi Giữa đang ở tier B (Ổn) , hạng 12/39 trong đường Giữa, điểm tổng hợp 3,03/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Mganga đi Giữa đang ở tier B (Ổn) , hạng 12/39 trong đường Giữa, điểm tổng hợp 3,03/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/mganga-mid/",
@@ -41045,31 +41046,31 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/giua/",
-            "quote": "Mganga hạng 12/39 3,03/5 chỉnh tay"
+            "quote": "Mganga hạng 12/39 3,03/5 chỉnh tay Bản 10/12: sát thương liên tục của nội tại thành 28 (+2/cấp, +0,05 SMPT), trước là 27 (+1/cấp, +0,06)."
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/giua/",
-            "quote": "Mganga hạng 12/39 3,03/5 chỉnh tay"
+            "quote": "Mganga hạng 12/39 3,03/5 chỉnh tay Bản 10/12: sát thương liên tục của nội tại thành 28 (+2/cấp, +0,05 SMPT), trước là 27 (+1/cấp, +0,06)."
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/giua/",
-            "quote": "Mganga hạng 12/39 3,03/5 chỉnh tay"
+            "quote": "Mganga hạng 12/39 3,03/5 chỉnh tay Bản 10/12: sát thương liên tục của nội tại thành 28 (+2/cấp, +0,05 SMPT), trước là 27 (+1/cấp, +0,06)."
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/giua/",
-            "quote": "Mganga hạng 12/39 3,03/5 chỉnh tay"
+            "quote": "Mganga hạng 12/39 3,03/5 chỉnh tay Bản 10/12: sát thương liên tục của nội tại thành 28 (+2/cấp, +0,05 SMPT), trước là 27 (+1/cấp, +0,06)."
           }
         ],
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/mganga-mid/",
-            "quote": "Mganga đi Giữa đang ở tier B (Ổn) , hạng 12/39 trong đường Giữa, điểm tổng hợp 3,03/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Mganga đi Giữa đang ở tier B (Ổn) , hạng 12/39 trong đường Giữa, điểm tổng hợp 3,03/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -41364,7 +41365,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/mina-sp/",
-          "quote": "Mina đi Trợ thủ đang ở tier A (Mạnh) , hạng 10/34 trong đường Trợ thủ, điểm tổng hợp 3,52/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Mina đi Trợ thủ đang ở tier A (Mạnh) , hạng 10/34 trong đường Trợ thủ, điểm tổng hợp 3,52/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/mina-sp/",
@@ -41451,7 +41452,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/mina-sp/",
-            "quote": "Mina đi Trợ thủ đang ở tier A (Mạnh) , hạng 10/34 trong đường Trợ thủ, điểm tổng hợp 3,52/5. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Mina đi Trợ thủ đang ở tier A (Mạnh) , hạng 10/34 trong đường Trợ thủ, điểm tổng hợp 3,52/5. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -41649,7 +41650,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/ming-sp/",
-          "quote": "Ming đi Trợ thủ đang ở tier D (Yếu) , hạng 34/34 trong đường Trợ thủ, điểm tổng hợp 1,54/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Ming đi Trợ thủ đang ở tier D (Yếu) , hạng 34/34 trong đường Trợ thủ, điểm tổng hợp 1,54/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/ming-sp/",
@@ -41976,7 +41977,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/moren-ad/",
-          "quote": "Moren đi Rồng đang ở tier C (Tình huống) , hạng 17/23 trong đường Rồng, điểm tổng hợp 2,14/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Moren đi Rồng đang ở tier C (Tình huống) , hạng 17/23 trong đường Rồng, điểm tổng hợp 2,14/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/moren-ad/",
@@ -42127,7 +42128,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/moren-ad/",
-            "quote": "Moren đi Rồng đang ở tier C (Tình huống) , hạng 17/23 trong đường Rồng, điểm tổng hợp 2,14/5. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Moren đi Rồng đang ở tier C (Tình huống) , hạng 17/23 trong đường Rồng, điểm tổng hợp 2,14/5. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -42496,7 +42497,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/murad-jg/",
-          "quote": "Murad đi Rừng đang ở tier B (Ổn) , hạng 14/40 trong đường Rừng, điểm tổng hợp 3,22/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Murad đi Rừng đang ở tier B (Ổn) , hạng 14/40 trong đường Rừng, điểm tổng hợp 3,22/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/murad-jg/",
@@ -42711,7 +42712,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/murad-jg/",
-            "quote": "Murad đi Rừng đang ở tier B (Ổn) , hạng 14/40 trong đường Rừng, điểm tổng hợp 3,22/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Murad đi Rừng đang ở tier B (Ổn) , hạng 14/40 trong đường Rừng, điểm tổng hợp 3,22/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -43147,11 +43148,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/rung/",
-          "quote": "Nakroth hạng 6/40 3,43/5 chỉnh tay"
+          "quote": "Nakroth hạng 6/40 3,43/5 chỉnh tay Bản 10/12: chiêu cuối sát thương gốc còn 200 (+50/cấp, +0,85 công vật lý cộng thêm), trước là 220 (+50/cấp, +1,0)."
         },
         {
           "source_url": "https://tierlq.com/tuong/nakroth-jg/",
-          "quote": "Nakroth đi Rừng đang ở tier S (Rất mạnh) , hạng 6/40 trong đường Rừng, điểm tổng hợp 3,43/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Nakroth đi Rừng đang ở tier S (Rất mạnh) , hạng 6/40 trong đường Rừng, điểm tổng hợp 3,43/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/nakroth-jg/",
@@ -43342,25 +43343,25 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Nakroth hạng 6/40 3,43/5 chỉnh tay"
+            "quote": "Nakroth hạng 6/40 3,43/5 chỉnh tay Bản 10/12: chiêu cuối sát thương gốc còn 200 (+50/cấp, +0,85 công vật lý cộng thêm), trước là 220 (+50/cấp, +1,0)."
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Nakroth hạng 6/40 3,43/5 chỉnh tay"
+            "quote": "Nakroth hạng 6/40 3,43/5 chỉnh tay Bản 10/12: chiêu cuối sát thương gốc còn 200 (+50/cấp, +0,85 công vật lý cộng thêm), trước là 220 (+50/cấp, +1,0)."
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Nakroth hạng 6/40 3,43/5 chỉnh tay"
+            "quote": "Nakroth hạng 6/40 3,43/5 chỉnh tay Bản 10/12: chiêu cuối sát thương gốc còn 200 (+50/cấp, +0,85 công vật lý cộng thêm), trước là 220 (+50/cấp, +1,0)."
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Nakroth hạng 6/40 3,43/5 chỉnh tay"
+            "quote": "Nakroth hạng 6/40 3,43/5 chỉnh tay Bản 10/12: chiêu cuối sát thương gốc còn 200 (+50/cấp, +0,85 công vật lý cộng thêm), trước là 220 (+50/cấp, +1,0)."
           }
         ],
         "tier": [
@@ -43812,7 +43813,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/natalya-mid/",
-          "quote": "Natalya đi Giữa đang ở tier C (Tình huống) , hạng 19/39 trong đường Giữa, điểm tổng hợp 2,60/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Natalya đi Giữa đang ở tier C (Tình huống) , hạng 19/39 trong đường Giữa, điểm tổng hợp 2,60/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/natalya-mid/",
@@ -43975,7 +43976,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/natalya-mid/",
-            "quote": "Natalya đi Giữa đang ở tier C (Tình huống) , hạng 19/39 trong đường Giữa, điểm tổng hợp 2,60/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Natalya đi Giữa đang ở tier C (Tình huống) , hạng 19/39 trong đường Giữa, điểm tổng hợp 2,60/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "spells": [
@@ -44350,7 +44351,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/ngokhong-jg/",
-          "quote": "Ngộ Không đi Rừng đang ở tier C (Tình huống) , hạng 19/40 trong đường Rừng, điểm tổng hợp 2,64/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Ngộ Không đi Rừng đang ở tier C (Tình huống) , hạng 19/40 trong đường Rừng, điểm tổng hợp 2,64/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/ngokhong-jg/",
@@ -44561,7 +44562,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/ngokhong-jg/",
-            "quote": "Ngộ Không đi Rừng đang ở tier C (Tình huống) , hạng 19/40 trong đường Rừng, điểm tổng hợp 2,64/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Ngộ Không đi Rừng đang ở tier C (Tình huống) , hạng 19/40 trong đường Rừng, điểm tổng hợp 2,64/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -44905,7 +44906,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/omega-sp/",
-          "quote": "Omega đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 5/34 trong đường Trợ thủ, điểm tổng hợp 2,04/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Omega đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 5/34 trong đường Trợ thủ, điểm tổng hợp 2,04/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/omega-sp/",
@@ -44996,7 +44997,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/omega-sp/",
-            "quote": "Omega đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 5/34 trong đường Trợ thủ, điểm tổng hợp 2,04/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Omega đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 5/34 trong đường Trợ thủ, điểm tổng hợp 2,04/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -45364,7 +45365,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/omen-top/",
-          "quote": "Omen đi Tà Thần đang ở tier B (Ổn) , hạng 18/45 trong đường Tà Thần, điểm tổng hợp 2,68/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Omen đi Tà Thần đang ở tier B (Ổn) , hạng 18/45 trong đường Tà Thần, điểm tổng hợp 2,68/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/omen-top/",
@@ -46021,7 +46022,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/ormarr-sp/",
-          "quote": "Ormarr đi Trợ thủ đang ở tier B (Ổn) , hạng 22/34 trong đường Trợ thủ, điểm tổng hợp 2,03/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Ormarr đi Trợ thủ đang ở tier B (Ổn) , hạng 22/34 trong đường Trợ thủ, điểm tổng hợp 2,03/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/ormarr-sp/",
@@ -46362,7 +46363,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/paine-jg/",
-          "quote": "Paine đi Rừng đang ở tier C (Tình huống) , hạng 25/40 trong đường Rừng, điểm tổng hợp 1,84/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Paine đi Rừng đang ở tier C (Tình huống) , hạng 25/40 trong đường Rừng, điểm tổng hợp 1,84/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/paine-jg/",
@@ -46875,11 +46876,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/giua/",
-          "quote": "Preyta hạng 17/39 2,21/5 chỉnh tay Bản 26/11: sát thương nổ dấu ấn của nội tại còn 180 (+13/cấp tướng, +0,3 SMPT), trước là 210 (+15/cấp tướng, +0,4); sát thương kéo dài của dấu ấn còn 12 (+1/cấp tướng, +0,025 SMPT), trước là 16 (+1/cấp tướng, +0,03)."
+          "quote": "Preyta hạng 17/39 2,21/5 chỉnh tay"
         },
         {
           "source_url": "https://tierlq.com/tuong/preyta-mid/",
-          "quote": "Preyta đi Giữa đang ở tier B (Ổn) , hạng 17/39 trong đường Giữa, điểm tổng hợp 2,21/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Preyta đi Giữa đang ở tier B (Ổn) , hạng 17/39 trong đường Giữa, điểm tổng hợp 2,21/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/preyta-mid/",
@@ -46998,31 +46999,31 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/giua/",
-            "quote": "Preyta hạng 17/39 2,21/5 chỉnh tay Bản 26/11: sát thương nổ dấu ấn của nội tại còn 180 (+13/cấp tướng, +0,3 SMPT), trước là 210 (+15/cấp tướng, +0,4); sát thương kéo dài của dấu ấn còn 12 (+1/cấp tướng, +0,025 SMPT), trước là 16 (+1/cấp tướng, +0,03)."
+            "quote": "Preyta hạng 17/39 2,21/5 chỉnh tay"
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/giua/",
-            "quote": "Preyta hạng 17/39 2,21/5 chỉnh tay Bản 26/11: sát thương nổ dấu ấn của nội tại còn 180 (+13/cấp tướng, +0,3 SMPT), trước là 210 (+15/cấp tướng, +0,4); sát thương kéo dài của dấu ấn còn 12 (+1/cấp tướng, +0,025 SMPT), trước là 16 (+1/cấp tướng, +0,03)."
+            "quote": "Preyta hạng 17/39 2,21/5 chỉnh tay"
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/giua/",
-            "quote": "Preyta hạng 17/39 2,21/5 chỉnh tay Bản 26/11: sát thương nổ dấu ấn của nội tại còn 180 (+13/cấp tướng, +0,3 SMPT), trước là 210 (+15/cấp tướng, +0,4); sát thương kéo dài của dấu ấn còn 12 (+1/cấp tướng, +0,025 SMPT), trước là 16 (+1/cấp tướng, +0,03)."
+            "quote": "Preyta hạng 17/39 2,21/5 chỉnh tay"
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/giua/",
-            "quote": "Preyta hạng 17/39 2,21/5 chỉnh tay Bản 26/11: sát thương nổ dấu ấn của nội tại còn 180 (+13/cấp tướng, +0,3 SMPT), trước là 210 (+15/cấp tướng, +0,4); sát thương kéo dài của dấu ấn còn 12 (+1/cấp tướng, +0,025 SMPT), trước là 16 (+1/cấp tướng, +0,03)."
+            "quote": "Preyta hạng 17/39 2,21/5 chỉnh tay"
           }
         ],
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/preyta-mid/",
-            "quote": "Preyta đi Giữa đang ở tier B (Ổn) , hạng 17/39 trong đường Giữa, điểm tổng hợp 2,21/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Preyta đi Giữa đang ở tier B (Ổn) , hạng 17/39 trong đường Giữa, điểm tổng hợp 2,21/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -47379,7 +47380,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/qi-top/",
-          "quote": "Qi đi Tà Thần đang ở tier A (Mạnh) , hạng 5/45 trong đường Tà Thần, điểm tổng hợp 3,46/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Qi đi Tà Thần đang ở tier A (Mạnh) , hạng 5/45 trong đường Tà Thần, điểm tổng hợp 3,46/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/qi-top/",
@@ -47948,7 +47949,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/quillen-jg/",
-          "quote": "Quillen đi Rừng đang ở tier D (Yếu) , hạng 33/40 trong đường Rừng, điểm tổng hợp 1,88/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Quillen đi Rừng đang ở tier D (Yếu) , hạng 33/40 trong đường Rừng, điểm tổng hợp 1,88/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/quillen-jg/",
@@ -48436,7 +48437,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/raz-mid/",
-          "quote": "Raz đi Giữa đang ở tier B (Ổn) , hạng 15/39 trong đường Giữa, điểm tổng hợp 2,52/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Raz đi Giữa đang ở tier B (Ổn) , hạng 15/39 trong đường Giữa, điểm tổng hợp 2,52/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/raz-mid/",
@@ -49021,7 +49022,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/richter-top/",
-          "quote": "Richter đi Tà Thần đang ở tier B (Ổn) , hạng 14/45 trong đường Tà Thần, điểm tổng hợp 3,13/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Richter đi Tà Thần đang ở tier B (Ổn) , hạng 14/45 trong đường Tà Thần, điểm tổng hợp 3,13/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/richter-top/",
@@ -49538,11 +49539,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/tro-thu/",
-          "quote": "Rouie hạng 3/34 4,26/5 chỉnh tay Bản 26/11: chiêu 3 thêm lá chắn cho đồng đội trong phạm vi, chặn 300 (+150/cấp, +0,45 SMPT) sát thương, kéo dài 8s."
+          "quote": "Rouie hạng 3/34 4,26/5 chỉnh tay"
         },
         {
           "source_url": "https://tierlq.com/tuong/rouie-sp/",
-          "quote": "Rouie đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 3/34 trong đường Trợ thủ, điểm tổng hợp 4,26/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Rouie đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 3/34 trong đường Trợ thủ, điểm tổng hợp 4,26/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/rouie-sp/",
@@ -49605,25 +49606,25 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/tro-thu/",
-            "quote": "Rouie hạng 3/34 4,26/5 chỉnh tay Bản 26/11: chiêu 3 thêm lá chắn cho đồng đội trong phạm vi, chặn 300 (+150/cấp, +0,45 SMPT) sát thương, kéo dài 8s."
+            "quote": "Rouie hạng 3/34 4,26/5 chỉnh tay"
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/tro-thu/",
-            "quote": "Rouie hạng 3/34 4,26/5 chỉnh tay Bản 26/11: chiêu 3 thêm lá chắn cho đồng đội trong phạm vi, chặn 300 (+150/cấp, +0,45 SMPT) sát thương, kéo dài 8s."
+            "quote": "Rouie hạng 3/34 4,26/5 chỉnh tay"
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/tro-thu/",
-            "quote": "Rouie hạng 3/34 4,26/5 chỉnh tay Bản 26/11: chiêu 3 thêm lá chắn cho đồng đội trong phạm vi, chặn 300 (+150/cấp, +0,45 SMPT) sát thương, kéo dài 8s."
+            "quote": "Rouie hạng 3/34 4,26/5 chỉnh tay"
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/tro-thu/",
-            "quote": "Rouie hạng 3/34 4,26/5 chỉnh tay Bản 26/11: chiêu 3 thêm lá chắn cho đồng đội trong phạm vi, chặn 300 (+150/cấp, +0,45 SMPT) sát thương, kéo dài 8s."
+            "quote": "Rouie hạng 3/34 4,26/5 chỉnh tay"
           }
         ],
         "tier": [
@@ -49863,7 +49864,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/rourke-jg/",
-          "quote": "Rourke đi Rừng đang ở tier C (Tình huống) , hạng 29/40 trong đường Rừng, điểm tổng hợp 2,03/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Rourke đi Rừng đang ở tier C (Tình huống) , hạng 29/40 trong đường Rừng, điểm tổng hợp 2,03/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/rourke-jg/",
@@ -50265,7 +50266,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/roxie-top/",
-          "quote": "Roxie đi Tà Thần đang ở tier C (Tình huống) , hạng 38/45 trong đường Tà Thần, điểm tổng hợp 1,85/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Roxie đi Tà Thần đang ở tier C (Tình huống) , hạng 38/45 trong đường Tà Thần, điểm tổng hợp 1,85/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/roxie-top/",
@@ -50396,7 +50397,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/roxie-top/",
-            "quote": "Roxie đi Tà Thần đang ở tier C (Tình huống) , hạng 38/45 trong đường Tà Thần, điểm tổng hợp 1,85/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Roxie đi Tà Thần đang ở tier C (Tình huống) , hạng 38/45 trong đường Tà Thần, điểm tổng hợp 1,85/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -50755,7 +50756,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/ryoma-top/",
-          "quote": "Ryoma đi Tà Thần đang ở tier B (Ổn) , hạng 12/45 trong đường Tà Thần, điểm tổng hợp 3,80/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Ryoma đi Tà Thần đang ở tier B (Ổn) , hạng 12/45 trong đường Tà Thần, điểm tổng hợp 3,80/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/ryoma-top/",
@@ -51405,7 +51406,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/sephera-sp/",
-          "quote": "Sephera đi Trợ thủ đang ở tier C (Tình huống) , hạng 31/34 trong đường Trợ thủ, điểm tổng hợp 1,54/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Sephera đi Trợ thủ đang ở tier C (Tình huống) , hạng 31/34 trong đường Trợ thủ, điểm tổng hợp 1,54/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/sephera-sp/",
@@ -51524,7 +51525,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/sephera-sp/",
-            "quote": "Sephera đi Trợ thủ đang ở tier C (Tình huống) , hạng 31/34 trong đường Trợ thủ, điểm tổng hợp 1,54/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Sephera đi Trợ thủ đang ở tier C (Tình huống) , hạng 31/34 trong đường Trợ thủ, điểm tổng hợp 1,54/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -51803,7 +51804,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/sinestrea-jg/",
-          "quote": "Sinestrea đi Rừng đang ở tier S (Rất mạnh) , hạng 2/40 trong đường Rừng, điểm tổng hợp 4,24/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Sinestrea đi Rừng đang ở tier S (Rất mạnh) , hạng 2/40 trong đường Rừng, điểm tổng hợp 4,24/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/sinestrea-jg/",
@@ -52261,11 +52262,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/ta-than/",
-          "quote": "Skud hạng 16/45 2,93/5 chỉnh tay"
+          "quote": "Skud hạng 16/45 2,93/5 chỉnh tay Bản 10/12: chiêu 2 sát thương gốc 210 (+42/cấp, +1,0 công vật lý, +7,5% máu tối đa), trước là 200 (+40/cấp, +1,0, +7%); tăng tốc bản thân thành 20% (+4%/cấp) trong 5s, giảm dần sau 3s, trước là tăng dần lên 40% sau 3s rồi giảm."
         },
         {
           "source_url": "https://tierlq.com/tuong/skud-top/",
-          "quote": "Skud đi Tà Thần đang ở tier B (Ổn) , hạng 16/45 trong đường Tà Thần, điểm tổng hợp 2,93/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Skud đi Tà Thần đang ở tier B (Ổn) , hạng 16/45 trong đường Tà Thần, điểm tổng hợp 2,93/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/skud-top/",
@@ -52436,31 +52437,31 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/ta-than/",
-            "quote": "Skud hạng 16/45 2,93/5 chỉnh tay"
+            "quote": "Skud hạng 16/45 2,93/5 chỉnh tay Bản 10/12: chiêu 2 sát thương gốc 210 (+42/cấp, +1,0 công vật lý, +7,5% máu tối đa), trước là 200 (+40/cấp, +1,0, +7%); tăng tốc bản thân thành 20% (+4%/cấp) trong 5s, giảm dần sau 3s, trước là tăng dần lên 40% sau 3s rồi giảm."
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/ta-than/",
-            "quote": "Skud hạng 16/45 2,93/5 chỉnh tay"
+            "quote": "Skud hạng 16/45 2,93/5 chỉnh tay Bản 10/12: chiêu 2 sát thương gốc 210 (+42/cấp, +1,0 công vật lý, +7,5% máu tối đa), trước là 200 (+40/cấp, +1,0, +7%); tăng tốc bản thân thành 20% (+4%/cấp) trong 5s, giảm dần sau 3s, trước là tăng dần lên 40% sau 3s rồi giảm."
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/ta-than/",
-            "quote": "Skud hạng 16/45 2,93/5 chỉnh tay"
+            "quote": "Skud hạng 16/45 2,93/5 chỉnh tay Bản 10/12: chiêu 2 sát thương gốc 210 (+42/cấp, +1,0 công vật lý, +7,5% máu tối đa), trước là 200 (+40/cấp, +1,0, +7%); tăng tốc bản thân thành 20% (+4%/cấp) trong 5s, giảm dần sau 3s, trước là tăng dần lên 40% sau 3s rồi giảm."
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/ta-than/",
-            "quote": "Skud hạng 16/45 2,93/5 chỉnh tay"
+            "quote": "Skud hạng 16/45 2,93/5 chỉnh tay Bản 10/12: chiêu 2 sát thương gốc 210 (+42/cấp, +1,0 công vật lý, +7,5% máu tối đa), trước là 200 (+40/cấp, +1,0, +7%); tăng tốc bản thân thành 20% (+4%/cấp) trong 5s, giảm dần sau 3s, trước là tăng dần lên 40% sau 3s rồi giảm."
           }
         ],
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/skud-top/",
-            "quote": "Skud đi Tà Thần đang ở tier B (Ổn) , hạng 16/45 trong đường Tà Thần, điểm tổng hợp 2,93/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Skud đi Tà Thần đang ở tier B (Ổn) , hạng 16/45 trong đường Tà Thần, điểm tổng hợp 2,93/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -52805,7 +52806,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/slimz-ad/",
-          "quote": "Slimz đi Rồng đang ở tier C (Tình huống) , hạng 18/23 trong đường Rồng, điểm tổng hợp 1,85/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Slimz đi Rồng đang ở tier C (Tình huống) , hạng 18/23 trong đường Rồng, điểm tổng hợp 1,85/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/slimz-ad/",
@@ -53275,7 +53276,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/stuart-ad/",
-          "quote": "Stuart đi Rồng đang ở tier A (Mạnh) , hạng 6/23 trong đường Rồng, điểm tổng hợp 3,50/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Stuart đi Rồng đang ở tier A (Mạnh) , hạng 6/23 trong đường Rồng, điểm tổng hợp 3,50/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/stuart-ad/",
@@ -54010,7 +54011,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/superman-top/",
-          "quote": "Superman đi Tà Thần đang ở tier D (Yếu) , hạng 43/45 trong đường Tà Thần, điểm tổng hợp 1,50/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Superman đi Tà Thần đang ở tier D (Yếu) , hạng 43/45 trong đường Tà Thần, điểm tổng hợp 1,50/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/superman-top/",
@@ -54097,7 +54098,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/superman-top/",
-            "quote": "Superman đi Tà Thần đang ở tier D (Yếu) , hạng 43/45 trong đường Tà Thần, điểm tổng hợp 1,50/5. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Superman đi Tà Thần đang ở tier D (Yếu) , hạng 43/45 trong đường Tà Thần, điểm tổng hợp 1,50/5. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -54346,7 +54347,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/taara-top/",
-          "quote": "Taara đi Tà Thần đang ở tier A (Mạnh) , hạng 9/45 trong đường Tà Thần, điểm tổng hợp 3,00/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Taara đi Tà Thần đang ở tier A (Mạnh) , hạng 9/45 trong đường Tà Thần, điểm tổng hợp 3,00/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/taara-top/",
@@ -54497,7 +54498,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/taara-top/",
-            "quote": "Taara đi Tà Thần đang ở tier A (Mạnh) , hạng 9/45 trong đường Tà Thần, điểm tổng hợp 3,00/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Taara đi Tà Thần đang ở tier A (Mạnh) , hạng 9/45 trong đường Tà Thần, điểm tổng hợp 3,00/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -54795,7 +54796,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/tachi-jg/",
-          "quote": "Tachi đi Rừng đang ở tier A (Mạnh) , hạng 8/40 trong đường Rừng, điểm tổng hợp 3,70/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Tachi đi Rừng đang ở tier A (Mạnh) , hạng 8/40 trong đường Rừng, điểm tổng hợp 3,70/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/tachi-jg/",
@@ -55264,7 +55265,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/tamyn-top/",
-          "quote": "Tamyn đi Tà Thần đang ở tier A (Mạnh) , hạng 8/45 trong đường Tà Thần, điểm tổng hợp 3,50/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Tamyn đi Tà Thần đang ở tier A (Mạnh) , hạng 8/45 trong đường Tà Thần, điểm tổng hợp 3,50/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/tamyn-top/",
@@ -55423,7 +55424,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/tamyn-top/",
-            "quote": "Tamyn đi Tà Thần đang ở tier A (Mạnh) , hạng 8/45 trong đường Tà Thần, điểm tổng hợp 3,50/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Tamyn đi Tà Thần đang ở tier A (Mạnh) , hạng 8/45 trong đường Tà Thần, điểm tổng hợp 3,50/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "spells": [
@@ -55711,7 +55712,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/teemee-sp/",
-          "quote": "TeeMee đi Trợ thủ đang ở tier A (Mạnh) , hạng 8/34 trong đường Trợ thủ, điểm tổng hợp 3,78/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "TeeMee đi Trợ thủ đang ở tier A (Mạnh) , hạng 8/34 trong đường Trợ thủ, điểm tổng hợp 3,78/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/teemee-sp/",
@@ -56047,7 +56048,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/teeri-ad/",
-          "quote": "Teeri đi Rồng đang ở tier D (Yếu) , hạng 22/23 trong đường Rồng, điểm tổng hợp 1,63/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Teeri đi Rồng đang ở tier D (Yếu) , hạng 22/23 trong đường Rồng, điểm tổng hợp 1,63/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/teeri-ad/",
@@ -56420,7 +56421,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/telannas-ad/",
-          "quote": "Tel'Annas đi Rồng đang ở tier C (Tình huống) , hạng 16/23 trong đường Rồng, điểm tổng hợp 2,21/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Tel'Annas đi Rồng đang ở tier C (Tình huống) , hạng 16/23 trong đường Rồng, điểm tổng hợp 2,21/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/telannas-ad/",
@@ -56599,7 +56600,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/telannas-ad/",
-            "quote": "Tel'Annas đi Rồng đang ở tier C (Tình huống) , hạng 16/23 trong đường Rồng, điểm tổng hợp 2,21/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Tel'Annas đi Rồng đang ở tier C (Tình huống) , hạng 16/23 trong đường Rồng, điểm tổng hợp 2,21/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -56900,7 +56901,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/thane-sp/",
-          "quote": "Thane đi Trợ thủ đang ở tier A (Mạnh) , hạng 9/34 trong đường Trợ thủ, điểm tổng hợp 3,67/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Thane đi Trợ thủ đang ở tier A (Mạnh) , hạng 9/34 trong đường Trợ thủ, điểm tổng hợp 3,67/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/thane-sp/",
@@ -57234,7 +57235,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/theflash-jg/",
-          "quote": "The Flash đi Rừng đang ở tier D (Yếu) , hạng 37/40 trong đường Rừng, điểm tổng hợp 1,50/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "The Flash đi Rừng đang ở tier D (Yếu) , hạng 37/40 trong đường Rừng, điểm tổng hợp 1,50/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/theflash-jg/",
@@ -57538,7 +57539,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/thorne-ad/",
-          "quote": "Thorne đi Rồng đang ở tier D (Yếu) , hạng 21/23 trong đường Rồng, điểm tổng hợp 1,66/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Thorne đi Rồng đang ở tier D (Yếu) , hạng 21/23 trong đường Rồng, điểm tổng hợp 1,66/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/thorne-ad/",
@@ -57645,7 +57646,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/thorne-ad/",
-            "quote": "Thorne đi Rồng đang ở tier D (Yếu) , hạng 21/23 trong đường Rồng, điểm tổng hợp 1,66/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Thorne đi Rồng đang ở tier D (Yếu) , hạng 21/23 trong đường Rồng, điểm tổng hợp 1,66/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -57893,7 +57894,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/toro-sp/",
-          "quote": "Toro đi Trợ thủ đang ở tier A (Mạnh) , hạng 6/34 trong đường Trợ thủ, điểm tổng hợp 4,08/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Toro đi Trợ thủ đang ở tier A (Mạnh) , hạng 6/34 trong đường Trợ thủ, điểm tổng hợp 4,08/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/toro-sp/",
@@ -58028,7 +58029,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/toro-sp/",
-            "quote": "Toro đi Trợ thủ đang ở tier A (Mạnh) , hạng 6/34 trong đường Trợ thủ, điểm tổng hợp 4,08/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Toro đi Trợ thủ đang ở tier A (Mạnh) , hạng 6/34 trong đường Trợ thủ, điểm tổng hợp 4,08/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -58368,11 +58369,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/rung/",
-          "quote": "Triệu Vân đường phụ hạng 10/40 2,96/5 chỉnh tay"
+          "quote": "Triệu Vân đường phụ hạng 10/40 2,96/5 chỉnh tay Bản 10/12: sát thương chuẩn của chiêu cuối còn 2,5% máu tối đa, trước là 3%; sửa lỗi combo chiêu cuối."
         },
         {
           "source_url": "https://tierlq.com/tuong/trieuvan-jg/",
-          "quote": "Triệu Vân đi Rừng đang ở tier A (Mạnh) , hạng 10/40 trong đường Rừng, điểm tổng hợp 2,96/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Triệu Vân đi Rừng đang ở tier A (Mạnh) , hạng 10/40 trong đường Rừng, điểm tổng hợp 2,96/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/trieuvan-jg/",
@@ -58595,31 +58596,31 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Triệu Vân đường phụ hạng 10/40 2,96/5 chỉnh tay"
+            "quote": "Triệu Vân đường phụ hạng 10/40 2,96/5 chỉnh tay Bản 10/12: sát thương chuẩn của chiêu cuối còn 2,5% máu tối đa, trước là 3%; sửa lỗi combo chiêu cuối."
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Triệu Vân đường phụ hạng 10/40 2,96/5 chỉnh tay"
+            "quote": "Triệu Vân đường phụ hạng 10/40 2,96/5 chỉnh tay Bản 10/12: sát thương chuẩn của chiêu cuối còn 2,5% máu tối đa, trước là 3%; sửa lỗi combo chiêu cuối."
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Triệu Vân đường phụ hạng 10/40 2,96/5 chỉnh tay"
+            "quote": "Triệu Vân đường phụ hạng 10/40 2,96/5 chỉnh tay Bản 10/12: sát thương chuẩn của chiêu cuối còn 2,5% máu tối đa, trước là 3%; sửa lỗi combo chiêu cuối."
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Triệu Vân đường phụ hạng 10/40 2,96/5 chỉnh tay"
+            "quote": "Triệu Vân đường phụ hạng 10/40 2,96/5 chỉnh tay Bản 10/12: sát thương chuẩn của chiêu cuối còn 2,5% máu tối đa, trước là 3%; sửa lỗi combo chiêu cuối."
           }
         ],
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/trieuvan-jg/",
-            "quote": "Triệu Vân đi Rừng đang ở tier A (Mạnh) , hạng 10/40 trong đường Rừng, điểm tổng hợp 2,96/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Triệu Vân đi Rừng đang ở tier A (Mạnh) , hạng 10/40 trong đường Rừng, điểm tổng hợp 2,96/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -59052,7 +59053,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/tulen-mid/",
-          "quote": "Tulen đi Giữa đang ở tier D (Yếu) , hạng 32/39 trong đường Giữa, điểm tổng hợp 1,90/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Tulen đi Giữa đang ở tier D (Yếu) , hạng 32/39 trong đường Giữa, điểm tổng hợp 1,90/5. Tier D do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/tulen-mid/",
@@ -59615,11 +59616,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/rong/",
-          "quote": "Valhein hạng 5/23 4,19/5 Bản 26/11: dấu ấn giảm dần từng tầng cộng dồn, cứ 1s mất một tầng (Garena không ghi số khác)."
+          "quote": "Valhein hạng 5/23 4,19/5"
         },
         {
           "source_url": "https://tierlq.com/tuong/valhein-ad/",
-          "quote": "Valhein đi Rồng đang ở tier A (Mạnh) , hạng 5/23 trong đường Rồng, điểm tổng hợp 4,19/5. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Valhein đi Rồng đang ở tier A (Mạnh) , hạng 5/23 trong đường Rồng, điểm tổng hợp 4,19/5. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/valhein-ad/",
@@ -59790,31 +59791,31 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/rong/",
-            "quote": "Valhein hạng 5/23 4,19/5 Bản 26/11: dấu ấn giảm dần từng tầng cộng dồn, cứ 1s mất một tầng (Garena không ghi số khác)."
+            "quote": "Valhein hạng 5/23 4,19/5"
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/rong/",
-            "quote": "Valhein hạng 5/23 4,19/5 Bản 26/11: dấu ấn giảm dần từng tầng cộng dồn, cứ 1s mất một tầng (Garena không ghi số khác)."
+            "quote": "Valhein hạng 5/23 4,19/5"
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/rong/",
-            "quote": "Valhein hạng 5/23 4,19/5 Bản 26/11: dấu ấn giảm dần từng tầng cộng dồn, cứ 1s mất một tầng (Garena không ghi số khác)."
+            "quote": "Valhein hạng 5/23 4,19/5"
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/rong/",
-            "quote": "Valhein hạng 5/23 4,19/5 Bản 26/11: dấu ấn giảm dần từng tầng cộng dồn, cứ 1s mất một tầng (Garena không ghi số khác)."
+            "quote": "Valhein hạng 5/23 4,19/5"
           }
         ],
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/valhein-ad/",
-            "quote": "Valhein đi Rồng đang ở tier A (Mạnh) , hạng 5/23 trong đường Rồng, điểm tổng hợp 4,19/5. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Valhein đi Rồng đang ở tier A (Mạnh) , hạng 5/23 trong đường Rồng, điểm tổng hợp 4,19/5. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "spells": [
@@ -60196,7 +60197,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/veera-mid/",
-          "quote": "Veera đi Giữa đang ở tier C (Tình huống) , hạng 22/39 trong đường Giữa, điểm tổng hợp 2,13/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Veera đi Giữa đang ở tier C (Tình huống) , hạng 22/39 trong đường Giữa, điểm tổng hợp 2,13/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/veera-mid/",
@@ -60367,7 +60368,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/veera-mid/",
-            "quote": "Veera đi Giữa đang ở tier C (Tình huống) , hạng 22/39 trong đường Giữa, điểm tổng hợp 2,13/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Veera đi Giữa đang ở tier C (Tình huống) , hạng 22/39 trong đường Giữa, điểm tổng hợp 2,13/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "spells": [
@@ -60732,7 +60733,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/veres-top/",
-          "quote": "Veres đi Tà Thần đang ở tier C (Tình huống) , hạng 28/45 trong đường Tà Thần, điểm tổng hợp 2,20/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Veres đi Tà Thần đang ở tier C (Tình huống) , hạng 28/45 trong đường Tà Thần, điểm tổng hợp 2,20/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/veres-top/",
@@ -61279,7 +61280,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/violet-ad/",
-          "quote": "Violet đi Rồng đang ở tier S (Rất mạnh) , hạng 1/23 trong đường Rồng, điểm tổng hợp 4,56/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Violet đi Rồng đang ở tier S (Rất mạnh) , hạng 1/23 trong đường Rồng, điểm tổng hợp 4,56/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/violet-ad/",
@@ -61939,7 +61940,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/volkath-top/",
-          "quote": "Volkath đi Tà Thần đang ở tier C (Tình huống) , hạng 27/45 trong đường Tà Thần, điểm tổng hợp 2,37/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Volkath đi Tà Thần đang ở tier C (Tình huống) , hạng 27/45 trong đường Tà Thần, điểm tổng hợp 2,37/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/volkath-top/",
@@ -62118,7 +62119,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/volkath-top/",
-            "quote": "Volkath đi Tà Thần đang ở tier C (Tình huống) , hạng 27/45 trong đường Tà Thần, điểm tổng hợp 2,37/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Volkath đi Tà Thần đang ở tier C (Tình huống) , hạng 27/45 trong đường Tà Thần, điểm tổng hợp 2,37/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -62430,7 +62431,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/wiro-sp/",
-          "quote": "Wiro đi Trợ thủ đang ở tier A (Mạnh) , hạng 12/34 trong đường Trợ thủ, điểm tổng hợp 3,00/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Wiro đi Trợ thủ đang ở tier A (Mạnh) , hạng 12/34 trong đường Trợ thủ, điểm tổng hợp 3,00/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/wiro-sp/",
@@ -62521,7 +62522,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/wiro-sp/",
-            "quote": "Wiro đi Trợ thủ đang ở tier A (Mạnh) , hạng 12/34 trong đường Trợ thủ, điểm tổng hợp 3,00/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Wiro đi Trợ thủ đang ở tier A (Mạnh) , hạng 12/34 trong đường Trợ thủ, điểm tổng hợp 3,00/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -62723,7 +62724,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/wisp-ad/",
-          "quote": "Wisp đi Rồng đang ở tier B (Ổn) , hạng 13/23 trong đường Rồng, điểm tổng hợp 2,88/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Wisp đi Rồng đang ở tier B (Ổn) , hạng 13/23 trong đường Rồng, điểm tổng hợp 2,88/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/wisp-ad/",
@@ -62806,7 +62807,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/wisp-ad/",
-            "quote": "Wisp đi Rồng đang ở tier B (Ổn) , hạng 13/23 trong đường Rồng, điểm tổng hợp 2,88/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Wisp đi Rồng đang ở tier B (Ổn) , hạng 13/23 trong đường Rồng, điểm tổng hợp 2,88/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -63029,7 +63030,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/wonderwoman-jg/",
-          "quote": "Wonder Woman đi Rừng đang ở tier C (Tình huống) , hạng 30/40 trong đường Rừng, điểm tổng hợp 1,92/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Wonder Woman đi Rừng đang ở tier C (Tình huống) , hạng 30/40 trong đường Rừng, điểm tổng hợp 1,92/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/wonderwoman-jg/",
@@ -63470,7 +63471,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/xeniel-sp/",
-          "quote": "Xeniel đi Trợ thủ đang ở tier C (Tình huống) , hạng 27/34 trong đường Trợ thủ, điểm tổng hợp 1,85/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Xeniel đi Trợ thủ đang ở tier C (Tình huống) , hạng 27/34 trong đường Trợ thủ, điểm tổng hợp 1,85/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/xeniel-sp/",
@@ -63823,11 +63824,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/rung/",
-          "quote": "Yan đường phụ hạng 16/40 2,26/5 chỉnh tay"
+          "quote": "Yan đường phụ hạng 16/40 2,26/5 chỉnh tay Bản 10/12: chiêu 1 sát thương gốc còn 275 (+55/cấp, +1,0 công vật lý), trước là 300 (+60/cấp, +1,15), đòn đánh cường hóa còn 200 (+40/cấp, +0,4), trước là 250 (+50/cấp, +0,5); chiêu 2 có thể xuyên một số tường mỏng; chiêu cuối giảm hồi chiêu giai đoạn 2, lướt xa hơn, thêm 100 (+50/cấp) tốc chạy giảm dần trong 1s, bỏ hất tung ở giai đoạn 2; Thánh quang bút chỉnh cả 3 cấp."
         },
         {
           "source_url": "https://tierlq.com/tuong/yan-jg/",
-          "quote": "Yan đi Rừng đang ở tier B (Ổn) , hạng 16/40 trong đường Rừng, điểm tổng hợp 2,26/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Yan đi Rừng đang ở tier B (Ổn) , hạng 16/40 trong đường Rừng, điểm tổng hợp 2,26/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/yan-jg/",
@@ -63938,25 +63939,25 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Yan đường phụ hạng 16/40 2,26/5 chỉnh tay"
+            "quote": "Yan đường phụ hạng 16/40 2,26/5 chỉnh tay Bản 10/12: chiêu 1 sát thương gốc còn 275 (+55/cấp, +1,0 công vật lý), trước là 300 (+60/cấp, +1,15), đòn đánh cường hóa còn 200 (+40/cấp, +0,4), trước là 250 (+50/cấp, +0,5); chiêu 2 có thể xuyên một số tường mỏng; chiêu cuối giảm hồi chiêu giai đoạn 2, lướt xa hơn, thêm 100 (+50/cấp) tốc chạy giảm dần trong 1s, bỏ hất tung ở giai đoạn 2; Thánh quang bút chỉnh cả 3 cấp."
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Yan đường phụ hạng 16/40 2,26/5 chỉnh tay"
+            "quote": "Yan đường phụ hạng 16/40 2,26/5 chỉnh tay Bản 10/12: chiêu 1 sát thương gốc còn 275 (+55/cấp, +1,0 công vật lý), trước là 300 (+60/cấp, +1,15), đòn đánh cường hóa còn 200 (+40/cấp, +0,4), trước là 250 (+50/cấp, +0,5); chiêu 2 có thể xuyên một số tường mỏng; chiêu cuối giảm hồi chiêu giai đoạn 2, lướt xa hơn, thêm 100 (+50/cấp) tốc chạy giảm dần trong 1s, bỏ hất tung ở giai đoạn 2; Thánh quang bút chỉnh cả 3 cấp."
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Yan đường phụ hạng 16/40 2,26/5 chỉnh tay"
+            "quote": "Yan đường phụ hạng 16/40 2,26/5 chỉnh tay Bản 10/12: chiêu 1 sát thương gốc còn 275 (+55/cấp, +1,0 công vật lý), trước là 300 (+60/cấp, +1,15), đòn đánh cường hóa còn 200 (+40/cấp, +0,4), trước là 250 (+50/cấp, +0,5); chiêu 2 có thể xuyên một số tường mỏng; chiêu cuối giảm hồi chiêu giai đoạn 2, lướt xa hơn, thêm 100 (+50/cấp) tốc chạy giảm dần trong 1s, bỏ hất tung ở giai đoạn 2; Thánh quang bút chỉnh cả 3 cấp."
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/rung/",
-            "quote": "Yan đường phụ hạng 16/40 2,26/5 chỉnh tay"
+            "quote": "Yan đường phụ hạng 16/40 2,26/5 chỉnh tay Bản 10/12: chiêu 1 sát thương gốc còn 275 (+55/cấp, +1,0 công vật lý), trước là 300 (+60/cấp, +1,15), đòn đánh cường hóa còn 200 (+40/cấp, +0,4), trước là 250 (+50/cấp, +0,5); chiêu 2 có thể xuyên một số tường mỏng; chiêu cuối giảm hồi chiêu giai đoạn 2, lướt xa hơn, thêm 100 (+50/cấp) tốc chạy giảm dần trong 1s, bỏ hất tung ở giai đoạn 2; Thánh quang bút chỉnh cả 3 cấp."
           }
         ],
         "tier": [
@@ -64275,7 +64276,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/ybneth-sp/",
-          "quote": "Y'bneth đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 1/34 trong đường Trợ thủ, điểm tổng hợp 4,61/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Y'bneth đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 1/34 trong đường Trợ thủ, điểm tổng hợp 4,61/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/ybneth-sp/",
@@ -64664,11 +64665,11 @@
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/ta-than/",
-          "quote": "Yena hạng 10/45 2,79/5 chỉnh tay Bản 26/11: lá chắn gốc của nội tại thành 280 (+140/cấp tướng, +1,8 công vật lý), trước là 200 (+100/cấp tướng, +1,4); chiêu 2 dạng Viên đao sát thương gốc thành 140 (+28/cấp, +0,75 công vật lý), trước là 130 (+20/cấp, +0,68); dạng Song loan đao hồi chiêu thành 12s (−0,4s/cấp), trước là 12s."
+          "quote": "Yena hạng 10/45 2,79/5 chỉnh tay"
         },
         {
           "source_url": "https://tierlq.com/tuong/yena-top/",
-          "quote": "Yena đi Tà Thần đang ở tier A (Mạnh) , hạng 10/45 trong đường Tà Thần, điểm tổng hợp 2,79/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Yena đi Tà Thần đang ở tier A (Mạnh) , hạng 10/45 trong đường Tà Thần, điểm tổng hợp 2,79/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/yena-top/",
@@ -64843,25 +64844,25 @@
         "hero_id": [
           {
             "source_url": "https://tierlq.com/duong/ta-than/",
-            "quote": "Yena hạng 10/45 2,79/5 chỉnh tay Bản 26/11: lá chắn gốc của nội tại thành 280 (+140/cấp tướng, +1,8 công vật lý), trước là 200 (+100/cấp tướng, +1,4); chiêu 2 dạng Viên đao sát thương gốc thành 140 (+28/cấp, +0,75 công vật lý), trước là 130 (+20/cấp, +0,68); dạng Song loan đao hồi chiêu thành 12s (−0,4s/cấp), trước là 12s."
+            "quote": "Yena hạng 10/45 2,79/5 chỉnh tay"
           }
         ],
         "rank": [
           {
             "source_url": "https://tierlq.com/duong/ta-than/",
-            "quote": "Yena hạng 10/45 2,79/5 chỉnh tay Bản 26/11: lá chắn gốc của nội tại thành 280 (+140/cấp tướng, +1,8 công vật lý), trước là 200 (+100/cấp tướng, +1,4); chiêu 2 dạng Viên đao sát thương gốc thành 140 (+28/cấp, +0,75 công vật lý), trước là 130 (+20/cấp, +0,68); dạng Song loan đao hồi chiêu thành 12s (−0,4s/cấp), trước là 12s."
+            "quote": "Yena hạng 10/45 2,79/5 chỉnh tay"
           }
         ],
         "lane": [
           {
             "source_url": "https://tierlq.com/duong/ta-than/",
-            "quote": "Yena hạng 10/45 2,79/5 chỉnh tay Bản 26/11: lá chắn gốc của nội tại thành 280 (+140/cấp tướng, +1,8 công vật lý), trước là 200 (+100/cấp tướng, +1,4); chiêu 2 dạng Viên đao sát thương gốc thành 140 (+28/cấp, +0,75 công vật lý), trước là 130 (+20/cấp, +0,68); dạng Song loan đao hồi chiêu thành 12s (−0,4s/cấp), trước là 12s."
+            "quote": "Yena hạng 10/45 2,79/5 chỉnh tay"
           }
         ],
         "trending_region": [
           {
             "source_url": "https://tierlq.com/duong/ta-than/",
-            "quote": "Yena hạng 10/45 2,79/5 chỉnh tay Bản 26/11: lá chắn gốc của nội tại thành 280 (+140/cấp tướng, +1,8 công vật lý), trước là 200 (+100/cấp tướng, +1,4); chiêu 2 dạng Viên đao sát thương gốc thành 140 (+28/cấp, +0,75 công vật lý), trước là 130 (+20/cấp, +0,68); dạng Song loan đao hồi chiêu thành 12s (−0,4s/cấp), trước là 12s."
+            "quote": "Yena hạng 10/45 2,79/5 chỉnh tay"
           }
         ],
         "tier": [
@@ -65268,7 +65269,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/yorn-ad/",
-          "quote": "Yorn đi Rồng đang ở tier B (Ổn) , hạng 15/23 trong đường Rồng, điểm tổng hợp 2,00/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Yorn đi Rồng đang ở tier B (Ổn) , hạng 15/23 trong đường Rồng, điểm tổng hợp 2,00/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/yorn-ad/",
@@ -65419,7 +65420,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/yorn-ad/",
-            "quote": "Yorn đi Rồng đang ở tier B (Ổn) , hạng 15/23 trong đường Rồng, điểm tổng hợp 2,00/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Yorn đi Rồng đang ở tier B (Ổn) , hạng 15/23 trong đường Rồng, điểm tổng hợp 2,00/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "builds.standard.items": [
@@ -65760,7 +65761,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/yue-mid/",
-          "quote": "Yue đi Giữa đang ở tier B (Ổn) , hạng 10/39 trong đường Giữa, điểm tổng hợp 3,11/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Yue đi Giữa đang ở tier B (Ổn) , hạng 10/39 trong đường Giữa, điểm tổng hợp 3,11/5. Tier B do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/yue-mid/",
@@ -66400,7 +66401,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/zata-mid/",
-          "quote": "Zata đi Giữa đang ở tier A (Mạnh) , hạng 3/39 trong đường Giữa, điểm tổng hợp 4,46/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Zata đi Giữa đang ở tier A (Mạnh) , hạng 3/39 trong đường Giữa, điểm tổng hợp 4,46/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/zata-mid/",
@@ -67121,7 +67122,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/zephys-jg/",
-          "quote": "Zephys đi Rừng đang ở tier A (Mạnh) , hạng 9/40 trong đường Rừng, điểm tổng hợp 3,52/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Zephys đi Rừng đang ở tier A (Mạnh) , hạng 9/40 trong đường Rừng, điểm tổng hợp 3,52/5. Tier A do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/zephys-jg/",
@@ -67584,7 +67585,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/zill-jg/",
-          "quote": "Zill đi Rừng đang ở tier C (Tình huống) , hạng 24/40 trong đường Rừng, điểm tổng hợp 1,95/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Zill đi Rừng đang ở tier C (Tình huống) , hạng 24/40 trong đường Rừng, điểm tổng hợp 1,95/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/zill-jg/",
@@ -67751,7 +67752,7 @@
         "tier": [
           {
             "source_url": "https://tierlq.com/tuong/zill-jg/",
-            "quote": "Zill đi Rừng đang ở tier C (Tình huống) , hạng 24/40 trong đường Rừng, điểm tổng hợp 1,95/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+            "quote": "Zill đi Rừng đang ở tier C (Tình huống) , hạng 24/40 trong đường Rừng, điểm tổng hợp 1,95/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
           }
         ],
         "spells": [
@@ -68050,7 +68051,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng chiêu 1 Ác Hận để kết nối quái rừng với tướng địch, khiến đối phương phải chịu sát thương phản lại từ chính đòn đánh của họ và từ quái rừng, gây áp lực lớn trong giai đoạn đầu trận.",
+          "tip": "Sử dụng chiêu 1 Ác Hận để kết nối quái rừng với tướng địch, khiến đối phương phải chịu sát thương phản lại từ chính đòn đánh của họ và từ quái, gây áp lực lớn lên quá trình farm của rừng địch.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -68068,7 +68069,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/zip-sp/",
-          "quote": "Zip đi Trợ thủ đang ở tier C (Tình huống) , hạng 28/34 trong đường Trợ thủ, điểm tổng hợp 1,85/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Zip đi Trợ thủ đang ở tier C (Tình huống) , hạng 28/34 trong đường Trợ thủ, điểm tổng hợp 1,85/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/zip-sp/",
@@ -68553,7 +68554,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng chiêu 1 Loạn Đả Bổng để dọn lính nhanh và đạt cấp độ 2 sớm hơn đối thủ, sau đó dùng độ cơ động cao để đảo đường gank sớm, tạo áp lực sốc sát thương như một sát thủ.",
+          "tip": "Tận dụng chiêu 1 Loạn Đả Bổng để dọn lính nhanh và đạt cấp độ 2 trước đối thủ, sau đó dùng độ cơ động cao để đảo đường gank sớm, tạo lợi thế sát thương sốc như một sát thủ thực thụ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -68571,7 +68572,7 @@
         },
         {
           "source_url": "https://tierlq.com/tuong/zuka-top/",
-          "quote": "Zuka đi Tà Thần đang ở tier C (Tình huống) , hạng 26/45 trong đường Tà Thần, điểm tổng hợp 2,65/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11."
+          "quote": "Zuka đi Tà Thần đang ở tier C (Tình huống) , hạng 26/45 trong đường Tà Thần, điểm tổng hợp 2,65/5. Tier C do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 15/12/2026, bản 10/12."
         },
         {
           "source_url": "https://tierlq.com/tuong/zuka-top/",
@@ -69186,26 +69187,6 @@
       ]
     },
     {
-      "hero_id": "rouie",
-      "region": "VN",
-      "lane": "support",
-      "published_at": "2026-12-02T21:58:02+07:00",
-      "kind": "synthesized",
-      "provenance": "ai",
-      "idea": "Hỗ trợ mid dọn lính sớm rồi dùng chiêu 2 đưa đồng đội thấp máu về tế đàn hồi phục nhanh chóng.",
-      "counter": "Cấm Rouie trong các trận đấu quan trọng do tỷ lệ cấm rất cao tại ĐTDV.",
-      "citations": [
-        {
-          "source_url": "https://aov-builds.com/tuong/rouie/",
-          "quote": "Bước vào đầu trận đấu bạn nên di chuyển ra mid để hỗ trợ tướng đường giữa dọn lính nhanh và cấu rỉa địch sau đó chạy về lane để bảo kê cho ad farm. Hãy giữ vị trí an toàn và dùng chiêu 1 Thần cảnh/Thần ấn chặn ngang đường của địch để xạ thủ có khoảng trống farm Khi thấy đồng đội còn thấp máu thì hỗ trợ vị tướng đó dọn lính thật nhanh rồi dùng chiêu 2 Thần môn đưa họ về tế đàn hồi phục. Cách chơi Rouie trợ thủ giai đoạn giữa game Đến gia"
-        },
-        {
-          "source_url": "https://tierlq.com/tuong/rouie-sp/",
-          "quote": "Trợ thủ · Trợ thủ · S4 2026 Rouie tier S Rouie đi Trợ thủ đang ở tier S (Rất mạnh) , hạng 3/34 trong đường Trợ thủ, điểm tổng hợp 4,26/5. Tier S do người biên tập chỉnh tay , không theo điểm tổng. Cập nhật 13/12/2026, bản 26/11. Xem chi tiết trên Bảng Tier → Vì sao Rouie Trợ thủ ở tier S ĐTDV mùa này: 52 lượt chọn, 272 lượt cấm trong 327 trận (cả mùa, đến chung kết 07/11), thắng 67,31% 4,5/5 ĐTDV mùa trước: 81 lượt chọn, 172 lượt cấm tr"
-        }
-      ]
-    },
-    {
       "hero_id": "trieu-van",
       "region": "VN",
       "lane": "jungle",
@@ -69247,5 +69228,5 @@
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-14T23:55:33+00:00"
+  "updated_at": "2026-12-15T17:41:12+00:00"
 }
