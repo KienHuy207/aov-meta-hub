@@ -10,9 +10,9 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Đấu Trường Danh Vọng",
-      "url": "https://www.youtube.com/watch?v=TZXCPtuZzPo",
-      "title": "Tập trung quá quên cả cấm là hỏng đấy em Failure....",
-      "published_at": "2026-12-16T14:00:29+00:00",
+      "url": "https://www.youtube.com/watch?v=4hYyBudHoPc",
+      "title": "Tiếng DucTiep líu lo văng vẳng bên tay mỗi pha combat...",
+      "published_at": "2026-12-17T03:30:17+00:00",
       "status": "metadata_only",
       "error": "YouTubeBlockedOrRateLimited"
     },
@@ -48,9 +48,9 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=dxt6BQMYC-Y",
-      "title": "“พวกเราเคยเป็นแชมป์ไร้พ่ายมาแล้ว” 🐐TEN Erez สงสาส์นก่อนเริ่ม RoV นานาชาติ AIC 2026 รอบ 8 ทีมสุดท้าย",
-      "published_at": "2026-12-16T12:00:34+00:00",
+      "url": "https://www.youtube.com/watch?v=4gonbbT2uFQ",
+      "title": "\"สวยปอนด์!\" ไมค์เช็ก ทีมไทย การแข่งขัน RoV นานาชาติ AIC 2026 | รอบ Swiss Stage สัปดาห์ที่สอง!",
+      "published_at": "2026-12-17T02:00:14+00:00",
       "status": "metadata_only",
       "error": "YouTubeBlockedOrRateLimited"
     },
@@ -409,7 +409,7 @@
       "url": "https://aov-builds.com/tuong/arthur/",
       "status": "article",
       "title": "Lên Đồ Arthur, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
-      "modified_at": "2026-11-14T09:19:48+07:00"
+      "modified_at": "2026-12-17T09:54:31+07:00"
     },
     {
       "region": "VN",
@@ -593,8 +593,9 @@
       "region": "VN",
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/baldum/",
-      "status": "guide_unavailable",
-      "error": "HTTPError"
+      "status": "article",
+      "title": "Khắc Chế Baldum 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2026-12-17T09:38:33+07:00"
     },
     {
       "region": "VN",
@@ -5163,9 +5164,20 @@
           "lu-bo"
         ],
         "favorable_against": [
+          "baldum",
           "sephera"
         ],
         "lane_guides": [
+          {
+            "enemy_id": "baldum",
+            "difficulty": null,
+            "laning_phase": [
+              "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn.",
+              "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp.",
+              "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
+            ],
+            "early_item_priority": []
+          },
           {
             "enemy_id": "sephera",
             "difficulty": null,
@@ -5316,6 +5328,22 @@
         {
           "source_url": "https://aov-builds.com/khac-che/alice/",
           "quote": "Lữ Bố"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Alice"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
         },
         {
           "source_url": "https://aov-builds.com/khac-che/sephera/",
@@ -5493,11 +5521,27 @@
         ],
         "matchups.favorable_against": [
           {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Alice"
+          },
+          {
             "source_url": "https://aov-builds.com/khac-che/sephera/",
             "quote": "Alice"
           }
         ],
         "matchups.lane_guides": [
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
+          },
           {
             "source_url": "https://aov-builds.com/khac-che/sephera/",
             "quote": "Né vòng nước: Ao tù chỉ nổ sau 1.5 giây và chỉ làm choáng kẻ đứng ở rìa. Khi thấy Sephera tăng tốc chạy rồi dựng vòng, hãy bước hẳn vào trong hoặc ra ngoài thay vì đứng yên ở mép."
@@ -7155,6 +7199,16 @@
         ],
         "lane_guides": [
           {
+            "enemy_id": "baldum",
+            "difficulty": null,
+            "laning_phase": [
+              "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn.",
+              "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp.",
+              "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
+            ],
+            "early_item_priority": []
+          },
+          {
             "enemy_id": "toro",
             "difficulty": null,
             "laning_phase": [
@@ -7283,6 +7337,18 @@
         {
           "source_url": "https://aov-builds.com/khac-che/annette/",
           "quote": "Florentino"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
         },
         {
           "source_url": "https://aov-builds.com/khac-che/toro/",
@@ -7436,13 +7502,19 @@
             "quote": "Florentino"
           }
         ],
-        "matchups.favorable_against": [
-          {
-            "source_url": "https://aov-builds.com/khac-che/toro/",
-            "quote": "Annette"
-          }
-        ],
         "matchups.lane_guides": [
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
+          },
           {
             "source_url": "https://aov-builds.com/khac-che/toro/",
             "quote": "Đứng lệch khỏi đường húc: Sừng trâu là cú lao chính của Toro ở đường; nó húc thẳng về phía trước và hất tung. Đừng đứng trên đường thẳng giữa bạn và hắn, và đánh từ xa khi chiêu này đang hồi."
@@ -7454,6 +7526,12 @@
           {
             "source_url": "https://aov-builds.com/khac-che/toro/",
             "quote": "Dồn vào mục tiêu khác: Toro có lá chắn và chiến ý cho miễn thương, nên đổi máu với hắn ở đường Rồng thường không đáng. Khi hắn đã dùng combo, tập trung đánh xạ thủ địch trong lúc chiêu của hắn đang hồi."
+          }
+        ],
+        "matchups.favorable_against": [
+          {
+            "source_url": "https://aov-builds.com/khac-che/toro/",
+            "quote": "Annette"
           }
         ]
       },
@@ -7506,8 +7584,8 @@
         "lane_tips": "source",
         "regional_stats": "source",
         "matchups.hard_counters": "source",
-        "matchups.favorable_against": "source",
         "matchups.lane_guides": "source",
+        "matchups.favorable_against": "source",
         "pro_tips": "ai"
       },
       "esports_stats": {
@@ -7623,7 +7701,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tích 3 điểm nội tại Long Lực bằng cách đánh thường 2 lần và dùng chiêu 1 vào không trung trước khi bùa hiện để tối ưu tốc độ farm rừng.",
+          "tip": "Đánh thường 2 lần rồi dùng chiêu 1 vào không trung để tích 3 chấm cam nội tại trước khi bùa hiện. Khi farm, xen kẽ đánh thường và kỹ năng để tận dụng 2 lần chí mạng và tối ưu tốc độ hồi chiêu.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -8468,7 +8546,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chủ động trao đổi chiêu thức và đẩy lính nhanh bằng Chiêu 2 để đi gank hoặc quấy phá rừng địch. Nội tại Uy dũng cung cấp khả năng hồi phục tốt giúp Arthur trụ vững trong các pha va chạm sớm.",
+          "tip": "Tận dụng nội tại Uy dũng để tích cực trao đổi chiêu thức đầu trận. Hãy cộng chiêu 2 Thần vật hộ thân trước để dọn lính nhanh và cấu rỉa đối phương hiệu quả.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -8969,7 +9047,8 @@
           "ilumia"
         ],
         "favorable_against": [
-          "aya"
+          "aya",
+          "baldum"
         ],
         "lane_guides": [
           {
@@ -8979,6 +9058,16 @@
               "Ép Aya khi cô đứng ngoài: Aya rất mỏng nếu chưa bám được vào ai. Thấy cô di chuyển một mình ở đường hoặc trong rừng, hãy dồn sát thương ngay, đừng chờ cô kịp nhập vào đồng đội.",
               "Né quang cầu: Nốt nhạc ánh sáng vừa làm chậm vừa làm lộ diện, trúng chiêu là bạn không thể nấp bụi và dễ bị đồng đội của Aya đuổi kịp. Di chuyển chéo thay vì đứng yên khi Aya giơ tay.",
               "Canh nội tại sóc nhỏ: Dưới 40% máu, Aya hoá sóc trong 5 giây và không bị chọn làm mục tiêu. Đừng ném hết chiêu vào lúc đó; giữ lại khống chế và sát thương cho khi hiệu ứng kết thúc."
+            ],
+            "early_item_priority": []
+          },
+          {
+            "enemy_id": "baldum",
+            "difficulty": null,
+            "laning_phase": [
+              "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn.",
+              "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp.",
+              "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
             ],
             "early_item_priority": []
           }
@@ -9097,6 +9186,22 @@
         {
           "source_url": "https://aov-builds.com/khac-che/aya/",
           "quote": "Canh nội tại sóc nhỏ: Dưới 40% máu, Aya hoá sóc trong 5 giây và không bị chọn làm mục tiêu. Đừng ném hết chiêu vào lúc đó; giữ lại khống chế và sát thương cho khi hiệu ứng kết thúc."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Arum"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
         }
       ],
       "field_evidence": {
@@ -9218,6 +9323,10 @@
           {
             "source_url": "https://aov-builds.com/khac-che/aya/",
             "quote": "Arum"
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Arum"
           }
         ],
         "matchups.lane_guides": [
@@ -9232,6 +9341,18 @@
           {
             "source_url": "https://aov-builds.com/khac-che/aya/",
             "quote": "Canh nội tại sóc nhỏ: Dưới 40% máu, Aya hoá sóc trong 5 giây và không bị chọn làm mục tiêu. Đừng ném hết chiêu vào lúc đó; giữ lại khống chế và sát thương cho khi hiệu ứng kết thúc."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
           }
         ]
       },
@@ -9368,7 +9489,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Khi đi rừng, hãy kéo bùa và quái nhỏ lại gần nhau để dùng Chiêu 1 chém trúng cả hai, giúp tăng tốc độ farm. Phối hợp với đồng đội ăn mục tiêu lớn ngay khi đạt cấp 4.",
+          "tip": "Khi bắt đầu đi rừng, hãy kéo bùa xanh và bọ lại gần nhau để chiêu 1 Bạt Kiếm có thể chém trúng cả hai mục tiêu cùng lúc nhờ tầm đánh rộng, giúp hoàn thành vòng rừng sớm để đi gank.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -10911,7 +11032,17 @@
         }
       ],
       "matchups": {
-        "hard_counters": [],
+        "hard_counters": [
+          "thane",
+          "toro",
+          "gildur",
+          "alice",
+          "arum",
+          "aleister",
+          "violet",
+          "slimz",
+          "lindis"
+        ],
         "favorable_against": [
           "annette",
           "arum",
@@ -10920,6 +11051,16 @@
           "zip"
         ],
         "lane_guides": [
+          {
+            "enemy_id": "alice",
+            "difficulty": null,
+            "laning_phase": [
+              "Đứng lệch hàng với xạ thủ: Vụ nổ thời không làm choáng mọi kẻ địch trúng chiêu, nên khi bạn và xạ thủ đứng sát nhau, một lần tung chiêu của Alice có thể khóa cả hai. Tách ra một khoảng để cô ta chỉ chọn được một mục tiêu.",
+              "Đổi máu khi chiêu 1 đang hồi: Không có cú choáng, Alice gần như không tạo được áp lực. Ngay khi cô ta tung Vụ nổ thời không hụt hoặc dùng vào lính, hãy tiến lên đổi máu, vì nội tại Bước chân thần tốc chỉ cho cô thêm tốc chạy trong 1 giây để chạy.",
+              "Soi bụi trước khi đẩy đường: Alice thích đứng trong bụi chờ người đi ngang để tung chiêu. Cắm mắt hoặc để trợ thủ bên bạn đi trước kiểm tra, đừng để xạ thủ đi đầu."
+            ],
+            "early_item_priority": []
+          },
           {
             "enemy_id": "annette",
             "difficulty": null,
@@ -10972,17 +11113,13 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng chiêu 1 để tấn công xuyên tường, kết hợp chiêu 2 có sát thương tăng theo giáp để quấy rối rừng địch sớm nhờ lượng máu lớn ban đầu.",
+          "tip": "Tận dụng khả năng đi xuyên tường của chiêu 1 để tạo đột biến. Chiêu 2 hiện đã được tăng sát thương cơ bản, hãy dùng để hỗ trợ dọn lính và gây áp lực sớm.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
               "source_url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-10-12-2026/",
               "quote": "Baldum Lý do chỉnh sửa: “ Baldum đã thể hiện khả năng chịu sát thương và khống chế rất tốt và lần này chúng tôi sẽ tăng nhẹ tiếp sát thương của chiêu 2. “ Chỉnh cụ thể: Chiêu 1: ST thêm: Tối ưu hóa trải nghiệm chiêu, giờ đây có thể dùng chiêu 1 tấn công kẻ địch xuyên tường. Chiêu 2: Sát thương cơ bản 50 (+10/cấp chiêu)(+0.4 công vật lý)(+0.15 giáp) -> 60 (+12/cấp chiêu"
-            },
-            {
-              "source_url": "https://aov-builds.com/tuong/baldum/",
-              "quote": "Trong giai đoạn đầu game nếu bạn đi sp hãy chạy ra mid trước hỗ trợ đẩy lính nhanh cũng như khống chế, hất ngược tướng đường giữa đối phương nhằm tạo lợi thế cho pháp sư bên mình ăn mạng cũng như đi gank sớm. Vì Baldum có lượng máu lớn ngay từ những cấp độ đầu nên bạn có thể thoải mái kiểm soát khu vực cánh sông và quấy rối hoặc gọi đội cướp bùa trong rừng địch. Cách chơi Baldum trợ thủ giai đoạn giữa game Khi tới giữa trận thì Baldum t"
             }
           ]
         }
@@ -11051,6 +11188,54 @@
         {
           "source_url": "https://rovguide.com/th/heroes/baldum",
           "quote": "ข้อมูลแรงก์ประเทศไทย ณ 19 ตุลาคม 2569"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Thane"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Toro"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Gildur"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Alice"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Arum"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Aleister"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Violet"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Slimz"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Lindis"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/alice/",
+          "quote": "Đứng lệch hàng với xạ thủ: Vụ nổ thời không làm choáng mọi kẻ địch trúng chiêu, nên khi bạn và xạ thủ đứng sát nhau, một lần tung chiêu của Alice có thể khóa cả hai. Tách ra một khoảng để cô ta chỉ chọn được một mục tiêu."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/alice/",
+          "quote": "Đổi máu khi chiêu 1 đang hồi: Không có cú choáng, Alice gần như không tạo được áp lực. Ngay khi cô ta tung Vụ nổ thời không hụt hoặc dùng vào lính, hãy tiến lên đổi máu, vì nội tại Bước chân thần tốc chỉ cho cô thêm tốc chạy trong 1 giây để chạy."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/alice/",
+          "quote": "Soi bụi trước khi đẩy đường: Alice thích đứng trong bụi chờ người đi ngang để tung chiêu. Cắm mắt hoặc để trợ thủ bên bạn đi trước kiểm tra, đừng để xạ thủ đi đầu."
         },
         {
           "source_url": "https://aov-builds.com/khac-che/annette/",
@@ -11230,29 +11415,57 @@
             "quote": "ข้อมูลแรงก์ประเทศไทย ณ 19 ตุลาคม 2569"
           }
         ],
-        "matchups.favorable_against": [
+        "matchups.hard_counters": [
           {
-            "source_url": "https://aov-builds.com/khac-che/annette/",
-            "quote": "Baldum"
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Thane"
           },
           {
-            "source_url": "https://aov-builds.com/khac-che/arum/",
-            "quote": "Baldum"
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Toro"
           },
           {
-            "source_url": "https://aov-builds.com/khac-che/grakk/",
-            "quote": "Baldum"
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Gildur"
           },
           {
-            "source_url": "https://aov-builds.com/khac-che/toro/",
-            "quote": "Baldum"
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Alice"
           },
           {
-            "source_url": "https://aov-builds.com/khac-che/zip/",
-            "quote": "Baldum"
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Arum"
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Aleister"
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Violet"
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Slimz"
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Lindis"
           }
         ],
         "matchups.lane_guides": [
+          {
+            "source_url": "https://aov-builds.com/khac-che/alice/",
+            "quote": "Đứng lệch hàng với xạ thủ: Vụ nổ thời không làm choáng mọi kẻ địch trúng chiêu, nên khi bạn và xạ thủ đứng sát nhau, một lần tung chiêu của Alice có thể khóa cả hai. Tách ra một khoảng để cô ta chỉ chọn được một mục tiêu."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/alice/",
+            "quote": "Đổi máu khi chiêu 1 đang hồi: Không có cú choáng, Alice gần như không tạo được áp lực. Ngay khi cô ta tung Vụ nổ thời không hụt hoặc dùng vào lính, hãy tiến lên đổi máu, vì nội tại Bước chân thần tốc chỉ cho cô thêm tốc chạy trong 1 giây để chạy."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/alice/",
+            "quote": "Soi bụi trước khi đẩy đường: Alice thích đứng trong bụi chờ người đi ngang để tung chiêu. Cắm mắt hoặc để trợ thủ bên bạn đi trước kiểm tra, đừng để xạ thủ đi đầu."
+          },
           {
             "source_url": "https://aov-builds.com/khac-che/annette/",
             "quote": "Đừng đứng thẳng hàng: Quả cầu của Gió nồm bay xuyên qua nạn nhân đầu tiên, nếu trúng thêm người thứ hai sẽ gom cả hai lại và choáng 1 giây. Khi đi đường, tránh đứng ngay sau đồng đội hay lính theo hướng Annette đang nhắm."
@@ -11300,6 +11513,28 @@
           {
             "source_url": "https://aov-builds.com/khac-che/toro/",
             "quote": "Dồn vào mục tiêu khác: Toro có lá chắn và chiến ý cho miễn thương, nên đổi máu với hắn ở đường Rồng thường không đáng. Khi hắn đã dùng combo, tập trung đánh xạ thủ địch trong lúc chiêu của hắn đang hồi."
+          }
+        ],
+        "matchups.favorable_against": [
+          {
+            "source_url": "https://aov-builds.com/khac-che/annette/",
+            "quote": "Baldum"
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/arum/",
+            "quote": "Baldum"
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/grakk/",
+            "quote": "Baldum"
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/toro/",
+            "quote": "Baldum"
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/zip/",
+            "quote": "Baldum"
           }
         ],
         "patch_notes": [
@@ -11367,8 +11602,9 @@
         "arcana": "source",
         "lane_tips": "source",
         "regional_stats": "source",
-        "matchups.favorable_against": "source",
+        "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
+        "matchups.favorable_against": "source",
         "patch_notes": "source",
         "pro_tips": "ai"
       },
@@ -14746,10 +14982,14 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dọn rừng từ đường Tà Thần xuống đường Rồng để đạt cấp 4 sớm, ưu tiên gank xạ thủ kém cơ động và ăn mục tiêu lớn ngay khi có khoảng trống.",
+          "tip": "Lưu ý sát thương phép từ chiêu 2 và sát thương cơ bản chiêu 3 đã bị giảm. Hãy chọn hướng kết thúc vòng rừng tại đường có xạ thủ địch kém cơ động để gank cấp 4.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
+            {
+              "source_url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-10-12-2026/",
+              "quote": "Butterfly Lý do chỉnh sửa: “ Sau khi được nâng cấp, Butterfly có khả năng gây sát thương và dọn lính tốt hơn. Lần này chúng tôi sẽ giảm một chút khả năng gây sát thương nhanh từ chuỗi combo của cô ấy “ Chỉnh cụ thể: Chiêu 2: 20 (+4/cấp chiêu) (+0.3 công vật lý) -> 15 (+3/cấp chiêu) (+0.15 công vật lý) sát thương phép . Chiêu 3: Sát thương cơ bản 350 (+175/cấp chiêu) (+1.1"
+            },
             {
               "source_url": "https://aov-builds.com/tuong/butterfly/",
               "quote": "Bắt đầu vào trận đấu, hãy xem xét tướng địch phía nào dễ gank nhất để kết thúc vòng rừng tại hướng đó ví dụ bạn thấy xạ thủ team địch không có chiêu chạy trốn thì hãy bắt đầu vòng rừng ở đường Tà Thần Caesar và kết thúc ở đường Rồng, khi đó Butterfly đã đạt cấp độ 4 và bạn sẽ xuống gank xạ thủ team địch. Giai đoạn này Butterfly cũng đã có lượng dame khá ổn nên nếu có khoảng trống hãy ăn các mục tiêu lớn sớm để giành lợi thế. Cách chơi B"
@@ -20955,7 +21195,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dọn rừng nhanh bằng cách đứng giữa bãi quái dùng chiêu 2 gây sát thương phép diện rộng. Tận dụng Cung Bão Tố để Trừng Trị cướp tốc chạy địch, hỗ trợ cấu rỉa và rút lui an toàn.",
+          "tip": "Đứng giữa bãi quái và dùng chiêu 2 Điệp vũ để gây 2 lần sát thương phép diện rộng, giúp dọn rừng nhanh hơn. Tận dụng nội tại Tinh linh sau mỗi lần tung chiêu để cường hóa đòn đánh thường kế tiếp.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -27757,7 +27997,18 @@
           "kilgroth"
         ],
         "favorable_against": [],
-        "lane_guides": []
+        "lane_guides": [
+          {
+            "enemy_id": "baldum",
+            "difficulty": null,
+            "laning_phase": [
+              "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn.",
+              "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp.",
+              "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
+            ],
+            "early_item_priority": []
+          }
+        ]
       },
       "lane_tips": [
         "Đầu trận: Trong giai đoạn bắt đầu trận đấu bạn hãy di chuyển nhanh ra mid và nấp sẵn ở bụi cỏ chờ đợi.",
@@ -27872,6 +28123,18 @@
         {
           "source_url": "https://aov-builds.com/khac-che/grakk/",
           "quote": "Kil’Groth"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
         }
       ],
       "field_evidence": {
@@ -28006,6 +28269,20 @@
             "source_url": "https://aov-builds.com/khac-che/grakk/",
             "quote": "Kil’Groth"
           }
+        ],
+        "matchups.lane_guides": [
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
+          }
         ]
       },
       "rank": 25,
@@ -28056,6 +28333,7 @@
         "lane_tips": "source",
         "regional_stats": "source",
         "matchups.hard_counters": "source",
+        "matchups.lane_guides": "source",
         "pro_tips": "ai"
       },
       "esports_stats": {
@@ -56918,9 +57196,21 @@
       "matchups": {
         "hard_counters": [],
         "favorable_against": [
+          "baldum",
           "zip"
         ],
-        "lane_guides": []
+        "lane_guides": [
+          {
+            "enemy_id": "baldum",
+            "difficulty": null,
+            "laning_phase": [
+              "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn.",
+              "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp.",
+              "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
+            ],
+            "early_item_priority": []
+          }
+        ]
       },
       "lane_tips": [
         "Đầu trận: Bước vào trận đấu nếu bạn đi hỗ trợ thì hãy di chuyển sớm ra đường giữa núp bụi để chờ tướng địch chạy ra thì luồn đằng sau dùng chiêu 1 Xung phong đẩy hắn về cho đồng đội dồn sát thương.",
@@ -57003,6 +57293,22 @@
         {
           "source_url": "https://rovguide.com/th/heroes/thane",
           "quote": "ข้อมูลแรงก์ประเทศไทย ณ 19 ตุลาคม 2569"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Thane"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
         },
         {
           "source_url": "https://aov-builds.com/khac-che/zip/",
@@ -57110,8 +57416,26 @@
         ],
         "matchups.favorable_against": [
           {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Thane"
+          },
+          {
             "source_url": "https://aov-builds.com/khac-che/zip/",
             "quote": "Thane"
+          }
+        ],
+        "matchups.lane_guides": [
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
           }
         ]
       },
@@ -57163,6 +57487,7 @@
         "lane_tips": "source",
         "regional_stats": "source",
         "matchups.favorable_against": "source",
+        "matchups.lane_guides": "source",
         "pro_tips": "ai"
       },
       "esports_stats": {
@@ -57890,7 +58215,8 @@
           "florentino"
         ],
         "favorable_against": [
-          "alice"
+          "alice",
+          "baldum"
         ],
         "lane_guides": [
           {
@@ -57910,6 +58236,16 @@
               "Đừng đứng thẳng hàng: Quả cầu của Gió nồm bay xuyên qua nạn nhân đầu tiên, nếu trúng thêm người thứ hai sẽ gom cả hai lại và choáng 1 giây. Khi đi đường, tránh đứng ngay sau đồng đội hay lính theo hướng Annette đang nhắm.",
               "Thoát khỏi tâm gió lốc: Gió xoáy gây sát thương mỗi 0.25 giây, đợt sau mạnh hơn đợt trước, và ai đứng ở tâm còn chịu thêm 2% máu tối đa kèm làm chậm. Bước ra khỏi vùng ngay khi cơn lốc xuất hiện thay vì cố đánh trả.",
               "Đừng mở màn bằng choáng: Bị choáng, Annette lập tức được hoàn lại hồi chiêu Gió nồm, nhận lá chắn và tăng giáp cùng giáp phép trong 2 giây. Hãy dồn sát thương trước, giữ choáng cho lúc nội tại này đang trong 45 giây hồi chiêu."
+            ],
+            "early_item_priority": []
+          },
+          {
+            "enemy_id": "baldum",
+            "difficulty": null,
+            "laning_phase": [
+              "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn.",
+              "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp.",
+              "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
             ],
             "early_item_priority": []
           }
@@ -58048,6 +58384,22 @@
         {
           "source_url": "https://aov-builds.com/khac-che/annette/",
           "quote": "Đừng mở màn bằng choáng: Bị choáng, Annette lập tức được hoàn lại hồi chiêu Gió nồm, nhận lá chắn và tăng giáp cùng giáp phép trong 2 giây. Hãy dồn sát thương trước, giữ choáng cho lúc nội tại này đang trong 45 giây hồi chiêu."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Toro"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
         }
       ],
       "field_evidence": {
@@ -58175,6 +58527,10 @@
           {
             "source_url": "https://aov-builds.com/khac-che/alice/",
             "quote": "Toro"
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Toro"
           }
         ],
         "matchups.lane_guides": [
@@ -58201,6 +58557,18 @@
           {
             "source_url": "https://aov-builds.com/khac-che/annette/",
             "quote": "Đừng mở màn bằng choáng: Bị choáng, Annette lập tức được hoàn lại hồi chiêu Gió nồm, nhận lá chắn và tăng giáp cùng giáp phép trong 2 giây. Hãy dồn sát thương trước, giữ choáng cho lúc nội tại này đang trong 45 giây hồi chiêu."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
           }
         ]
       },
@@ -68091,6 +68459,16 @@
               "Giữ khống chế cho chiêu cuối: Arum không có miễn khống chế, và Thú khốn là cú lướt duy nhất để cô bám mục tiêu. Nếu bạn có choáng hoặc đẩy lùi, giữ nó cho khoảnh khắc cô tiến vào thay vì dùng để dọn lính."
             ],
             "early_item_priority": []
+          },
+          {
+            "enemy_id": "baldum",
+            "difficulty": null,
+            "laning_phase": [
+              "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn.",
+              "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp.",
+              "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
+            ],
+            "early_item_priority": []
           }
         ]
       },
@@ -68223,6 +68601,18 @@
         {
           "source_url": "https://aov-builds.com/khac-che/arum/",
           "quote": "Giữ khống chế cho chiêu cuối: Arum không có miễn khống chế, và Thú khốn là cú lướt duy nhất để cô bám mục tiêu. Nếu bạn có choáng hoặc đẩy lùi, giữ nó cho khoảnh khắc cô tiến vào thay vì dùng để dọn lính."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/baldum/",
+          "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
         }
       ],
       "field_evidence": {
@@ -68378,6 +68768,18 @@
           {
             "source_url": "https://aov-builds.com/khac-che/arum/",
             "quote": "Giữ khống chế cho chiêu cuối: Arum không có miễn khống chế, và Thú khốn là cú lướt duy nhất để cô bám mục tiêu. Nếu bạn có choáng hoặc đẩy lùi, giữ nó cho khoảnh khắc cô tiến vào thay vì dùng để dọn lính."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Né cú lao Vật tổ vỗ tất: Vật tổ vỗ tất là cách duy nhất để Baldum áp sát. Đứng lệch sau lính hoặc giữ khoảng cách đủ xa; chiêu này giờ đánh trúng được qua tường nên đừng nghĩ đứng sau tường là an toàn."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đổi đòn bằng sát thương phép: Địa chấn chỉ giảm sát thương vật lý từ những kẻ trúng chiêu. Nếu bạn gây sát thương vật lý, hãy lùi ra khỏi vùng dậm đất rồi mới đánh tiếp."
+          },
+          {
+            "source_url": "https://aov-builds.com/khac-che/baldum/",
+            "quote": "Đánh khi chiêu 1 đang hồi: không có Vật tổ vỗ tất , Baldum gần như không thể đuổi theo. Đó là lúc cấu rỉa an toàn nhất."
           }
         ]
       },
@@ -69265,5 +69667,5 @@
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-16T20:36:49+00:00"
+  "updated_at": "2026-12-17T03:56:03+00:00"
 }
