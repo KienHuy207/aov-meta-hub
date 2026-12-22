@@ -20,21 +20,17 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Lai Bâng",
-      "url": "https://www.youtube.com/watch?v=QLLfEzOOHlg",
-      "title": "VÔ TÌNH GHÉP CÙNG CÁC BẠN HỌC SINH CẤP 2 TRONG KÊNH THẾ GIỚI",
-      "published_at": "2026-12-21T12:18:09+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@laibang2001",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "ADC",
-      "url": "https://www.youtube.com/watch?v=Aj-VllrgAGA",
-      "title": "🔴ADC REACTION: BME vs BRU | TOP6 | AIC 2026 | CỔ VŨ ĐỘI TUYỂN AOG",
-      "published_at": "2026-12-20T14:24:16+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@adcgaming99",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
@@ -48,21 +44,17 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=GEBcPzb1V_Q",
-      "title": "สโมสรดาวรุ่งที่มาแรงสุด? เหล่านักแข่งเคาะตัวเต็งรางวัล “สโมสรดาวรุ่ง” Valor Awards X! #RoV #Shorts",
-      "published_at": "2026-12-21T14:01:00+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@garenarovthai",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TH",
       "kind": "youtube",
       "name": "Erez",
-      "url": "https://www.youtube.com/watch?v=odD2trFUZpc",
-      "title": "rov ข้ากลับมาจากนรก",
-      "published_at": "2026-12-15T10:16:51+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@erez6368",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TH",
@@ -75,21 +67,17 @@
       "region": "TW",
       "kind": "youtube",
       "name": "Garena 傳說對決",
-      "url": "https://www.youtube.com/watch?v=7gO09EiM4hk",
-      "title": "AIC 2026 八強賽D4－2026/12/20《Garena 傳說對決》",
-      "published_at": "2026-12-20T15:43:48+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@garenaaovtw",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
       "kind": "youtube",
       "name": "Neil",
-      "url": "https://www.youtube.com/watch?v=LOgRCyrNdHc",
-      "title": "「Neil」｜好久不見來開一下聊天台~｜ROV.AOV 傳說對決 Liên Quân",
-      "published_at": "2025-08-04T13:04:02+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@neil5065",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
@@ -4113,7 +4101,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng đòn đánh thường thứ 4 để kích hoạt nội tại Sắc Lẻm giúp hồi máu, hỗ trợ trụ đường hiệu quả khi đối đầu với các tướng mạnh ở giai đoạn đầu.",
+          "tip": "Tận dụng đòn đánh thường thứ 4 để kích hoạt nội tại Sắc Lẻm giúp hồi máu, hỗ trợ trụ đường hiệu quả khi đối đầu với các tướng mạnh ở giai đoạn đầu game.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -4656,7 +4644,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng chiêu 2 Ma trận thống khổ để dọn lính nhanh, nếu bị ép đường hãy dùng chiêu 1 Vách ngăn hắc ám chặn lính để bảo vệ trụ.",
+          "tip": "Sử dụng chiêu 2 Ma Trận Thống Khổ để dọn lính nhanh, nếu bị ép đường hãy dùng chiêu 1 Vách Ngăn Hắc Ám chặn lính từ xa để bảo vệ trụ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -5209,7 +5197,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đầu trận nên ưu tiên kiểm soát đường giữa hoặc bảo vệ xạ thủ, tránh đi lẻ do lượng máu thấp dễ bị bắt lẻ.",
+          "tip": "Tránh đi lẻ ở đầu trận do lượng máu thấp; tập trung kiểm soát tầm nhìn rừng đối phương sau khi dọn lính để bảo vệ chủ lực an toàn.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -5839,7 +5827,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng chiêu 1 Kiếm lưu ngân khi đã tích đủ dấu ấn cường hóa để tối ưu hóa sát thương diện rộng và khả năng hồi phục trong giao tranh.",
+          "tip": "Sử dụng chiêu 1 Kiếm Lưu Ngân khi đã tích đủ dấu ấn cường hóa để tối ưu hóa sát thương diện rộng và khả năng hồi phục trong các pha trao đổi chiêu thức.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -6680,7 +6668,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng chiêu 1 Tàng đao kích để cấu rỉa và hồi máu từ xa, tránh đẩy lính quá cao ở giai đoạn đầu do thiếu cơ động.",
+          "tip": "Sử dụng chiêu 1 Tàng Đao Kích để cấu rỉa và hồi máu từ xa; tận dụng khả năng hồi phục của chiêu 2 khi rời giao tranh để duy trì sự hiện diện tại đường.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -7230,7 +7218,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng khả năng vượt địa hình của chiêu 2 Gió nồm để thực hiện các pha gank bất ngờ hoặc thoát thân khi bị áp sát.",
+          "tip": "Tận dụng khả năng vượt địa hình của chiêu 2 Gió Nồm để thực hiện các pha gank bất ngờ hoặc thoát thân khi bị áp sát.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -7701,7 +7689,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tích 2 điểm nội tại bằng chiêu 1 trước khi bùa hiện ra để đạt 2 lần chí mạng liên tiếp, giúp tối đa hóa tốc độ dọn rừng khởi đầu.",
+          "tip": "Tích 2 điểm nội tại bằng cách đánh thường và dùng chiêu 1 vào không trung trước khi ăn bùa xanh để tối đa hóa sát thương chí mạng và tốc độ farm rừng.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -8170,7 +8158,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chờ xạ thủ đối phương bước lên ăn lính mới tung chiêu 1 Hồn trảm để dễ dàng kích hoạt lần 2 gây hất văng.",
+          "tip": "Đợi xạ thủ đối phương bước lên ăn lính mới tung chiêu 1 Hồn Trảm để dễ dàng kích hoạt lần 2 gây hất văng, tạo tiền đề cho đồng đội dồn sát thương.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -8546,7 +8534,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Nâng chiêu 2 Thần vật hộ thân đầu tiên để dọn lính nhanh và cấu rỉa đối phương, tận dụng nội tại Uy dũng để chủ động trao đổi chiêu thức sớm.",
+          "tip": "Nâng chiêu 2 Thần Vật Hộ Thân đầu tiên để dọn lính nhanh và cấu rỉa đối phương, tận dụng nội tại Uy Dũng để chủ động trao đổi chiêu thức lấy lợi thế.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -9083,7 +9071,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tích đủ 3 linh thú từ chiêu 1 trước khi tung chiêu 2 Thú sổng để gây sát thương lớn nhất và kèm hiệu ứng khống chế khó chịu.",
+          "tip": "Tích đủ 3 linh thú từ chiêu 1 trước khi tung chiêu 2 Thú Sổng để gây sát thương lớn nhất và kèm theo các hiệu ứng khống chế khó chịu lên kẻ địch.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -9489,7 +9477,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Khi dọn rừng, hãy kéo bùa xanh và quái nhỏ lại gần nhau để chiêu 1 Bạt Kiếm có thể tấn công đồng thời cả hai mục tiêu.",
+          "tip": "Khi farm rừng, hãy kéo bùa xanh và quái nhỏ lại gần nhau để chiêu 1 Bạt Kiếm có thể tấn công đồng thời cả hai, giúp tăng tốc độ hoàn thành vòng rừng.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -9877,7 +9865,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chủ động trao đổi chiêu thức để tận dụng nội tại Biển sâu chúc phúc, chuyển hóa sát thương gây ra thành máu hồi phục từ thanh máu ảo.",
+          "tip": "Chủ động trao đổi chiêu thức để tận dụng nội tại Biển Sâu Chúc Phúc, chuyển hóa máu đã mất thành máu ảo và hồi lại thông qua việc gây sát thương.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -10247,7 +10235,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Ưu tiên nhập vào các tướng đi rừng hoặc đường giữa có khả năng áp sát mạnh để hỗ trợ dọn lính và cấu rỉa bằng chiêu 1.",
+          "tip": "Sử dụng chiêu 2 nhập vào đồng đội có khả năng càn lướt mạnh ở đầu trận để hỗ trợ dọn lính và check bụi bằng chiêu 1, tạo thế lăn cầu tuyết sớm.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -10668,7 +10656,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Giữ vị trí an toàn và sử dụng kỹ năng từ xa để dọn lính, tránh dâng cao do lượng máu giấy dễ bị sát thủ đối phương khai thác.",
+          "tip": "Giữ vị trí an toàn và sử dụng kỹ năng từ xa để dọn lính do lượng máu giấy, tránh đẩy cao ở đầu trận để không bị rừng đối phương gank sớm.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -11113,7 +11101,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng khả năng dùng chiêu 1 xuyên tường để tạo đột biến và tăng sát thương chiêu 2 dựa trên chỉ số giáp vật lý để tối ưu hóa sức mạnh.",
+          "tip": "Tận dụng khả năng dùng chiêu 1 xuyên tường để tạo đột biến và tăng sát thương chiêu 2 dựa trên chỉ số giáp vật lý để tối ưu hóa sức mạnh sau bản cập nhật.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -11743,7 +11731,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng chiêu cuối Sa mạc thần thú để chở đồng đội di chuyển tốc độ cao, tạo đột biến trong các pha gank hoặc giao tranh tổng.",
+          "tip": "Tận dụng chiêu cuối Sa Mạc Thần Thú để chở đồng đội đi gank với tốc độ cao, tạo ra các tình huống lấy thịt đè người ở giai đoạn giữa trận.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -69456,8 +69444,8 @@
       "published_at": "2026-12-17T09:38:33+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tận dụng thay đổi cơ chế chiêu 1 có thể đi xuyên tường để thực hiện các pha hất ngược đối phương từ góc khuất địa hình.",
-      "counter": "Sử dụng Thane với chiêu cuối Excalibur gây sát thương chuẩn để bỏ qua lượng giáp lớn của Baldum.",
+      "idea": "Tận dụng việc chiêu 1 có thể xuyên tường sau bản cập nhật 10/12 để thực hiện các pha hất ngược kẻ địch bất ngờ từ trong bụi hoặc qua địa hình hẹp.",
+      "counter": "Sử dụng Thane với chiêu cuối Excalibur gây sát thương chuẩn để bỏ qua lượng giáp dày của Baldum và nhận miễn khống khi tung chiêu.",
       "citations": [
         {
           "source_url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-10-12-2026/",
@@ -69651,5 +69639,5 @@
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-21T23:55:40+00:00"
+  "updated_at": "2026-12-22T04:53:53+00:00"
 }
