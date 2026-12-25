@@ -10,31 +10,25 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Đấu Trường Danh Vọng",
-      "url": "https://www.youtube.com/watch?v=v1BlF9zZbG8",
-      "title": "MIC CHECK #4: FPL vs FS: ĐƯỢC ĐI THÁI RỒI!!!! | AIC 2026",
-      "published_at": "2026-12-24T13:00:21+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/channel/UCpnQwjzvDm1MOMtZV2zkVpA",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "Lai Bâng",
-      "url": "https://www.youtube.com/watch?v=oARTzhOPNas",
-      "title": "BÂNG GIA NHẬP HỘI CHỊ EM CẤP 2 PHÁ ĐẢO KÊNH THẾ GIỚI",
-      "published_at": "2026-12-23T10:49:30+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@laibang2001",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "ADC",
-      "url": "https://www.youtube.com/watch?v=Aj-VllrgAGA",
-      "title": "🔴ADC REACTION: BME vs BRU | TOP6 | AIC 2026 | CỔ VŨ ĐỘI TUYỂN AOG",
-      "published_at": "2026-12-20T14:24:16+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@adcgaming99",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
@@ -48,21 +42,17 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=gMOBJXm0kS4",
-      "title": "อยากได้เสื้อ AIC สวย ๆ ไม่ต้องแย่งกัน!😲แค่ซื้อบัตรงานออฟไลน์ 990.- กดบัตรได้เลยตอนนี้!🤩#RoV #Shorts",
-      "published_at": "2026-12-24T15:00:29+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@garenarovthai",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TH",
       "kind": "youtube",
       "name": "Erez",
-      "url": "https://www.youtube.com/watch?v=odD2trFUZpc",
-      "title": "rov ข้ากลับมาจากนรก",
-      "published_at": "2026-12-15T10:16:51+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@erez6368",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TH",
@@ -75,31 +65,25 @@
       "region": "TW",
       "kind": "youtube",
       "name": "Garena 傳說對決",
-      "url": "https://www.youtube.com/watch?v=j4lqml6jx0E",
-      "title": "🌪️ AIC 2026｜單殺我單殺，今天 ANK WEIT 不只有吃便當，還把對手吃下來！​#AIC2026 #EPICliveson #傳說對決 #GCS起風了 #INFO #POV",
-      "published_at": "2026-12-24T12:30:22+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@garenaaovtw",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
       "kind": "youtube",
       "name": "Neil",
-      "url": "https://www.youtube.com/watch?v=LOgRCyrNdHc",
-      "title": "「Neil」｜好久不見來開一下聊天台~｜ROV.AOV 傳說對決 Liên Quân",
-      "published_at": "2025-08-04T13:04:02+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@neil5065",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
       "kind": "youtube",
       "name": "Hanzo",
-      "url": "https://www.youtube.com/watch?v=dt_05KTZM_A",
-      "title": "8/27 剛團練完 聽說新版達爾西超強",
-      "published_at": "2026-08-27T16:40:09+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/channel/UCC8qQ29h6CZ_XaKzSw6STVA",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
@@ -12297,7 +12281,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Bắt đầu từ bùa xanh để hồi năng lượng. Kéo bọ cánh cứng lại gần để dùng chiêu 2 tấn công cả hai cùng lúc. Tái kích hoạt chiêu 1 hoặc dùng chiêu 2 nhảy vượt địa hình qua bãi quái để tối ưu tốc độ dọn rừng.",
+          "tip": "Bắt đầu từ bùa xanh để hồi năng lượng. Kéo bọ cánh cứng lại gần để dùng chiêu 2 tấn công cả hai mục tiêu cùng lúc. Tái kích hoạt chiêu 1 hoặc dùng chiêu 2 nhảy vượt địa hình qua bãi quái để tối ưu tốc độ dọn rừng.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -12900,7 +12884,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng sức mạnh đầu và giữa game để đánh chủ động, ép đường liên tục. Khi có lợi thế, hãy tạo khoảng trống để đảo đường hỗ trợ đồng đội thay vì chỉ tập trung ở đường Tà thần.",
+          "tip": "Tận dụng sức mạnh hồi phục và sát thương lớn đầu game để ép đường Tà Thần. Đánh chủ động tạo áp lực liên tục nhằm hạ gục đối thủ hoặc tạo khoảng trống đảo đường hỗ trợ đồng đội.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -13557,7 +13541,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm lính và quái ở đầu trận vì cần 3-4 món đồ mới mạnh. Dùng mọi chiêu thức để kích hoạt đòn đánh cường hóa giúp dọn lính nhanh hơn và lướt qua bãi quái để tăng tính cơ động.",
+          "tip": "Tập trung farm lính và quái giai đoạn đầu, tránh giao tranh vì cần 3-4 món đồ để mạnh. Dùng mọi chiêu thức để kích hoạt đòn đánh thường cường hóa giúp dọn lính nhanh và lướt qua các bãi quái để tăng tiến vàng.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -20160,7 +20144,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung kiểm soát nhịp độ và làm kinh tế đầu game thay vì đánh hổ báo. Giữ vị trí an toàn sau lính để buff máu, bảo kê xạ thủ và có thể buff sẵn chiêu 1 Trao Lương Duyên cho đồng đội trước khi giao tranh.",
+          "tip": "Tập trung kiểm soát nhịp độ và làm kinh tế thay vì đánh hổ báo đầu game. Luôn giữ vị trí an toàn sau lính để buff máu, bảo kê xạ thủ và có thể buff sẵn chiêu 1 Trao Lương Duyên cho đồng đội.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -20588,7 +20572,7 @@
           }
         },
         {
-          "tip": "Sử dụng chiêu 1 Quang minh thần bộ để gồng miễn khống rồi lướt vào, sau đó dùng chiêu 2 Thánh quang thần trảm để hồi máu và kích hoạt đòn đánh cường hóa tầm xa, xuyên thấu từ nội tại Thần khí Quang minh.",
+          "tip": "Gồng chiêu 1 để lấy miễn khống khi lướt vào, sau đó dùng chiêu 2 Thánh quang thần trảm một nhát rồi thả tay ngay để hồi máu và kích hoạt đòn đánh cường hóa tầm xa, xuyên thấu từ nội tại.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -21195,7 +21179,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Khi đi rừng, ưu tiên lên Cung Bão Tố để Trừng Trị có thể cướp 30% tốc chạy địch. Đứng giữa bãi quái dùng chiêu 2 Điệp vũ gây 2 lần sát thương phép diện rộng giúp dọn rừng nhanh hơn.",
+          "tip": "Khi đi rừng, đứng giữa bãi quái dùng chiêu 2 Điệp vũ để gây 2 lần sát thương phép diện rộng giúp dọn rừng nhanh. Tận dụng Cung Bão Tố để cướp 30% tốc chạy của địch khi dùng Trừng Trị.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -69250,8 +69234,8 @@
       "published_at": "2026-12-23T22:24:25+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Khởi đầu vòng rừng tại bùa xanh để lấy hồi năng lượng, sau đó dùng chiêu 2 nhảy qua địa hình bãi quái để tối ưu thời gian dọn rừng.",
-      "counter": "Sử dụng Triệu Vân để giải khống chế từ chiêu cuối của Billow hoặc dùng Rourke, Enzo để đối đầu trực diện trong rừng.",
+      "idea": "Tận dụng khả năng lặn của Độn thủy tiềm hành và nhảy vượt địa hình của Cuồng bạo truy kích để dọn rừng nhanh, đạt cấp 4 sớm nhằm gank bất ngờ.",
+      "counter": "Sử dụng Triệu Vân để giải khống chế từ Nộ hải sa ngư hoặc Rourke để đối đầu trực diện nhờ lượng sát thương lớn.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/billow/",
@@ -69270,8 +69254,8 @@
       "published_at": "2026-12-23T23:03:44+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Chơi chủ động ép đường Tà thần ngay từ đầu trận nhờ khả năng hồi phục và sát thương lớn để tạo khoảng trống đảo đường hỗ trợ lane khác.",
-      "counter": "Sử dụng Florentino với khả năng miễn khống từ chiêu cuối để vô hiệu hóa combo hất tung và làm choáng của Biron.",
+      "idea": "Chơi áp đảo ở đường Tà Thần ngay từ đầu trận nhờ khả năng hồi phục mạnh mẽ, sau đó đảo đường hỗ trợ các lane khác khi đã tạo được khoảng trống.",
+      "counter": "Chọn Florentino để tận dụng miễn khống chế từ chiêu cuối, né tránh combo hất tung và làm choáng của Biron.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/biron/",
@@ -69290,8 +69274,8 @@
       "published_at": "2026-12-24T00:45:20+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tập trung farm tối đa ở giai đoạn đầu, sử dụng chiêu thức để kích hoạt nội tại đánh thường cường hóa giúp dọn lính và quái nhanh hơn.",
-      "counter": "Dùng Qi để hất tung và đẩy lui Bolt Baron vào địa hình, tận dụng sơ hở khi hắn không trong trạng thái miễn khống của chiêu cuối.",
+      "idea": "Tập trung farm tối đa để đạt ngưỡng sức mạnh 4 trang bị, sử dụng chiêu thức chủ yếu để kích hoạt nội tại đánh thường cường hóa dọn lính.",
+      "counter": "Dùng Qi để hất tung và đẩy lui Bolt Baron vào địa hình, tận dụng khoảng thời gian hắn không được miễn khống chế.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/bolt-baron/",
@@ -69310,8 +69294,8 @@
       "published_at": "2026-12-23T22:24:25+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tận dụng khả năng làm kinh tế và bảo kê từ tuyến sau để nuôi xạ thủ lớn mạnh sớm.",
-      "counter": "Sử dụng các tướng có khả năng áp sát nhanh hoặc khống chế cứng để bắt Dyadia khi cô đang đứng sau buff máu.",
+      "idea": "Tận dụng khả năng làm kinh tế và bảo kê từ tuyến sau để nuôi xạ thủ lớn mạnh, ưu tiên giữ vị trí an toàn thay vì dâng cao.",
+      "counter": "Sử dụng các tướng sát thủ có khả năng băng cắt mạnh để ép Dyadia phải rời xa xạ thủ hoặc dứt điểm nhanh khi cô đang buff.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/dyadia/",
@@ -69326,8 +69310,8 @@
       "published_at": "2026-12-23T22:24:25+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tận dụng khả năng miễn khống khi gồng chiêu 1 để mở giao tranh bất ngờ và xả đòn đánh nội tại xuyên thấu.",
-      "counter": "Sử dụng Marja để né chiêu bằng Ác hồn hoặc các tướng khống chế áp chế như Arum, Aleister khi Edras ở dạng Ma.",
+      "idea": "Sử dụng combo chiêu 1 gồng miễn khống lướt vào kết hợp chiêu 2 và đòn đánh nội tại để cấu rỉa xuyên thấu từ xa.",
+      "counter": "Dùng Marja với chiêu Xiềng xích hắc ám để nối dây và đáp trả sát thương vật lý từ các đạo kiếm khí của Edras.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/edras/",
@@ -69346,8 +69330,8 @@
       "published_at": "2026-12-23T23:22:33+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Sử dụng chiêu 2 Điệp vũ giữa bãi quái để tối ưu hóa sát thương phép diện rộng và dọn rừng thần tốc.",
-      "counter": "Chọn Ngộ Không để tàng hình áp sát bất ngờ, khiến Eland'orr không kịp phản ứng lướt đi bằng đèn tinh linh.",
+      "idea": "Tối ưu hóa tốc độ rừng bằng cách đứng giữa bãi quái dùng chiêu 2 và tận dụng nội tại Tinh linh để dồn sát thương sau mỗi lần tung chiêu.",
+      "counter": "Chọn Ngộ Không để tàng hình áp sát, lấy đi khả năng phản ứng và lướt đi bằng đèn tinh linh của Eland’orr.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/elandorr/",
@@ -69381,5 +69365,5 @@
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-24T22:21:33+00:00"
+  "updated_at": "2026-12-25T03:53:45+00:00"
 }
