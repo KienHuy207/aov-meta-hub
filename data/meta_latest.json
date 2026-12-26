@@ -10,31 +10,25 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Đấu Trường Danh Vọng",
-      "url": "https://www.youtube.com/watch?v=ODGoVg61Eqc",
-      "title": "Mặc dù đã vào chung kết AIC 2 lần, nhưng đây mới là lần đầu anh Han được đặt chân đến sân khấu lớn",
-      "published_at": "2026-12-25T13:30:06+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/channel/UCpnQwjzvDm1MOMtZV2zkVpA",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "Lai Bâng",
-      "url": "https://www.youtube.com/watch?v=5YsOMzCUu7k",
-      "title": "🔴 LAI BÂNG COSTREAM: FPL vs FS | QUARTER FINAL | AIC 2026 | CỔ VŨ ĐỘI TUYỂN AOG",
-      "published_at": "2026-12-25T12:01:09+00:00",
-      "status": "metadata_only",
-      "error": "YtDlpFailed"
+      "url": "https://www.youtube.com/@laibang2001",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "ADC",
-      "url": "https://www.youtube.com/watch?v=Aj-VllrgAGA",
-      "title": "🔴ADC REACTION: BME vs BRU | TOP6 | AIC 2026 | CỔ VŨ ĐỘI TUYỂN AOG",
-      "published_at": "2026-12-20T14:24:16+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@adcgaming99",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
@@ -48,21 +42,17 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=6-tnJqxGdTY",
-      "title": "คู่หูคู่โหด!! ⚡NuNu และ ⚡Deawwy 2 FMVP แห่งปราสาทสายฟ้า จ่ายสกิลสุดสวยกวาด BME หมดตี้! #RoV #Shorts",
-      "published_at": "2026-12-25T17:01:38+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@garenarovthai",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TH",
       "kind": "youtube",
       "name": "Erez",
-      "url": "https://www.youtube.com/watch?v=odD2trFUZpc",
-      "title": "rov ข้ากลับมาจากนรก",
-      "published_at": "2026-12-15T10:16:51+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@erez6368",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TH",
@@ -75,31 +65,25 @@
       "region": "TW",
       "kind": "youtube",
       "name": "Garena 傳說對決",
-      "url": "https://www.youtube.com/watch?v=F5OibgVOjPc",
-      "title": "【四強預告片】🌪️AIC 2026 ｜風暴代號 ANK 已經登陸曼谷，GCS 起風了！《Garena 傳說對決》",
-      "published_at": "2026-12-25T12:00:34+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@garenaaovtw",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
       "kind": "youtube",
       "name": "Neil",
-      "url": "https://www.youtube.com/watch?v=LOgRCyrNdHc",
-      "title": "「Neil」｜好久不見來開一下聊天台~｜ROV.AOV 傳說對決 Liên Quân",
-      "published_at": "2025-08-04T13:04:02+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@neil5065",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
       "kind": "youtube",
       "name": "Hanzo",
-      "url": "https://www.youtube.com/watch?v=dt_05KTZM_A",
-      "title": "8/27 剛團練完 聽說新版達爾西超強",
-      "published_at": "2026-08-27T16:40:09+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/channel/UCC8qQ29h6CZ_XaKzSw6STVA",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
@@ -12297,7 +12281,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Bắt đầu từ bùa xanh để hồi năng lượng. Kéo bọ cánh cứng lại gần để dùng chiêu 2 tấn công cả hai mục tiêu cùng lúc. Tái kích hoạt chiêu 1 hoặc dùng chiêu 2 nhảy vượt địa hình qua bãi quái để dọn rừng nhanh nhất.",
+          "tip": "Bắt đầu từ bùa xanh để hồi năng lượng. Kéo bọ cánh cứng lại gần để dùng chiêu 2 tấn công cả hai mục tiêu cùng lúc. Tận dụng chiêu 1 và 2 để vượt địa hình giúp dọn rừng nhanh nhất.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -12900,7 +12884,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng sức mạnh đầu và giữa game để đánh chủ động, tạo sức ép liên tục lên đối phương ở đường Tà thần. Việc này giúp hạ gục địch hoặc tạo khoảng trống để đảo đường hỗ trợ các lane khác hiệu quả.",
+          "tip": "Tận dụng sức mạnh đầu và giữa game để đánh chủ động, ép đường liên tục. Tạo khoảng trống để đảo đường hỗ trợ đồng đội sau khi đã gây áp lực lên đối thủ cùng lane.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -13557,7 +13541,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm lính và quái ở đầu trận, tránh giao tranh vì cần 3-4 món đồ mới mạnh. Sử dụng mọi chiêu thức để kích hoạt đòn đánh thường cường hóa giúp dọn lính nhanh và lướt qua các bãi quái để tăng cơ động.",
+          "tip": "Tập trung farm lính và quái ở đầu trận vì tướng này cần 3-4 món đồ mới mạnh. Dùng chiêu thức để kích hoạt đòn đánh cường hóa giúp dọn lính nhanh và tăng độ cơ động.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -14245,7 +14229,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Liên tục dùng chiêu 1 để dọn lính nhanh rồi đảo đường hỗ trợ. Do máu giấy, hãy đi cùng rừng để gank hoặc xâm lăng thay vì di chuyển đơn độc.",
+          "tip": "Dùng chiêu 1 liên tục để dọn lính nhanh rồi đảo đường. Do máu giấy, hãy đi cùng rừng để gank hoặc xâm lăng thay vì di chuyển đơn độc.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -14588,7 +14572,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Lên Cung Bão Tố đầu tiên để Trừng Trị có thể cướp tốc chạy địch. Đứng xa đánh thường tích nội tại tối đa 5 lần và ném chiêu 1 trước khi áp sát đánh gần để tối ưu tốc độ dọn rừng.",
+          "tip": "Lên Cung Bão Tố đầu tiên để Trừng Trị có thể làm chậm kẻ địch. Tích nội tại bằng đòn đánh xa và chiêu 1 trước khi áp sát đánh gần để tối ưu tốc độ dọn rừng.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -14986,7 +14970,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Xác định đường dễ gank nhất để kết thúc vòng rừng tại đó khi đạt cấp 4. Nếu xạ thủ địch thiếu chiêu chạy trốn, hãy bắt đầu từ bùa đường Caesar và kết thúc ở đường Rồng để tấn công bất ngờ.",
+          "tip": "Xác định đường dễ gank nhất để kết thúc vòng rừng tại đó khi đạt cấp 4. Ăn mục tiêu lớn sớm khi có khoảng trống để tận dụng lượng sát thương ổn định đầu game.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -15553,7 +15537,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đánh chủ động đầu game bằng cách chuyển sang Đại Bác Mưa liên thanh khi đầy nội năng để cấu rỉa. Nếu đối phương thấp máu, hãy dồn sát thương bất ngờ để kết liễu.",
+          "tip": "Đánh chủ động đầu game bằng cách cấu rỉa với Đại Bác Mưa liên thanh khi đầy nội năng. Dồn sát thương bất ngờ nếu thấy đối phương thấp máu nhưng không rút lui.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -16147,7 +16131,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Giai đoạn đầu nên farm an toàn và giữ vị trí thấp. Dùng chiêu 2 đặt bẫy ở bụi cỏ ven sông để kiểm soát tầm nhìn, tránh bị gank sớm trước khi đạt cấp 4.",
+          "tip": "Tập trung farm và giữ vị trí thấp ở đầu trận. Đặt mìn chiêu 2 vào bụi cỏ ven sông để kiểm soát tầm nhìn, tránh bị gank trước khi đạt cấp độ 4.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -16584,7 +16568,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Cấu rỉa liên tục bằng chiêu 1 rồi áp sát bằng chiêu 2 khi gặp đối thủ máu giấy. Với các kèo hồi phục mạnh như Florentino, hãy đánh an toàn và dùng chiêu 2 để hồi máu trụ đường.",
+          "tip": "Cấu rỉa bằng chiêu 1 rồi áp sát bằng chiêu 2 với mục tiêu máu giấy. Nếu gặp kèo hồi phục mạnh, hãy đánh an toàn và dùng chiêu 2 để hồi máu trụ đường.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -17130,7 +17114,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chơi chủ động từ đầu trận, đứng cao che chắn cho xạ thủ và dùng chiêu 1 quấy rối. Trong giao tranh, hãy bám sát tướng máu giấy địch và dùng chiêu 2 liên tục để hạn chế khả năng tấn công của chúng.",
+          "tip": "Chơi chủ động, đứng cao che chắn cho xạ thủ và dùng chiêu 1 quấy rối. Trong giao tranh, bám sát tướng máu giấy đối phương và dùng chiêu 2 liên tục để gây áp lực.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -17525,7 +17509,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng độ chống chịu đầu game để trao đổi chiêu thức và tạo khoảng trống cho xạ thủ. Khi rảnh tay, hãy cùng đồng đội xâm lăng rừng hoặc ăn Rồng sớm để lấy lợi thế.",
+          "tip": "Trao đổi chiêu thức chủ động và giữ vị trí cao cho xạ thủ farm. Tận dụng sự trâu bò đầu game để cùng đồng đội xâm lăng rừng hoặc ăn rồng sớm.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -17853,7 +17837,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chơi an toàn đầu trận, dùng chiêu 2 dọn lính từ xa. Tích nội tại để cường hóa chiêu 1 giúp hồi máu trụ đường và dùng nó để giảm sát thương, tăng tốc chạy khi bị gank.",
+          "tip": "Dọn lính từ xa bằng chiêu 2 và dùng chiêu 1 để giảm sát thương, tăng tốc lùi về khi bị gank. Tích nội tại để cường hóa chiêu 1 giúp hồi máu trụ đường.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -18366,7 +18350,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Giữ vị trí thấp và farm an toàn ở đầu trận do khả năng chống chịu kém. Dùng chiêu 1 để xóa làm chậm và tăng tốc chạy thoát thân khi bị đối phương phục kích từ bụi cỏ.",
+          "tip": "Giữ vị trí thấp và farm an toàn ở đầu trận do khả năng chống chịu kém. Dùng chiêu 1 để xóa làm chậm và tăng tốc chạy thoát thân khi bị đối thủ phục kích.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -18754,7 +18738,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Nâng chiêu 2 trước để dọn lính nhanh đạt cấp 2, sau đó ưu tiên nâng tối đa chiêu 1 để cấu rỉa vì chiêu này hồi nhanh và dễ trúng hơn. Đảo đường gank ngay khi có khoảng trống.",
+          "tip": "Nâng chiêu 2 trước để dọn lính nhanh đạt cấp 2, sau đó ưu tiên nâng tối đa chiêu 1 để cấu rỉa vì hồi chiêu nhanh và ít tốn năng lượng.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -19317,7 +19301,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chơi an toàn trước cấp 4, giữ vị trí thấp để farm và cấu rỉa. Khi có chiêu cuối, hãy tổ chức giao tranh tại các địa hình hẹp như hang Rồng hoặc Caesar để tối ưu sức mạnh.",
+          "tip": "Chơi an toàn trước cấp 4, giữ vị trí thấp để farm và cấu rỉa. Khi có chiêu cuối, hãy tổ chức giao tranh tại các địa hình hẹp như hang Rồng/Caesar để tối ưu sức mạnh.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -19863,7 +19847,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Hỗ trợ tướng mid dọn lính và kiểm soát tầm nhìn sông. Tận dụng địa hình nước ở đường giữa để hồi phục và cấu rỉa tạo áp lực lên pháp sư đối phương.",
+          "tip": "Hỗ trợ mid dọn lính và kiểm soát tầm nhìn sông. Tận dụng địa hình nước ở đường giữa để hồi phục và cấu rỉa liên tục tạo áp lực lên pháp sư đối phương.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -69254,8 +69238,8 @@
       "published_at": "2026-12-23T22:24:25+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Khởi đầu vòng rừng tại bùa xanh để tối ưu năng lượng và hồi chiêu, sau đó dùng chiêu 2 kéo quái lại gần nhau để dọn rừng đa mục tiêu.",
-      "counter": "Sử dụng Triệu Vân để giải khống chế từ chiêu cuối của Billow hoặc dùng Rourke để áp sát và dồn sát thương mạnh mẽ.",
+      "idea": "Khởi đầu bùa xanh, kéo quái rừng lại gần để dùng chiêu 2 dọn hai mục tiêu cùng lúc, kết hợp chiêu 1 vượt địa hình tối ưu tốc độ.",
+      "counter": "Sử dụng Triệu Vân để giải khống chế từ chiêu cuối hoặc Rourke để đối đầu trực diện nhờ khả năng chống chịu.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/billow/",
@@ -69274,8 +69258,8 @@
       "published_at": "2026-12-23T23:03:44+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tận dụng khả năng hồi phục và sát thương lớn đầu game để ép đường Tà thần, tạo khoảng trống cho việc đảo đường hỗ trợ đồng đội.",
-      "counter": "Sử dụng Florentino với khả năng miễn khống từ chiêu cuối để né chuỗi khống chế hất tung và làm choáng của Biron.",
+      "idea": "Tận dụng khả năng hồi phục và sát thương lớn đầu game để ép đường liên tục, tạo khoảng trống đảo đường hỗ trợ đồng đội.",
+      "counter": "Dùng Florentino với khả năng miễn khống từ chiêu cuối để né combo hất tung và làm choáng của Biron.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/biron/",
@@ -69294,8 +69278,8 @@
       "published_at": "2026-12-24T00:45:20+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tập trung farm tối đa ở giai đoạn đầu, sử dụng chiêu thức chủ yếu để kích hoạt đòn đánh cường hóa giúp dọn lính và quái rừng nhanh hơn.",
-      "counter": "Sử dụng Qi để hất tung và đẩy lùi Bolt Baron vào địa hình, tận dụng khoảng thời gian hắn không có chiêu cuối miễn khống.",
+      "idea": "Tập trung farm lính bằng đòn đánh cường hóa từ chiêu thức để nhanh chóng đạt ngưỡng sức mạnh 3-4 trang bị cuối trận.",
+      "counter": "Sử dụng Qi để hất tung và đẩy lùi Bolt Baron khi hắn không trong trạng thái miễn khống của chiêu cuối.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/bolt-baron/",
@@ -69385,5 +69369,5 @@
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-25T22:19:21+00:00"
+  "updated_at": "2026-12-26T03:52:26+00:00"
 }
