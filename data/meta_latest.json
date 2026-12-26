@@ -10,25 +10,31 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Đấu Trường Danh Vọng",
-      "url": "https://www.youtube.com/channel/UCpnQwjzvDm1MOMtZV2zkVpA",
-      "status": "feed_unavailable",
-      "error": "HTTPError"
+      "url": "https://www.youtube.com/watch?v=xO_rmHQURYs",
+      "title": "Toàn bộ cảm xúc ván 7, FPL sẽ phải tiếp tục leo tháp ngày mai!!!",
+      "published_at": "2026-12-26T12:02:55+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "Lai Bâng",
-      "url": "https://www.youtube.com/@laibang2001",
-      "status": "feed_unavailable",
-      "error": "HTTPError"
+      "url": "https://www.youtube.com/watch?v=HC6Q-l10rIk",
+      "title": "🔴 COSTREAM: BURIRAM UNITED ESPORTS vs TENACITY | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
+      "published_at": "2026-12-26T11:32:26+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "ADC",
-      "url": "https://www.youtube.com/@adcgaming99",
-      "status": "feed_unavailable",
-      "error": "HTTPError"
+      "url": "https://www.youtube.com/watch?v=_90nFvsHH9M",
+      "title": "🔴ADC REACTION: TEN vs BRU | BÁN KẾT | AIC 2026 (NGÀY 26/12)",
+      "published_at": "2026-12-26T11:29:38+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "VN",
@@ -42,17 +48,21 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/@garenarovthai",
-      "status": "feed_unavailable",
-      "error": "HTTPError"
+      "url": "https://www.youtube.com/watch?v=Rp6z-6UuT0g",
+      "title": "เป็นเรื่องสิคะ! เมื่อ NorNun มาลองของถึงอิมแพ็คอารีน่า ผลลัพธ์เป็นไงไปดู😱 #RoV #Shorts",
+      "published_at": "2026-12-26T10:29:42+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "TH",
       "kind": "youtube",
       "name": "Erez",
-      "url": "https://www.youtube.com/@erez6368",
-      "status": "feed_unavailable",
-      "error": "HTTPError"
+      "url": "https://www.youtube.com/watch?v=odD2trFUZpc",
+      "title": "rov ข้ากลับมาจากนรก",
+      "published_at": "2026-12-15T10:16:51+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "TH",
@@ -65,25 +75,31 @@
       "region": "TW",
       "kind": "youtube",
       "name": "Garena 傳說對決",
-      "url": "https://www.youtube.com/@garenaaovtw",
-      "status": "feed_unavailable",
-      "error": "HTTPError"
+      "url": "https://www.youtube.com/watch?v=NJX67_J90aM",
+      "title": "🌪️ AIC 2026｜這就是 GCS 最強的一陣風，全村的希望 ANK！！！#AIC2026 #EPICliveson #傳說對決 #GCS起風了 #INFO #訪問",
+      "published_at": "2026-12-26T11:33:50+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "TW",
       "kind": "youtube",
       "name": "Neil",
-      "url": "https://www.youtube.com/@neil5065",
-      "status": "feed_unavailable",
-      "error": "HTTPError"
+      "url": "https://www.youtube.com/watch?v=LOgRCyrNdHc",
+      "title": "「Neil」｜好久不見來開一下聊天台~｜ROV.AOV 傳說對決 Liên Quân",
+      "published_at": "2025-08-04T13:04:02+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "TW",
       "kind": "youtube",
       "name": "Hanzo",
-      "url": "https://www.youtube.com/channel/UCC8qQ29h6CZ_XaKzSw6STVA",
-      "status": "feed_unavailable",
-      "error": "HTTPError"
+      "url": "https://www.youtube.com/watch?v=wVaUmHH2-b4",
+      "title": "12/26 【官方授權轉播】ANK大戰FPL Tao說今天包贏",
+      "published_at": "2026-12-26T12:03:35+00:00",
+      "status": "metadata_only",
+      "error": "YouTubeBlockedOrRateLimited"
     },
     {
       "region": "TW",
@@ -20572,7 +20588,7 @@
           }
         },
         {
-          "tip": "Gồng chiêu 1 Quang minh thần bộ để lấy miễn khống khi lướt vào, sau đó dùng chiêu 2 Thánh quang thần trảm một nhát rồi thả tay ngay để vừa hồi máu vừa có đòn đánh cường hóa tầm xa, xuyên thấu từ nội tại.",
+          "tip": "Gồng chiêu 1 Quang minh thần bộ để lấy miễn khống khi lướt vào, sau đó dùng chiêu 2 Thánh quang thần trảm một nhát rồi thả tay ngay để hồi máu và kích hoạt đòn đánh cường hóa tầm xa, xuyên thấu từ nội tại.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -21179,7 +21195,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Khi đi rừng, hãy đứng giữa bãi quái và dùng chiêu 2 Điệp vũ để gây 2 lần sát thương phép diện rộng. Tận dụng Cung Bão Tố để Trừng Trị cướp 30% tốc chạy của địch, giúp cấu rỉa và rút lui an toàn hơn.",
+          "tip": "Khi đi rừng, hãy đứng giữa bãi quái và dùng chiêu 2 Điệp vũ để gây 2 lần sát thương phép diện rộng giúp dọn rừng nhanh. Tận dụng Cung Bão Tố để Trừng Trị cướp 30% tốc chạy của địch, hỗ trợ cấu rỉa và rút lui.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -28923,7 +28939,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng sải tay dài của Ngân lam thánh giáo để cấu rỉa và tích Dấu Ấn từ đòn đánh thường giúp hồi phục. Lưu ý Heino sẽ đứng bất động 1.5 giây khi tung chiêu cuối, dễ bị các tướng như Lauriel dồn sát thương.",
+          "tip": "Tận dụng sải tay dài của Ngân lam thánh giáo để cấu rỉa và tích nội tại Dấu Ấn. Khi dùng Thiên mệnh thời không, bạn sẽ bất động 1.5 giây nên cần chọn vị trí an toàn để tránh bị các tướng như Lauriel dồn sát thương.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -29307,7 +29323,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đầu trận nên hỗ trợ đường giữa dọn lính nhanh để lấy áp lực trước khi quay lại bảo vệ xạ thủ. Sử dụng chiêu 2 Linh hoa thánh khiết để quấy rối quá trình farm của đối phương hiệu quả.",
+          "tip": "Đầu trận hãy hỗ trợ đường giữa dọn lính và hồi máu trước khi quay lại bảo vệ xạ thủ. Sử dụng Linh hoa thánh khiết để quấy rối quá trình farm của đối phương và liên tục dùng Ánh sáng thần thánh để duy trì lượng máu cho đồng đội.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -29657,7 +29673,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dọn lính nhanh bằng chiêu 1 để đạt cấp 2 sớm, sau đó dùng tốc độ từ chiêu 2 Hỏa Tốc để đảo gank đường Caesar. Combo chiêu 2 kết hợp xả chiêu 1 liên tục giúp Iggy áp đảo hầu hết đối thủ ở giai đoạn đầu.",
+          "tip": "Dọn lính nhanh bằng Hỏa Vũ để đạt cấp 2 sớm, sau đó dùng Hỏa Tốc tăng tốc độ di chuyển để đảo đường gank. Combo Hỏa Tốc kết hợp xả Hỏa Vũ liên tục giúp áp đảo hầu hết các đối thủ trong giai đoạn đầu trận.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -52801,7 +52817,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm để sớm có Giày du mục và Thánh kiếm. Luôn giữ sẵn chiêu 2 Lò xo cơ khí để rút lui an toàn khi bị tấn công bất ngờ.",
+          "tip": "Tập trung farm để sớm có Giày du mục và Thánh kiếm. Luôn giữ chiêu 2 Lò xo cơ khí để đào thoát khi bị tấn công thay vì dùng bừa bãi.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -54006,7 +54022,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Di chuyển liên tục để tích nội tại Siêu Phàm, sau đó vòng ra sau lưng đẩy đối phương về phía trụ đồng minh để dồn sát thương hạ gục.",
+          "tip": "Dùng chiêu 1 ở dạng bộ hành và chiêu 2 ở dạng phi hành để dọn lính nhanh. Di chuyển liên tục tích nội tại để đẩy kẻ địch về phía trụ đồng minh.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -54342,7 +54358,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Liên tục trao đổi chiêu thức để cấu máu địch, tận dụng khả năng hồi phục mạnh mẽ để tạo áp lực buộc đối phương phải biến về hồi phục.",
+          "tip": "Sử dụng chiêu 2 dọn lính sớm để đạt cấp 2. Tận dụng khả năng hồi phục để liên tục trao đổi chiêu thức, ép đối phương phải về tế đàn hồi máu.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -60266,7 +60282,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dọn lính nhanh bằng chiêu 1 để đạt cấp 2 sớm và ép đường. Nếu địch ôm trụ, hãy đảo đường đi gank ngay vì Veera rất mạnh ở đầu trận.",
+          "tip": "Tận dụng chiêu 1 dọn lính nhanh để đạt cấp 2 sớm và ép đường. Nếu địch ôm trụ, hãy đảo đường đi gank ngay vì Veera rất mạnh ở đầu trận.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -60802,7 +60818,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dùng chiêu 2 gom lính để farm nhanh lên cấp 2. Kích hoạt nội tại Xuất huyết khi trao đổi chiêu thức để tận dụng khả năng hồi máu mạnh mẽ.",
+          "tip": "Dùng chiêu 2 gom lính để farm nhanh lên cấp 2. Khi trao đổi chiêu thức, hãy khéo léo kích hoạt nội tại Xuất huyết để gây sát thương và hồi máu mạnh mẽ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -61349,7 +61365,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng tầm đánh và sát thương cộng thêm từ chiêu 1 để cấu rỉa từ xa. Tránh đứng bắn thường tay đôi mà hãy dùng chiêu thức giữ vị trí.",
+          "tip": "Tận dụng tầm đánh và sát thương cộng thêm từ chiêu 1 để cấu rỉa từ xa. Tránh đứng bắn thường tay đôi mà hãy dùng chiêu 1 để giữ vị trí an toàn.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -62009,7 +62025,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Nâng chiêu 1 trước để dọn lính nhanh. Sau khi chém chiêu 1 trúng đích, hãy đánh thường liên tục để gây thêm sát thương chuẩn từ nội tại.",
+          "tip": "Nâng chiêu 1 trước để dọn lính nhanh đạt cấp 2. Sau khi chém chiêu 1 trúng đích, hãy đánh thường liên tục để gây thêm sát thương chuẩn từ nội tại.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -62500,7 +62516,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Nấp bụi và dùng chiêu 2 đẩy kẻ địch vào tường để gây thêm 50% sát thương. Để xạ thủ ăn lính cuối, bạn chỉ cần nhặt vàng rơi từ đồ trợ thủ.",
+          "tip": "Nấp bụi và dùng chiêu 2 đẩy kẻ địch vào tường để gây thêm 50% sát thương. Để xạ thủ kết liễu lính và nhặt vàng rơi từ trang bị trợ thủ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -62793,7 +62809,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Kích hoạt chiêu 1 để tăng tầm đánh và tấn công địch từ xa. Khi bị gank, dùng chiêu 2 gây choáng rồi dùng chiêu 1 lướt đi để phản công.",
+          "tip": "Sử dụng tầm đánh cộng thêm từ chiêu 1 để tấn công địch từ xa. Khi bị gank, dùng chiêu 2 gây choáng rồi lướt chiêu 1 về hướng an toàn.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -63540,7 +63556,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng đòn đánh cường hóa từ nội tại và lá chắn chiêu 1 để cấu rỉa. Khi đi rừng, dùng chiêu 2 nhảy vượt địa hình để tăng tốc độ farm.",
+          "tip": "Tận dụng đòn đánh cường hóa từ nội tại để cấu rỉa và dùng lá chắn chiêu 1 để lấy lợi thế máu khi trao đổi chiêu thức ở đường.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -63897,7 +63913,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dùng chiêu 1 hai lần để tích sẵn đòn đánh cường hóa trước khi dọn rừng. Kéo bùa xanh lại gần bọ cánh cứng để chiêu 1 trúng cả hai mục tiêu.",
+          "tip": "Dùng chiêu 1 hai lần để tích sẵn đòn đánh cường hóa trước khi dọn rừng. Nên bắt đầu ở bùa xanh và kéo bọ lại gần để dọn cả hai cùng lúc.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -64345,7 +64361,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đảo ra mid hỗ trợ farm và lấy tầm nhìn rừng địch sớm. Khi bảo kê xạ thủ, đứng vị trí cao dùng chiêu 1 cấu rỉa và chiêu 2 để khống chế.",
+          "tip": "Đầu trận có thể hỗ trợ mid farm rồi đảo sang rừng địch kiểm soát tầm nhìn. Khi bảo kê xạ thủ, hãy đứng cao và dùng chiêu 1 để cấu rỉa.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -64738,7 +64754,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm đến cấp 4. Phải dùng chiêu 1 trúng mục tiêu để được lướt thêm lần nữa và quăng chiêu 2 vào vị trí lính đứng yên để tối ưu dame.",
+          "tip": "Tập trung farm đến cấp 4 và hạn chế giao tranh sớm. Luôn dùng chiêu 1 trúng mục tiêu để được lướt thêm lần nữa và dùng chiêu 2 khi lính đứng yên.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -65338,7 +65354,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm an toàn đầu game và dùng chiêu 2 bắn toàn bản đồ để hỗ trợ đồng đội, đồng thời kiếm thêm vàng từ phù hiệu Luyện kim.",
+          "tip": "Tập trung farm an toàn đầu trận và không đẩy đường quá cao. Dùng chiêu 2 bắn toàn bản đồ để hỗ trợ đồng đội và kiếm vàng từ phù hiệu Luyện kim.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -65830,7 +65846,7 @@
           }
         },
         {
-          "tip": "Tính toán hướng di chuyển để hai ngọc phiến giao nhau đúng vị trí địch nhằm gây sát thương tối đa. Dùng chiêu cuối để đẩy lùi kẻ áp sát.",
+          "tip": "Tính toán hướng di chuyển của địch sao cho giao điểm của hai ngọc phiến trúng mục tiêu để gây sát thương tối đa. Dùng chiêu cuối để đẩy lùi kẻ áp sát.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -66470,7 +66486,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Hạn chế giao tranh trước cấp 4. Dùng chiêu 1 bay hết tầm để gây sát thương phép diện rộng giúp dọn lính và cấu rỉa hiệu quả nhất.",
+          "tip": "Tập trung dọn lính và hạn chế giao tranh trước cấp 4. Dùng chiêu 1 bay hết tầm để gây sát thương phép diện rộng giúp dọn lính và cấu rỉa hiệu quả.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -67191,7 +67207,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Bắt đầu từ bùa xanh để đủ năng lượng. Tận dụng chiêu 1 lướt vượt địa hình để farm nhanh và chủ động gank sớm khi thấy địch đẩy cao.",
+          "tip": "Bắt đầu từ bùa xanh để đủ năng lượng. Tận dụng chiêu 1 lướt xuyên địa hình để tăng tốc độ dọn rừng và gank sớm khi thấy địch đẩy cao.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -67654,7 +67670,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Kéo bùa xanh và bọ cánh cứng lại gần nhau, đứng thẳng hàng để chiêu 1 gây sát thương lượt đi và về lên cả hai, giúp dọn rừng nhanh hơn.",
+          "tip": "Kéo bùa xanh và bọ lại gần nhau, đứng thẳng hàng để chiêu 1 gây sát thương lượt đi và về lên cả hai. Dùng chiêu 2 để lướt đi gank sớm.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -68148,7 +68164,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng chiêu 1 Ác Hận để kết nối quái rừng với tướng địch, khiến đối phương chịu sát thương phản lại từ chính đòn đánh của họ và quái, gây áp lực lớn lên quá trình farm của rừng địch.",
+          "tip": "Sử dụng chiêu 1 Ác Hận để kết nối bùa với tướng rừng địch, khiến đối phương chịu sát thương phản lại từ chính đòn đánh của họ và quái rừng, gây áp lực lớn ngay từ giai đoạn đầu trận.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -68675,7 +68691,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng chiêu 1 Loạn Đả Bổng để dọn lính nhanh và đạt cấp độ 2 sớm hơn đối thủ, tạo lợi thế đè đường hoặc tận dụng độ cơ động để đảo đường gank sớm.",
+          "tip": "Tận dụng chiêu 1 Loạn Đả Bổng để dọn nhanh đợt lính đầu tiên nhằm đạt cấp độ 2 trước đối thủ, tạo lợi thế đè đường và tận dụng độ cơ động để đảo đường gank sớm.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -69298,8 +69314,8 @@
       "published_at": "2026-12-23T22:24:25+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tận dụng khả năng làm kinh tế và bảo kê từ tuyến sau để nuôi xạ thủ lớn mạnh sớm trong giai đoạn đi đường.",
-      "counter": "Sử dụng các tướng có khả năng khống chế cứng hoặc dồn sát thương nhanh để bắt Dyadia khi cô dâng cao buff cho đồng đội.",
+      "idea": "Tận dụng khả năng làm kinh tế và bảo kê từ tuyến sau để nuôi xạ thủ lớn mạnh, ưu tiên giữ vị trí an toàn thay vì dâng cao.",
+      "counter": "Sử dụng các tướng sát thủ có khả năng áp sát nhanh để bắt vào vị trí Dyadia khi cô đang tập trung buff cho đồng đội.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/dyadia/",
@@ -69314,8 +69330,8 @@
       "published_at": "2026-12-23T22:24:25+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Sử dụng combo lướt từ chiêu 1 kết hợp chiêu 2 và đòn đánh nội tại để cấu rỉa tầm xa với sát thương vật lý xuyên thấu.",
-      "counter": "Dùng Marja với Xiềng xích hắc ám để nối dây và đáp trả khi Edras đứng xa cấu rỉa ở dạng Quang minh.",
+      "idea": "Sử dụng combo chiêu 1 gồng miễn khống lướt vào kết hợp chiêu 2 và đòn đánh nội tại để cấu rỉa xuyên thấu từ xa.",
+      "counter": "Sử dụng Marja với Xiềng xích hắc ám để nối dây và đáp trả sát thương vật lý khi Edras ở dạng Quang minh.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/edras/",
@@ -69334,7 +69350,7 @@
       "published_at": "2026-12-23T23:22:33+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tận dụng nội tại Tinh linh sau mỗi lần tung chiêu để tối ưu sát thương đánh thường và dọn rừng nhanh bằng chiêu 2.",
+      "idea": "Tối ưu tốc độ rừng bằng chiêu 2 diện rộng và tận dụng nội tại Tinh linh để dồn sát thương sau mỗi lần tung chiêu.",
       "counter": "Sử dụng Ngộ Không tàng hình để áp sát bất ngờ, khiến Eland'orr không kịp phản ứng lướt đi bằng đèn tinh linh.",
       "citations": [
         {
@@ -69354,8 +69370,8 @@
       "published_at": "2026-12-24T00:45:20+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tận dụng khả năng đè đường mạnh ở đầu trận để chiếm tầm nhìn và di chuyển hỗ trợ đồng đội sớm.",
-      "counter": "Sử dụng Lauriel để trừng phạt Heino bằng Con Đường Sám Hối khi hắn đứng yên tung chiêu cuối.",
+      "idea": "Tập trung cấu rỉa từ xa bằng chiêu 1 và tích Dấu Ấn qua đòn đánh thường để hồi phục, tạo lợi thế đè đường và kiểm soát tầm nhìn sớm cho đồng đội.",
+      "counter": "Sử dụng Lauriel để trừng phạt Heino bằng Con Đường Sám Hối khi hắn đang bất động trong trạng thái tung Thiên mệnh thời không.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/heino/",
@@ -69369,5 +69385,5 @@
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-26T03:52:26+00:00"
+  "updated_at": "2026-12-26T12:08:41+00:00"
 }
