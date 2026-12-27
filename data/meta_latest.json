@@ -10,31 +10,25 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Đấu Trường Danh Vọng",
-      "url": "https://www.youtube.com/watch?v=98qm0uqktx0",
-      "title": "FMVP GCS vẫn là một đối trọng đáng gờm với FPL!!!",
-      "published_at": "2026-12-26T17:00:05+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/channel/UCpnQwjzvDm1MOMtZV2zkVpA",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "Lai Bâng",
-      "url": "https://www.youtube.com/watch?v=HC6Q-l10rIk",
-      "title": "🔴 COSTREAM: BURIRAM UNITED ESPORTS vs TENACITY | BÁN KẾT| AIC 2026 (NGÀY 26/12)",
-      "published_at": "2026-12-26T14:54:05+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@laibang2001",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "ADC",
-      "url": "https://www.youtube.com/watch?v=_90nFvsHH9M",
-      "title": "🔴ADC REACTION: TEN vs BRU | BÁN KẾT | AIC 2026 (NGÀY 26/12)",
-      "published_at": "2026-12-26T14:40:52+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@adcgaming99",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
@@ -48,21 +42,17 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=RvUhWIcvnc0",
-      "title": "คุยกับ 🐐TEN SRY หลังคว้า POTM ครั้งที่ 3 มิสเตอร์ปอนด์จะพูดเก่งขึ้นมั้ยนะ?👀😳 #RoV #Shorts",
-      "published_at": "2026-12-26T17:45:35+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@garenarovthai",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TH",
       "kind": "youtube",
       "name": "Erez",
-      "url": "https://www.youtube.com/watch?v=odD2trFUZpc",
-      "title": "rov ข้ากลับมาจากนรก",
-      "published_at": "2026-12-15T10:16:51+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@erez6368",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TH",
@@ -75,29 +65,25 @@
       "region": "TW",
       "kind": "youtube",
       "name": "Garena 傳說對決",
-      "url": "https://www.youtube.com/watch?v=GgV1LvCkfKc",
-      "title": "AIC 2026 準決暨冠軍賽－2026/12/27《Garena 傳說對決》",
-      "published_at": "2026-12-26T15:55:24+00:00",
-      "status": "metadata_only",
-      "error": "YtDlpFailed"
+      "url": "https://www.youtube.com/@garenaaovtw",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
       "kind": "youtube",
       "name": "Neil",
-      "url": "https://www.youtube.com/watch?v=LOgRCyrNdHc",
-      "title": "「Neil」｜好久不見來開一下聊天台~｜ROV.AOV 傳說對決 Liên Quân",
-      "published_at": "2025-08-04T13:04:02+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@neil5065",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
       "kind": "youtube",
       "name": "Hanzo",
-      "url": "https://www.youtube.com/watch?v=wVaUmHH2-b4",
-      "title": "12/26 【官方授權轉播】ANK大戰FPL Tao說今天包贏",
-      "published_at": "2026-12-26T12:03:35+00:00",
+      "url": "https://www.youtube.com/watch?v=yThX7bQggL0",
+      "title": "12/27 FPL vs TEN 我是TEN的粉絲 不容質疑",
+      "published_at": "2026-12-27T03:04:39+00:00",
       "status": "metadata_only",
       "error": "YouTubeBlockedOrRateLimited"
     },
@@ -20588,7 +20574,7 @@
           }
         },
         {
-          "tip": "Gồng chiêu 1 Quang minh thần bộ để lấy miễn khống khi lướt vào, sau đó dùng chiêu 2 Thánh quang thần trảm một nhát rồi thả tay ngay để hồi máu và kích hoạt đòn đánh cường hóa tầm xa, xuyên thấu từ nội tại.",
+          "tip": "Gồng chiêu 1 Quang minh thần bộ để lấy miễn khống khi lướt vào, sau đó dùng chiêu 2 Thánh quang thần trảm một nhát rồi thả tay ngay để vừa hồi máu vừa có đòn đánh cường hóa tầm xa, xuyên thấu từ nội tại.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -21195,7 +21181,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Khi đi rừng, hãy đứng giữa bãi quái và dùng chiêu 2 Điệp vũ để gây 2 lần sát thương phép diện rộng giúp dọn rừng nhanh. Tận dụng Cung Bão Tố để Trừng Trị cướp 30% tốc chạy của địch, hỗ trợ cấu rỉa và rút lui.",
+          "tip": "Khi đi rừng, hãy đứng giữa bãi quái và dùng chiêu 2 Điệp vũ để gây 2 lần sát thương phép diện rộng. Tận dụng Cung Bão Tố để Trừng Trị cướp 30% tốc chạy của địch, giúp cấu rỉa và rút lui an toàn hơn.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -69318,8 +69304,8 @@
       "published_at": "2026-12-23T22:24:25+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tận dụng khả năng làm kinh tế và bảo kê từ tuyến sau để nuôi xạ thủ lớn mạnh, ưu tiên giữ vị trí an toàn thay vì dâng cao.",
-      "counter": "Sử dụng các tướng sát thủ có khả năng áp sát nhanh để bắt vào vị trí Dyadia khi cô đang tập trung buff cho đồng đội.",
+      "idea": "Tận dụng khả năng làm kinh tế và bảo kê từ tuyến sau để nuôi xạ thủ lớn mạnh sớm trong giai đoạn đi đường.",
+      "counter": "Sử dụng các tướng có khả năng khống chế cứng hoặc dồn sát thương nhanh để bắt Dyadia khi cô dâng cao buff cho đồng đội.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/dyadia/",
@@ -69334,8 +69320,8 @@
       "published_at": "2026-12-23T22:24:25+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Sử dụng combo chiêu 1 gồng miễn khống lướt vào kết hợp chiêu 2 và đòn đánh nội tại để cấu rỉa xuyên thấu từ xa.",
-      "counter": "Sử dụng Marja với Xiềng xích hắc ám để nối dây và đáp trả sát thương vật lý khi Edras ở dạng Quang minh.",
+      "idea": "Sử dụng combo lướt từ chiêu 1 kết hợp chiêu 2 và đòn đánh nội tại để cấu rỉa tầm xa với sát thương vật lý xuyên thấu.",
+      "counter": "Dùng Marja với Xiềng xích hắc ám để nối dây và đáp trả khi Edras đứng xa cấu rỉa ở dạng Quang minh.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/edras/",
@@ -69354,7 +69340,7 @@
       "published_at": "2026-12-23T23:22:33+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tối ưu tốc độ rừng bằng chiêu 2 diện rộng và tận dụng nội tại Tinh linh để dồn sát thương sau mỗi lần tung chiêu.",
+      "idea": "Tận dụng nội tại Tinh linh sau mỗi lần tung chiêu để tối ưu sát thương đánh thường và dọn rừng nhanh bằng chiêu 2.",
       "counter": "Sử dụng Ngộ Không tàng hình để áp sát bất ngờ, khiến Eland'orr không kịp phản ứng lướt đi bằng đèn tinh linh.",
       "citations": [
         {
@@ -69389,5 +69375,5 @@
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-26T21:14:04+00:00"
+  "updated_at": "2026-12-27T03:28:34+00:00"
 }
