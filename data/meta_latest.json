@@ -10,31 +10,25 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Đấu Trường Danh Vọng",
-      "url": "https://www.youtube.com/watch?v=rZmr79X6sy0",
-      "title": "Xé nhiều quá giờ sợ luôn rồi à 🤣",
-      "published_at": "2026-12-31T12:00:59+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/channel/UCpnQwjzvDm1MOMtZV2zkVpA",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "Lai Bâng",
-      "url": "https://www.youtube.com/watch?v=KcPl09Q5Jbo",
-      "title": "🔴 HAPPY NEW YEAR 2027 !!!!!",
-      "published_at": "2026-12-31T19:17:33+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@laibang2001",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "ADC",
-      "url": "https://www.youtube.com/watch?v=YMz9q-287Yg",
-      "title": "🔴LIVE: Test live nhà mới.",
-      "published_at": "2026-12-30T17:20:52+00:00",
-      "status": "metadata_only",
-      "error": "YtDlpFailed"
+      "url": "https://www.youtube.com/@adcgaming99",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
@@ -48,21 +42,17 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=QmFTH9R7qkg",
-      "title": "Happy New Year 2027 สุขสันต์วันปีใหม่ชาว RoV",
-      "published_at": "2026-12-31T17:01:28+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@garenarovthai",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TH",
       "kind": "youtube",
       "name": "Erez",
-      "url": "https://www.youtube.com/watch?v=odD2trFUZpc",
-      "title": "rov ข้ากลับมาจากนรก",
-      "published_at": "2026-12-15T10:16:51+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@erez6368",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TH",
@@ -75,31 +65,25 @@
       "region": "TW",
       "kind": "youtube",
       "name": "Garena 傳說對決",
-      "url": "https://www.youtube.com/watch?v=Tsfp0tAeL2E",
-      "title": "🌪️ AIC 2026 沒想到今年最後一舞竟然是…🌟#AIC2026 #EPICliveson #傳說對決 #GCS起風了 #INFO #訪問",
-      "published_at": "2026-12-31T12:30:20+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@garenaaovtw",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
       "kind": "youtube",
       "name": "Neil",
-      "url": "https://www.youtube.com/watch?v=LOgRCyrNdHc",
-      "title": "「Neil」｜好久不見來開一下聊天台~｜ROV.AOV 傳說對決 Liên Quân",
-      "published_at": "2025-08-04T13:04:02+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@neil5065",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
       "kind": "youtube",
       "name": "Hanzo",
-      "url": "https://www.youtube.com/watch?v=cUynmrRoY_s",
-      "title": "12/27 ANK vs TEN 現代最強 vs 歷史最強 冠軍鹿死誰手!",
-      "published_at": "2026-12-27T14:53:18+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/channel/UCC8qQ29h6CZ_XaKzSw6STVA",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
@@ -169,7 +153,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/airi/",
       "status": "article",
-      "title": "Lên Đồ Airi, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Airi, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:48:43+07:00"
     },
     {
@@ -177,7 +161,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/airi/",
       "status": "article",
-      "title": "Khắc Chế Airi 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Airi 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -199,7 +183,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/aleister/",
       "status": "article",
-      "title": "Lên Đồ Aleister, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Aleister, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:03:44+07:00"
     },
     {
@@ -207,7 +191,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/aleister/",
       "status": "article",
-      "title": "Khắc Chế Aleister 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Aleister 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-20T09:54:34+07:00"
     },
     {
@@ -229,7 +213,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/alice/",
       "status": "article",
-      "title": "Lên Đồ Alice, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Alice, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -237,7 +221,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/alice/",
       "status": "article",
-      "title": "Khắc Chế Alice 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Alice 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -259,7 +243,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/allain/",
       "status": "article",
-      "title": "Lên Đồ Allain, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Allain, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T06:31:56+07:00"
     },
     {
@@ -267,7 +251,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/allain/",
       "status": "article",
-      "title": "Khắc Chế Allain 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Allain 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -289,7 +273,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/amily/",
       "status": "article",
-      "title": "Lên Đồ Amily, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Amily, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:03:44+07:00"
     },
     {
@@ -297,8 +281,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/amily/",
       "status": "article",
-      "title": "Khắc Chế Amily 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-11-03T18:11:46+07:00"
+      "title": "Khắc Chế Amily 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
@@ -319,7 +303,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/annette/",
       "status": "article",
-      "title": "Lên Đồ Annette, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Annette, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T06:31:56+07:00"
     },
     {
@@ -327,7 +311,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/annette/",
       "status": "article",
-      "title": "Khắc Chế Annette 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Annette 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:19:36+07:00"
     },
     {
@@ -349,7 +333,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/aoi/",
       "status": "article",
-      "title": "Lên Đồ Aoi, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Aoi, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -357,7 +341,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/aoi/",
       "status": "article",
-      "title": "Khắc Chế Aoi 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Aoi 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:29:56+07:00"
     },
     {
@@ -379,7 +363,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/arduin/",
       "status": "article",
-      "title": "Lên Đồ Arduin, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Arduin, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:03:44+07:00"
     },
     {
@@ -408,7 +392,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/arthur/",
       "status": "article",
-      "title": "Lên Đồ Arthur, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Arthur, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:03:44+07:00"
     },
     {
@@ -416,7 +400,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/arthur/",
       "status": "article",
-      "title": "Khắc Chế Arthur 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Arthur 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -438,7 +422,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/arum/",
       "status": "article",
-      "title": "Lên Đồ Arum, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Arum, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:03:44+07:00"
     },
     {
@@ -446,8 +430,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/arum/",
       "status": "article",
-      "title": "Khắc Chế Arum 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-11-03T18:11:46+07:00"
+      "title": "Khắc Chế Arum 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
@@ -468,7 +452,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/astrid/",
       "status": "article",
-      "title": "Lên Đồ Astrid, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Astrid, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:20+07:00"
     },
     {
@@ -476,7 +460,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/astrid/",
       "status": "article",
-      "title": "Khắc Chế Astrid 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Astrid 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -498,7 +482,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/ata/",
       "status": "article",
-      "title": "Lên Đồ Ata, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Ata, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:03:44+07:00"
     },
     {
@@ -527,7 +511,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/aya/",
       "status": "article",
-      "title": "Lên Đồ Aya, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Aya, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -535,7 +519,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/aya/",
       "status": "article",
-      "title": "Khắc Chế Aya 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Aya 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -557,7 +541,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/azzenka/",
       "status": "article",
-      "title": "Lên Đồ Azzen'Ka, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Azzen'Ka, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -586,7 +570,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/baldum/",
       "status": "article",
-      "title": "Lên Đồ Baldum, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Baldum, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:14:34+07:00"
     },
     {
@@ -594,8 +578,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/baldum/",
       "status": "article",
-      "title": "Khắc Chế Baldum 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-12-17T09:38:33+07:00"
+      "title": "Khắc Chế Baldum 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
@@ -616,7 +600,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/bijan/",
       "status": "article",
-      "title": "Lên Đồ Bijan, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Bijan, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T01:01:30+07:00"
     },
     {
@@ -624,7 +608,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/bijan/",
       "status": "article",
-      "title": "Khắc Chế Bijan 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Bijan 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:19:33+07:00"
     },
     {
@@ -646,7 +630,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/billow/",
       "status": "article",
-      "title": "Lên Đồ Billow, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Billow, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-26T19:21:37+07:00"
     },
     {
@@ -654,7 +638,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/billow/",
       "status": "article",
-      "title": "Khắc Chế Billow 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Billow 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:19:33+07:00"
     },
     {
@@ -676,7 +660,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/biron/",
       "status": "article",
-      "title": "Lên Đồ Biron, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Biron, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:03:44+07:00"
     },
     {
@@ -684,7 +668,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/biron/",
       "status": "article",
-      "title": "Khắc Chế Biron 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Biron 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:24:45+07:00"
     },
     {
@@ -706,7 +690,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/bolt-baron/",
       "status": "article",
-      "title": "Lên Đồ Bolt Baron, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Bolt Baron, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:20+07:00"
     },
     {
@@ -714,7 +698,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/bolt-baron/",
       "status": "article",
-      "title": "Khắc Chế Bolt Baron 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Bolt Baron 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -736,7 +720,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/bonnie/",
       "status": "article",
-      "title": "Lên Đồ Bonnie, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Bonnie, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -765,7 +749,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/bright/",
       "status": "article",
-      "title": "Lên Đồ Bright, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Bright, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -773,7 +757,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/bright/",
       "status": "article",
-      "title": "Khắc Chế Bright 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Bright 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:24:58+07:00"
     },
     {
@@ -795,7 +779,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/butterfly/",
       "status": "article",
-      "title": "Lên Đồ Butterfly, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Butterfly, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-31T22:20:19+07:00"
     },
     {
@@ -803,7 +787,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/butterfly/",
       "status": "article",
-      "title": "Khắc Chế Butterfly 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Butterfly 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-12-02T21:58:03+07:00"
     },
     {
@@ -825,7 +809,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/capheny/",
       "status": "article",
-      "title": "Lên Đồ Capheny, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Capheny, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T01:01:30+07:00"
     },
     {
@@ -833,7 +817,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/capheny/",
       "status": "article",
-      "title": "Khắc Chế Capheny 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Capheny 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:24:46+07:00"
     },
     {
@@ -855,7 +839,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/celica/",
       "status": "article",
-      "title": "Lên Đồ Celica, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Celica, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:19+07:00"
     },
     {
@@ -863,7 +847,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/celica/",
       "status": "article",
-      "title": "Khắc Chế Celica 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Celica 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-19T17:46:53+07:00"
     },
     {
@@ -885,7 +869,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/charlotte/",
       "status": "article",
-      "title": "Lên Đồ Charlotte, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Charlotte, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:05:22+07:00"
     },
     {
@@ -893,7 +877,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/charlotte/",
       "status": "article",
-      "title": "Khắc Chế Charlotte 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Charlotte 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -915,7 +899,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/chaugnar/",
       "status": "article",
-      "title": "Lên Đồ Chaugnar, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Chaugnar, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -944,7 +928,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/cresht/",
       "status": "article",
-      "title": "Lên Đồ Cresht, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Cresht, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:19+07:00"
     },
     {
@@ -973,7 +957,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/darcy/",
       "status": "article",
-      "title": "Lên Đồ D'arcy, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ D'arcy, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:05:22+07:00"
     },
     {
@@ -981,7 +965,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/darcy/",
       "status": "article",
-      "title": "Khắc Chế D'arcy 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế D'arcy 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -1003,7 +987,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/dextra/",
       "status": "article",
-      "title": "Lên Đồ Dextra, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Dextra, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -1032,7 +1016,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/dieu-thuyen/",
       "status": "article",
-      "title": "Lên Đồ Điêu Thuyền, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Điêu Thuyền, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:29:34+07:00"
     },
     {
@@ -1040,7 +1024,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/dieu-thuyen/",
       "status": "article",
-      "title": "Khắc Chế Điêu Thuyền 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Điêu Thuyền 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:24:58+07:00"
     },
     {
@@ -1062,7 +1046,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/dirak/",
       "status": "article",
-      "title": "Lên Đồ Dirak, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Dirak, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -1070,7 +1054,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/dirak/",
       "status": "article",
-      "title": "Khắc Chế Dirak 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Dirak 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -1092,7 +1076,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/dolia/",
       "status": "article",
-      "title": "Lên Đồ Dolia, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Dolia, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -1121,7 +1105,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/dyadia/",
       "status": "article",
-      "title": "Lên Đồ Dyadia, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Dyadia, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -1150,7 +1134,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/edras/",
       "status": "article",
-      "title": "Lên Đồ Edras, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Edras, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -1158,7 +1142,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/edras/",
       "status": "article",
-      "title": "Khắc Chế Edras 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Edras 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -1180,7 +1164,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/elandorr/",
       "status": "article",
-      "title": "Lên Đồ Eland'orr, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Eland'orr, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:22:33+07:00"
     },
     {
@@ -1188,7 +1172,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/elandorr/",
       "status": "article",
-      "title": "Khắc Chế Eland'orr 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Eland'orr 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:20:10+07:00"
     },
     {
@@ -1210,7 +1194,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/elsu/",
       "status": "article",
-      "title": "Lên Đồ Elsu, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Elsu, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:20+07:00"
     },
     {
@@ -1218,7 +1202,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/elsu/",
       "status": "article",
-      "title": "Khắc Chế Elsu 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Elsu 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -1240,7 +1224,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/enzo/",
       "status": "article",
-      "title": "Lên Đồ Enzo, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Enzo, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:19+07:00"
     },
     {
@@ -1248,7 +1232,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/enzo/",
       "status": "article",
-      "title": "Khắc Chế Enzo 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Enzo 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:29:56+07:00"
     },
     {
@@ -1270,7 +1254,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/erin/",
       "status": "article",
-      "title": "Lên Đồ Erin, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Erin, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -1278,8 +1262,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/erin/",
       "status": "article",
-      "title": "Khắc Chế Erin 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-10-07T17:18:51+07:00"
+      "title": "Khắc Chế Erin 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
@@ -1300,7 +1284,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/errol/",
       "status": "article",
-      "title": "Lên Đồ Errol, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Errol, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:48:43+07:00"
     },
     {
@@ -1308,7 +1292,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/errol/",
       "status": "article",
-      "title": "Khắc Chế Errol 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Errol 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -1330,7 +1314,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/evita/",
       "status": "article",
-      "title": "Lên Đồ Evita, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Evita, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -1338,7 +1322,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/evita/",
       "status": "article",
-      "title": "Khắc Chế Evita 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Evita 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-20T09:54:34+07:00"
     },
     {
@@ -1360,7 +1344,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/fennik/",
       "status": "article",
-      "title": "Lên Đồ Fennik, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Fennik, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -1368,7 +1352,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/fennik/",
       "status": "article",
-      "title": "Khắc Chế Fennik 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Fennik 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:24:58+07:00"
     },
     {
@@ -1390,7 +1374,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/florentino/",
       "status": "article",
-      "title": "Lên Đồ Florentino, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Florentino, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:50:51+07:00"
     },
     {
@@ -1398,8 +1382,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/florentino/",
       "status": "article",
-      "title": "Khắc Chế Florentino 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-11-03T18:11:46+07:00"
+      "title": "Khắc Chế Florentino 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "TH",
@@ -1420,7 +1404,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/flowborn/",
       "status": "article",
-      "title": "Lên Đồ Flowborn, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Flowborn, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00",
       "hero_id": "flowborn-archer"
     },
@@ -1429,7 +1413,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/flowborn/",
       "status": "article",
-      "title": "Khắc Chế Flowborn 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Flowborn 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:28:31+07:00",
       "hero_id": "flowborn-archer"
     },
@@ -1452,7 +1436,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/flowborn-phep/",
       "status": "article",
-      "title": "Lên Đồ Flowborn Phép, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Flowborn Phép, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00",
       "hero_id": "flowborn-mage"
     },
@@ -1461,7 +1445,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/flowborn-phep/",
       "status": "article",
-      "title": "Khắc Chế Flowborn Phép 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Flowborn Phép 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00",
       "hero_id": "flowborn-mage"
     },
@@ -1484,7 +1468,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/gildur/",
       "status": "article",
-      "title": "Lên Đồ Gildur, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Gildur, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -1492,7 +1476,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/gildur/",
       "status": "article",
-      "title": "Khắc Chế Gildur 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Gildur 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:17:49+07:00"
     },
     {
@@ -1514,7 +1498,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/goverra/",
       "status": "article",
-      "title": "Lên Đồ Goverra, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Goverra, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T01:08:31+07:00"
     },
     {
@@ -1522,7 +1506,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/goverra/",
       "status": "article",
-      "title": "Khắc Chế Goverra 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Goverra 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -1544,7 +1528,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/grakk/",
       "status": "article",
-      "title": "Lên Đồ Grakk, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Grakk, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:14:35+07:00"
     },
     {
@@ -1552,8 +1536,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/grakk/",
       "status": "article",
-      "title": "Khắc Chế Grakk 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-11-03T18:11:46+07:00"
+      "title": "Khắc Chế Grakk 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
@@ -1574,7 +1558,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/hayate/",
       "status": "article",
-      "title": "Lên Đồ Hayate, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Hayate, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-31T22:19:08+07:00"
     },
     {
@@ -1582,7 +1566,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/hayate/",
       "status": "article",
-      "title": "Khắc Chế Hayate 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Hayate 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-09T10:26:44+07:00"
     },
     {
@@ -1604,7 +1588,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/heino/",
       "status": "article",
-      "title": "Lên Đồ Heino, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Heino, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:20+07:00"
     },
     {
@@ -1612,7 +1596,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/heino/",
       "status": "article",
-      "title": "Khắc Chế Heino 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Heino 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:19:37+07:00"
     },
     {
@@ -1634,7 +1618,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/helen/",
       "status": "article",
-      "title": "Lên Đồ Helen, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Helen, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:14:35+07:00"
     },
     {
@@ -1663,7 +1647,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/iggy/",
       "status": "article",
-      "title": "Lên Đồ Iggy, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Iggy, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:14:35+07:00"
     },
     {
@@ -1671,7 +1655,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/iggy/",
       "status": "article",
-      "title": "Khắc Chế Iggy 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Iggy 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -1693,7 +1677,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/ignis/",
       "status": "article",
-      "title": "Lên Đồ Ignis, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Ignis, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:14:35+07:00"
     },
     {
@@ -1701,7 +1685,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/ignis/",
       "status": "article",
-      "title": "Khắc Chế Ignis 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Ignis 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -1723,7 +1707,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/ilumia/",
       "status": "article",
-      "title": "Lên Đồ Ilumia, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Ilumia, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T06:31:56+07:00"
     },
     {
@@ -1731,7 +1715,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/ilumia/",
       "status": "article",
-      "title": "Khắc Chế Ilumia 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Ilumia 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:17:49+07:00"
     },
     {
@@ -1753,7 +1737,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/ishar/",
       "status": "article",
-      "title": "Lên Đồ Ishar, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Ishar, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:42:25+07:00"
     },
     {
@@ -1761,7 +1745,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/ishar/",
       "status": "article",
-      "title": "Khắc Chế Ishar 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Ishar 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:28:16+07:00"
     },
     {
@@ -1783,7 +1767,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/jinna/",
       "status": "article",
-      "title": "Lên Đồ Jinna, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Jinna, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:14:35+07:00"
     },
     {
@@ -1791,7 +1775,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/jinna/",
       "status": "article",
-      "title": "Khắc Chế Jinna 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Jinna 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -1813,7 +1797,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/kahlii/",
       "status": "article",
-      "title": "Lên Đồ Kahlii, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Kahlii, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -1821,7 +1805,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/kahlii/",
       "status": "article",
-      "title": "Khắc Chế Kahlii 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Kahlii 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -1843,7 +1827,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/kaine/",
       "status": "article",
-      "title": "Lên Đồ Kaine, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Kaine, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:14:35+07:00"
     },
     {
@@ -1851,7 +1835,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/kaine/",
       "status": "article",
-      "title": "Khắc Chế Kaine 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Kaine 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:24:58+07:00"
     },
     {
@@ -1873,7 +1857,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/keera/",
       "status": "article",
-      "title": "Lên Đồ Keera, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Keera, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:19+07:00"
     },
     {
@@ -1881,8 +1865,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/keera/",
       "status": "article",
-      "title": "Khắc Chế Keera 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-11-03T18:11:46+07:00"
+      "title": "Khắc Chế Keera 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
@@ -1903,7 +1887,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/kilgroth/",
       "status": "article",
-      "title": "Lên Đồ Kil’Groth, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Kil’Groth, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:05:22+07:00"
     },
     {
@@ -1911,7 +1895,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/kilgroth/",
       "status": "article",
-      "title": "Khắc Chế Kil’Groth 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Kil’Groth 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -1933,7 +1917,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/kriknak/",
       "status": "article",
-      "title": "Lên Đồ Kriknak, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Kriknak, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:19+07:00"
     },
     {
@@ -1941,7 +1925,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/kriknak/",
       "status": "article",
-      "title": "Khắc Chế Kriknak 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Kriknak 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:20:10+07:00"
     },
     {
@@ -1963,7 +1947,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/krixi/",
       "status": "article",
-      "title": "Lên Đồ Krixi, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Krixi, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:22:33+07:00"
     },
     {
@@ -1971,7 +1955,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/krixi/",
       "status": "article",
-      "title": "Khắc Chế Krixi 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Krixi 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -1993,7 +1977,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/krizzix/",
       "status": "article",
-      "title": "Lên Đồ Krizzix, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Krizzix, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:22:33+07:00"
     },
     {
@@ -2022,7 +2006,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/lauriel/",
       "status": "article",
-      "title": "Lên Đồ Lauriel, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Lauriel, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:19+07:00"
     },
     {
@@ -2030,7 +2014,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/lauriel/",
       "status": "article",
-      "title": "Khắc Chế Lauriel 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Lauriel 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -2052,7 +2036,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/laville/",
       "status": "article",
-      "title": "Lên Đồ Laville, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Laville, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:31:43+07:00"
     },
     {
@@ -2060,7 +2044,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/laville/",
       "status": "article",
-      "title": "Khắc Chế Laville 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Laville 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:47+07:00"
     },
     {
@@ -2082,7 +2066,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/liliana/",
       "status": "article",
-      "title": "Lên Đồ Liliana, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Liliana, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -2090,7 +2074,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/liliana/",
       "status": "article",
-      "title": "Khắc Chế Liliana 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Liliana 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -2112,7 +2096,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/lindis/",
       "status": "article",
-      "title": "Lên Đồ Lindis, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Lindis, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:22:33+07:00"
     },
     {
@@ -2120,7 +2104,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/lindis/",
       "status": "article",
-      "title": "Khắc Chế Lindis 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Lindis 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-12-02T21:37:47+07:00"
     },
     {
@@ -2142,7 +2126,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/lorion/",
       "status": "article",
-      "title": "Lên Đồ Lorion, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Lorion, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T01:08:31+07:00"
     },
     {
@@ -2150,7 +2134,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/lorion/",
       "status": "article",
-      "title": "Khắc Chế Lorion 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Lorion 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -2172,7 +2156,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/lu-bo/",
       "status": "article",
-      "title": "Lên Đồ Lữ Bố, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Lữ Bố, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:20+07:00"
     },
     {
@@ -2180,7 +2164,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/lu-bo/",
       "status": "article",
-      "title": "Khắc Chế Lữ Bố 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Lữ Bố 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -2202,7 +2186,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/lumburr/",
       "status": "article",
-      "title": "Lên Đồ Lumburr, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Lumburr, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:22:33+07:00"
     },
     {
@@ -2231,7 +2215,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/maloch/",
       "status": "article",
-      "title": "Lên Đồ Maloch, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Maloch, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T01:01:30+07:00"
     },
     {
@@ -2239,7 +2223,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/maloch/",
       "status": "article",
-      "title": "Khắc Chế Maloch 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Maloch 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -2261,7 +2245,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/marja/",
       "status": "article",
-      "title": "Lên Đồ Marja, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Marja, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -2269,7 +2253,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/marja/",
       "status": "article",
-      "title": "Khắc Chế Marja 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Marja 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:47+07:00"
     },
     {
@@ -2291,7 +2275,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/max/",
       "status": "article",
-      "title": "Lên Đồ Max, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Max, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:22:33+07:00"
     },
     {
@@ -2320,7 +2304,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/mganga/",
       "status": "article",
-      "title": "Lên Đồ Mganga, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Mganga, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -2328,7 +2312,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/mganga/",
       "status": "article",
-      "title": "Khắc Chế Mganga 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Mganga 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -2350,7 +2334,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/mina/",
       "status": "article",
-      "title": "Lên Đồ Mina, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Mina, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -2379,7 +2363,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/ming/",
       "status": "article",
-      "title": "Lên Đồ Ming, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Ming, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -2408,7 +2392,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/moren/",
       "status": "article",
-      "title": "Lên Đồ Moren, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Moren, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:20+07:00"
     },
     {
@@ -2416,7 +2400,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/moren/",
       "status": "article",
-      "title": "Khắc Chế Moren 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Moren 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -2438,7 +2422,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/murad/",
       "status": "article",
-      "title": "Lên Đồ Murad, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Murad, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T01:01:31+07:00"
     },
     {
@@ -2446,7 +2430,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/murad/",
       "status": "article",
-      "title": "Khắc Chế Murad 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Murad 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:29:56+07:00"
     },
     {
@@ -2468,7 +2452,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/nakroth/",
       "status": "article",
-      "title": "Lên Đồ Nakroth, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Nakroth, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-26T20:42:25+07:00"
     },
     {
@@ -2476,7 +2460,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/nakroth/",
       "status": "article",
-      "title": "Khắc Chế Nakroth 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Nakroth 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:24:46+07:00"
     },
     {
@@ -2498,7 +2482,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/natalya/",
       "status": "article",
-      "title": "Lên Đồ Natalya, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Natalya, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-26T20:53:31+07:00"
     },
     {
@@ -2506,7 +2490,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/natalya/",
       "status": "article",
-      "title": "Khắc Chế Natalya 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Natalya 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:29:56+07:00"
     },
     {
@@ -2528,7 +2512,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/ngo-khong/",
       "status": "article",
-      "title": "Lên Đồ Ngộ Không, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Ngộ Không, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:31:43+07:00"
     },
     {
@@ -2536,8 +2520,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/ngo-khong/",
       "status": "article",
-      "title": "Khắc Chế Ngộ Không 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-10-07T17:17:50+07:00"
+      "title": "Khắc Chế Ngộ Không 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
@@ -2558,7 +2542,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/omega/",
       "status": "article",
-      "title": "Lên Đồ Omega, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Omega, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -2587,7 +2571,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/omen/",
       "status": "article",
-      "title": "Lên Đồ Omen, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Omen, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:22:33+07:00"
     },
     {
@@ -2595,7 +2579,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/omen/",
       "status": "article",
-      "title": "Khắc Chế Omen 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Omen 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:29:56+07:00"
     },
     {
@@ -2617,7 +2601,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/ormarr/",
       "status": "article",
-      "title": "Lên Đồ Ormarr, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Ormarr, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -2646,7 +2630,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/paine/",
       "status": "article",
-      "title": "Lên Đồ Paine, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Paine, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T01:01:31+07:00"
     },
     {
@@ -2654,8 +2638,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/paine/",
       "status": "article",
-      "title": "Khắc Chế Paine 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-11-03T18:11:46+07:00"
+      "title": "Khắc Chế Paine 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:45:22+07:00"
     },
     {
       "region": "VN",
@@ -2676,7 +2660,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/preyta/",
       "status": "article",
-      "title": "Lên Đồ Preyta, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Preyta, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:20+07:00"
     },
     {
@@ -2684,7 +2668,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/preyta/",
       "status": "article",
-      "title": "Khắc Chế Preyta 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Preyta 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-06T18:52:00+07:00"
     },
     {
@@ -2706,7 +2690,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/qi/",
       "status": "article",
-      "title": "Lên Đồ Qi, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Qi, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:19+07:00"
     },
     {
@@ -2714,8 +2698,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/qi/",
       "status": "article",
-      "title": "Khắc Chế Qi 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-11-03T18:11:46+07:00"
+      "title": "Khắc Chế Qi 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
@@ -2736,7 +2720,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/quillen/",
       "status": "article",
-      "title": "Lên Đồ Quillen, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Quillen, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:22:33+07:00"
     },
     {
@@ -2744,7 +2728,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/quillen/",
       "status": "article",
-      "title": "Khắc Chế Quillen 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Quillen 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:19:34+07:00"
     },
     {
@@ -2766,7 +2750,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/raz/",
       "status": "article",
-      "title": "Lên Đồ Raz, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Raz, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-26T20:42:25+07:00"
     },
     {
@@ -2774,7 +2758,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/raz/",
       "status": "article",
-      "title": "Khắc Chế Raz 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Raz 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:24:58+07:00"
     },
     {
@@ -2796,7 +2780,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/richter/",
       "status": "article",
-      "title": "Lên Đồ Richter, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Richter, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:48:43+07:00"
     },
     {
@@ -2804,7 +2788,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/richter/",
       "status": "article",
-      "title": "Khắc Chế Richter 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Richter 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-12-09T14:50:02+07:00"
     },
     {
@@ -2826,7 +2810,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/rouie/",
       "status": "article",
-      "title": "Lên Đồ Rouie, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Rouie, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -2855,7 +2839,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/rourke/",
       "status": "article",
-      "title": "Lên Đồ Rourke, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Rourke, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:31:43+07:00"
     },
     {
@@ -2884,7 +2868,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/roxie/",
       "status": "article",
-      "title": "Lên Đồ Roxie, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Roxie, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:31:43+07:00"
     },
     {
@@ -2913,7 +2897,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/ryoma/",
       "status": "article",
-      "title": "Lên Đồ Ryoma, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Ryoma, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:20+07:00"
     },
     {
@@ -2921,8 +2905,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/ryoma/",
       "status": "article",
-      "title": "Khắc Chế Ryoma 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-10-07T17:19:34+07:00"
+      "title": "Khắc Chế Ryoma 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
@@ -2943,7 +2927,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/sephera/",
       "status": "article",
-      "title": "Lên Đồ Sephera, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Sephera, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:05:22+07:00"
     },
     {
@@ -2951,7 +2935,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/sephera/",
       "status": "article",
-      "title": "Khắc Chế Sephera 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Sephera 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-04T09:48:07+07:00"
     },
     {
@@ -2973,7 +2957,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/sinestrea/",
       "status": "article",
-      "title": "Lên Đồ Sinestrea, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Sinestrea, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T01:01:31+07:00"
     },
     {
@@ -2981,7 +2965,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/sinestrea/",
       "status": "article",
-      "title": "Khắc Chế Sinestrea 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Sinestrea 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-04T09:17:48+07:00"
     },
     {
@@ -3003,16 +2987,16 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/skud/",
       "status": "article",
-      "title": "Lên Đồ Skud, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
-      "modified_at": "2026-12-23T23:31:43+07:00"
+      "title": "Lên Đồ Skud, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/skud/",
       "status": "article",
-      "title": "Khắc Chế Skud 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-11-03T18:11:46+07:00"
+      "title": "Khắc Chế Skud 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
@@ -3033,7 +3017,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/slimz/",
       "status": "article",
-      "title": "Lên Đồ Slimz, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Slimz, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:43:52+07:00"
     },
     {
@@ -3062,7 +3046,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/stuart/",
       "status": "article",
-      "title": "Lên Đồ Stuart, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Stuart, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:31:43+07:00"
     },
     {
@@ -3070,7 +3054,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/stuart/",
       "status": "article",
-      "title": "Khắc Chế Stuart 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Stuart 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -3092,7 +3076,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/superman/",
       "status": "article",
-      "title": "Lên Đồ Superman, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Superman, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -3121,7 +3105,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/taara/",
       "status": "article",
-      "title": "Lên Đồ Taara, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Taara, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:42:25+07:00"
     },
     {
@@ -3129,7 +3113,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/taara/",
       "status": "article",
-      "title": "Khắc Chế Taara 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Taara 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -3151,7 +3135,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/tachi/",
       "status": "article",
-      "title": "Lên Đồ Tachi, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Tachi, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:20+07:00"
     },
     {
@@ -3159,8 +3143,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/tachi/",
       "status": "article",
-      "title": "Khắc Chế Tachi 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-11-03T18:11:46+07:00"
+      "title": "Khắc Chế Tachi 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
@@ -3181,7 +3165,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/tamyn/",
       "status": "article",
-      "title": "Lên Đồ Tamyn, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Tamyn, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -3189,7 +3173,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/tamyn/",
       "status": "article",
-      "title": "Khắc Chế Tamyn 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Tamyn 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:18:52+07:00"
     },
     {
@@ -3211,7 +3195,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/teemee/",
       "status": "article",
-      "title": "Lên Đồ TeeMee, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ TeeMee, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:20+07:00"
     },
     {
@@ -3240,7 +3224,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/teeri/",
       "status": "article",
-      "title": "Lên Đồ Teeri, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Teeri, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -3269,7 +3253,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/telannas/",
       "status": "article",
-      "title": "Lên Đồ Tel'Annas, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Tel'Annas, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:05:22+07:00"
     },
     {
@@ -3277,7 +3261,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/telannas/",
       "status": "article",
-      "title": "Khắc Chế Tel'Annas 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Tel'Annas 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-26T09:44:45+07:00"
     },
     {
@@ -3299,7 +3283,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/thane/",
       "status": "article",
-      "title": "Lên Đồ Thane, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Thane, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:42:25+07:00"
     },
     {
@@ -3328,7 +3312,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/the-flash/",
       "status": "article",
-      "title": "Lên Đồ The Flash, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ The Flash, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -3357,7 +3341,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/thorne/",
       "status": "article",
-      "title": "Lên Đồ Thorne, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Thorne, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -3365,7 +3349,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/thorne/",
       "status": "article",
-      "title": "Khắc Chế Thorne 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Thorne 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:29:56+07:00"
     },
     {
@@ -3387,7 +3371,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/toro/",
       "status": "article",
-      "title": "Lên Đồ Toro, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Toro, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T01:08:31+07:00"
     },
     {
@@ -3395,7 +3379,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/toro/",
       "status": "article",
-      "title": "Khắc Chế Toro 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Toro 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:24:46+07:00"
     },
     {
@@ -3417,7 +3401,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/trieu-van/",
       "status": "article",
-      "title": "Lên Đồ Triệu Vân, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Triệu Vân, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-31T23:04:32+07:00"
     },
     {
@@ -3425,7 +3409,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/trieu-van/",
       "status": "article",
-      "title": "Khắc Chế Triệu Vân 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Triệu Vân 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -3447,7 +3431,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/tulen/",
       "status": "article",
-      "title": "Lên Đồ Tulen, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Tulen, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:42:25+07:00"
     },
     {
@@ -3455,7 +3439,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/tulen/",
       "status": "article",
-      "title": "Khắc Chế Tulen 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Tulen 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -3477,7 +3461,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/valhein/",
       "status": "article",
-      "title": "Lên Đồ Valhein, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Valhein, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:42:25+07:00"
     },
     {
@@ -3485,7 +3469,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/valhein/",
       "status": "article",
-      "title": "Khắc Chế Valhein 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Valhein 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -3507,7 +3491,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/veera/",
       "status": "article",
-      "title": "Lên Đồ Veera, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Veera, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T01:01:31+07:00"
     },
     {
@@ -3515,7 +3499,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/veera/",
       "status": "article",
-      "title": "Khắc Chế Veera 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Veera 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -3537,7 +3521,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/veres/",
       "status": "article",
-      "title": "Lên Đồ Veres, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Veres, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -3545,7 +3529,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/veres/",
       "status": "article",
-      "title": "Khắc Chế Veres 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Veres 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -3567,7 +3551,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/violet/",
       "status": "article",
-      "title": "Lên Đồ Violet, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Violet, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-31T22:19:08+07:00"
     },
     {
@@ -3575,7 +3559,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/violet/",
       "status": "article",
-      "title": "Khắc Chế Violet 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Violet 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -3597,7 +3581,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/volkath/",
       "status": "article",
-      "title": "Lên Đồ Volkath, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Volkath, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -3605,7 +3589,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/volkath/",
       "status": "article",
-      "title": "Khắc Chế Volkath 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Volkath 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -3627,7 +3611,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/wiro/",
       "status": "article",
-      "title": "Lên Đồ Wiro, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Wiro, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T01:01:31+07:00"
     },
     {
@@ -3656,7 +3640,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/wisp/",
       "status": "article",
-      "title": "Lên Đồ Wisp, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Wisp, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:45:20+07:00"
     },
     {
@@ -3685,7 +3669,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/wonder-woman/",
       "status": "article",
-      "title": "Lên Đồ Wonder Woman, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Wonder Woman, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -3693,7 +3677,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/wonder-woman/",
       "status": "article",
-      "title": "Khắc Chế Wonder Woman 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Wonder Woman 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-20T09:54:34+07:00"
     },
     {
@@ -3715,7 +3699,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/xeniel/",
       "status": "article",
-      "title": "Lên Đồ Xeniel, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Xeniel, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:48:43+07:00"
     },
     {
@@ -3744,7 +3728,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/yan/",
       "status": "article",
-      "title": "Lên Đồ Yan, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Yan, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -3752,7 +3736,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/yan/",
       "status": "article",
-      "title": "Khắc Chế Yan 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Yan 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -3774,7 +3758,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/ybneth/",
       "status": "article",
-      "title": "Lên Đồ Y’bneth, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Y’bneth, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:05:22+07:00"
     },
     {
@@ -3803,7 +3787,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/yena/",
       "status": "article",
-      "title": "Lên Đồ Yena, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Yena, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:42:25+07:00"
     },
     {
@@ -3811,8 +3795,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/yena/",
       "status": "article",
-      "title": "Khắc Chế Yena 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-10-07T17:24:58+07:00"
+      "title": "Khắc Chế Yena 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
@@ -3833,7 +3817,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/yorn/",
       "status": "article",
-      "title": "Lên Đồ Yorn, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Yorn, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T00:05:21+07:00"
     },
     {
@@ -3841,7 +3825,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/yorn/",
       "status": "article",
-      "title": "Khắc Chế Yorn 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Yorn 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -3863,7 +3847,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/yue/",
       "status": "article",
-      "title": "Lên Đồ Yue, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Yue, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:42:25+07:00"
     },
     {
@@ -3871,7 +3855,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/yue/",
       "status": "article",
-      "title": "Khắc Chế Yue 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Yue 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:28:16+07:00"
     },
     {
@@ -3893,7 +3877,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/zata/",
       "status": "article",
-      "title": "Lên Đồ Zata, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Zata, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T01:01:30+07:00"
     },
     {
@@ -3901,7 +3885,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/zata/",
       "status": "article",
-      "title": "Khắc Chế Zata 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Zata 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -3923,7 +3907,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/zephys/",
       "status": "article",
-      "title": "Lên Đồ Zephys, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Zephys, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-24T01:01:30+07:00"
     },
     {
@@ -3931,7 +3915,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/zephys/",
       "status": "article",
-      "title": "Khắc Chế Zephys 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Zephys 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-11-03T18:11:46+07:00"
     },
     {
@@ -3953,7 +3937,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/zill/",
       "status": "article",
-      "title": "Lên Đồ Zill, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Zill, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:29:34+07:00"
     },
     {
@@ -3961,7 +3945,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/zill/",
       "status": "article",
-      "title": "Khắc Chế Zill 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "title": "Khắc Chế Zill 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
       "modified_at": "2026-10-07T17:19:37+07:00"
     },
     {
@@ -3983,7 +3967,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/zip/",
       "status": "article",
-      "title": "Lên Đồ Zip, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Zip, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T22:24:25+07:00"
     },
     {
@@ -3991,8 +3975,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/zip/",
       "status": "article",
-      "title": "Khắc Chế Zip 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-11-03T18:11:46+07:00"
+      "title": "Khắc Chế Zip 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     },
     {
       "region": "VN",
@@ -4013,7 +3997,7 @@
       "kind": "guide",
       "url": "https://aov-builds.com/tuong/zuka/",
       "status": "article",
-      "title": "Lên Đồ Zuka, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026",
+      "title": "Lên Đồ Zuka, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027",
       "modified_at": "2026-12-23T23:42:25+07:00"
     },
     {
@@ -4021,8 +4005,8 @@
       "kind": "guide",
       "url": "https://aov-builds.com/khac-che/zuka/",
       "status": "article",
-      "title": "Khắc Chế Zuka 2026: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
-      "modified_at": "2026-10-07T17:28:31+07:00"
+      "title": "Khắc Chế Zuka 2027: Top Tướng Khắc Chế, Đồ Chuẩn Nhất",
+      "modified_at": "2027-01-01T09:40:49+07:00"
     }
   ],
   "heroes": [
@@ -4113,17 +4097,13 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng đòn đánh thường thứ 4 để kích hoạt nội tại Sắc Lẻm giúp hồi máu, hỗ trợ trụ đường tốt hơn khi đối đầu với các tướng mạnh đầu game như Ryoma.",
+          "tip": "Tận dụng đòn đánh thường thứ 4 để kích hoạt nội tại Sắc Lẻm giúp hồi máu, hỗ trợ trụ đường hiệu quả khi đối đầu với các tướng mạnh đầu game.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
               "source_url": "https://aov-builds.com/tuong/airi/",
               "quote": "Airi rất yếu ở giai đoạn đầu game vì vị tướng này cần đồ để có thể gây nhiều sát thương cũng như khả năng hồi phục vì vậy sự lựa chọn tốt nhất là anh em nên chọn đi solo đường tà thần Caesar. Airi rất khó để đi gank hoặc phòng thủ trước nhưng pha tấn công trong giai đoạn này nên anh em hãy tập trung farm lính thấp và ôm tru tránh giao tranh. Hãy khéo léo sử dụng đòn đánh thường thứ 4 để hồi máu từ nội tại Sắc Lẻm nhằm trụ đường. Anh em "
-            },
-            {
-              "source_url": "https://aov-builds.com/khac-che/airi/",
-              "quote": "Ryoma, Lữ Bố, Omen ở đường Caesar, Murad, Keera, Nakroth khi đi rừng, Aleister, Liliana ở đường giữa và Arum, Baldum, Gildur ở vị trí trợ thủ. Tướng Đấu Sĩ Đi Top Khắc Chế Airi Ryoma Lữ Bố Omen Ryoma Airi phải áp sát bằng Kiếm Vũ rồi mới tung được Long Kiếm , và đó chính là lúc Ryoma phản đòn tốt nhất. Chiêu 1 Thần Hành Bách Biến cho Ryoma nhảy lùi lại rồi chém một đường mạnh, vừa giãn khoảng cách vừa gây sát thương, trúng tướng địch cò"
             }
           ]
         }
@@ -4660,7 +4640,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng Ma trận thống khổ để dọn lính nhanh và đảo đường với Giày Hermes. Nếu bị ép, dùng Vách ngăn hắc ám chặn lính từ xa để bảo vệ trụ.",
+          "tip": "Sử dụng Ma trận thống khổ để dọn lính nhanh và đảo đường gank sớm với Giày Hermes nhằm tạo lợi thế quân số cho đồng đội.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -5213,7 +5193,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đầu trận nên đi cùng Mid hoặc AD để bảo kê, tránh đi lẻ do lượng máu thấp. Giữa trận hãy bám sát chủ lực để hỗ trợ nếu họ bị đối phương săn đuổi.",
+          "tip": "Đầu trận nên di chuyển cùng pháp sư hoặc xạ thủ để kiểm soát tầm nhìn rừng đối phương, tránh đi lẻ do lượng máu khởi điểm thấp.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -5807,7 +5787,7 @@
             "difficulty": null,
             "laning_phase": [
               "Né cú nhảy Găng nổi loạn: Găng nổi loạn là cách áp sát duy nhất của Skud, trúng địch còn cho hắn tốc đánh và làm cú đấm cường hóa sau đó mạnh hơn. Né được cú nhảy này, hắn chỉ còn cách chạy bộ đuổi theo bạn.",
-              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
+              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
               "Lên thêm máu nếu là tướng đỡ đòn: Nội tại Sôi máu chỉ cộng sát thương phép khi mục tiêu có ít máu tối đa hơn Skud. Tướng đường Caesar có nhiều máu sẽ tránh được phần sát thương thêm này."
             ],
             "early_item_priority": []
@@ -5843,7 +5823,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng Kiếm lưu ngân cường hóa để dọn lính nhanh và hồi phục. Sau khi đẩy đường, hãy tận dụng cổng dịch chuyển để hỗ trợ đồng đội hoặc quấy rối rừng địch.",
+          "tip": "Tích lũy nội tại để tung chiêu 1 Kiếm lưu ngân cường hóa giúp gây sát thương diện rộng và hồi phục mạnh mẽ trong giao tranh.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -6121,7 +6101,7 @@
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
-          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -6478,7 +6458,7 @@
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
-            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -6684,7 +6664,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng Tàng đao kích để cấu rỉa và hồi máu từ xa. Nếu cần hồi phục thêm, hãy dùng Liên hoàn cước khi rời giao tranh rồi mới quay lại farm tiếp.",
+          "tip": "Sử dụng Tàng đao kích để cấu rỉa và hồi máu từ xa, kết hợp chiêu 2 Liên hoàn cước để hồi phục khi rời giao tranh tạm thời.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -7234,13 +7214,17 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dùng Gió nồm để check bụi và vượt địa hình khi đi gank. Trong giao tranh, giữ khoảng cách và dùng Gió xoáy cấu rỉa để tạo khoảng trống cho AD.",
+          "tip": "Tận dụng khả năng vượt địa hình của Gió nồm để thực hiện các pha gank bất ngờ và dùng Mắt bão để hóa giải khống chế tức thì.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
               "source_url": "https://aov-builds.com/tuong/annette/",
               "quote": "Trong giai đoạn này bạn nên giữ khoảng cách với tướng địch và tận dụng tầm đánh xa của chiêu 1 Gió xoáy và chiêu 2 Gió nồm để cấu rỉa và check bụi nhằm tạo khoảng trống cũng như tạo lá chắn cho ad team bạn farm. Nếu bạn áp đảo được lane, hãy đảo đường sớm để gây áp lực cho team địch. Hãy tận dụng khả năng vượt địa hình của chiêu 2 Gió nồm để gây bất ngờ khi đi gank. Cách chơi Annette trợ thủ giai đoạn giữa game Khi game đến giai đoạn gi"
+            },
+            {
+              "source_url": "https://aov-builds.com/khac-che/annette/",
+              "quote": "Baldum, Chaugnar ở vị trí trợ thủ, Wisp, Laville, Celica ở đường Rồng, Yue ở đường giữa, Fennik khi đi rừng và Florentino ở đường Caesar. Tướng Hỗ Trợ Đi SP Khắc Chế Annette Baldum Chaugnar Baldum Khoảnh khắc nguy hiểm nhất của Annette là chiêu cuối Mắt bão , và chiêu này còn tự hoá giải khống chế ngay khi tung ra. Địa giam của Baldum lại không phải choáng: sau 0.5 giây mặt đất sụp xuống và giam giữ nạn nhân trong 3 giây, suốt thời gian"
             }
           ]
         }
@@ -7705,7 +7689,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tích 3 chấm cam nội tại bằng cách dùng Long Trảm vào không trung trước khi bùa xuất hiện để tối ưu hóa sát thương chí mạng và tốc độ farm rừng.",
+          "tip": "Đánh thường 2 lần rồi dùng chiêu 1 vào không trung để tích 3 chấm cam nội tại trước khi ăn bùa, giúp tối ưu hóa sát thương chí mạng.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -8174,7 +8158,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đợi xạ thủ địch dâng cao ăn lính mới tung Hồn trảm để tăng tỉ lệ trúng. Khi đi trợ thủ, hãy nhặt vàng từ nội tại Hậu cần thay vì tranh lính với AD.",
+          "tip": "Chờ xạ thủ địch dâng cao ăn lính rồi mới tung Hồn trảm để làm chậm và hất văng, tạo tiền đề cho đồng đội dồn sát thương.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -8550,7 +8534,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Cộng chiêu 2 Thần vật hộ thân đầu tiên để dọn lính nhanh và cấu rỉa. Tận dụng nội tại Uy dũng để chủ động trao đổi chiêu thức nhờ khả năng hồi phục.",
+          "tip": "Chủ động trao đổi chiêu thức sớm nhờ nội tại Uy dũng và dùng Thần vật hộ thân để vừa dọn lính vừa cấu rỉa máu đối phương.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -9087,7 +9071,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tích đủ 3 linh thú từ Thú kích để tối ưu hóa sát thương và hiệu ứng khống chế của Thú sổng, đồng thời giúp hồi máu tốt hơn từ nội tại.",
+          "tip": "Luôn duy trì 3 linh thú quanh người để tối đa hóa sát thương từ Thú sổng và khả năng hồi phục liên tục từ nội tại.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -9493,7 +9477,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Kéo bùa và quái nhỏ lại gần nhau để dùng Bạt Kiếm tấn công diện rộng, giúp tăng tốc độ dọn rừng và sớm đạt cấp độ 4 để đi gank.",
+          "tip": "Kéo bùa và quái nhỏ lại gần nhau để tận dụng tầm đánh rộng của Bạt Kiếm, giúp đẩy nhanh tốc độ dọn rừng đạt cấp độ 4 sớm.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -9881,7 +9865,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chủ động trao đổi chiêu thức để chuyển máu mất thành máu ảo, sau đó dùng Đạp sóng làm choáng và đánh thường để hồi lại lượng máu này.",
+          "tip": "Chủ động đổi máu với đối thủ để tận dụng cơ chế hồi máu ảo từ nội tại Biển sâu chúc phúc thông qua các đòn đánh thường.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -10251,7 +10235,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Nhập vào rừng hoặc mid có chất tướng mạnh đầu game bằng Rừng sâu bảo hộ để tạo thế lăn cầu tuyết, dùng Nốt nhạc ánh sáng để check bụi an toàn.",
+          "tip": "Sử dụng Nốt nhạc ánh sáng khi đang nhập thân để check bụi và cấu rỉa, giúp bảo vệ chủ lực an toàn trong giai đoạn đi đường.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -10672,7 +10656,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Do máu giấy và yếu đầu game, hãy giữ vị trí thấp và dùng chiêu thức tầm xa để farm lính an toàn, tránh dâng cao để không bị rừng địch gank.",
+          "tip": "Giữ vị trí an toàn phía sau và sử dụng kỹ năng tầm xa để dọn lính, tránh dâng cao do lượng máu giấy dễ bị sát thủ bắt lẻ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -11117,17 +11101,17 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng khả năng xuyên tường mới của chiêu 1 để tạo đột biến. Đầu trận hãy ra mid hỗ trợ đẩy lính và hất ngược đối phương để lấy lợi thế sớm.",
+          "tip": "Tận dụng khả năng dùng chiêu 1 xuyên tường để tạo đột biến và dùng Địa giam để khắc chế các chiêu thức tự giải khống chế.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
-              "source_url": "https://aov-builds.com/tuong/baldum/",
-              "quote": "Trong giai đoạn đầu game nếu bạn đi sp hãy chạy ra mid trước hỗ trợ đẩy lính nhanh cũng như khống chế, hất ngược tướng đường giữa đối phương nhằm tạo lợi thế cho pháp sư bên mình ăn mạng cũng như đi gank sớm. Vì Baldum có lượng máu lớn ngay từ những cấp độ đầu nên bạn có thể thoải mái kiểm soát khu vực cánh sông và quấy rối hoặc gọi đội cướp bùa trong rừng địch. Cách chơi Baldum trợ thủ giai đoạn giữa game Khi tới giữa trận thì Baldum t"
-            },
-            {
               "source_url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-10-12-2026/",
               "quote": "Baldum Lý do chỉnh sửa: “ Baldum đã thể hiện khả năng chịu sát thương và khống chế rất tốt và lần này chúng tôi sẽ tăng nhẹ tiếp sát thương của chiêu 2. “ Chỉnh cụ thể: Chiêu 1: ST thêm: Tối ưu hóa trải nghiệm chiêu, giờ đây có thể dùng chiêu 1 tấn công kẻ địch xuyên tường. Chiêu 2: Sát thương cơ bản 50 (+10/cấp chiêu)(+0.4 công vật lý)(+0.15 giáp) -> 60 (+12/cấp chiêu"
+            },
+            {
+              "source_url": "https://aov-builds.com/khac-che/baldum/",
+              "quote": "Thane, Toro ở đường trên, Gildur, Alice, Arum khi trợ thủ, Aleister ở đường giữa và Violet, Slimz, Lindis ở đường rồng. Tướng Đi Top Khắc Chế Baldum Thane Toro Thane Thane là cái tên xuất hiện ở cả ba bảng khắc chế khi nhắc tới Baldum . Chiêu cuối Excalibur gây sát thương chuẩn kèm 15% máu đã mất của mục tiêu, nên lượng giáp dày của Baldum không giúp được gì. Trong lúc tung chiêu, Thane nhận 20% miễn thương, không thể bị ngăn cản và hồi"
             }
           ]
         }
@@ -11751,7 +11735,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng Sa mạc thần thú để chở đồng đội đi gank bất ngờ từ khoảng cách xa. Đầu trận hãy ép đường mạnh nhờ bộ chiêu thức khỏe nhưng cần chú ý rừng địch.",
+          "tip": "Sử dụng Sa mạc thần thú để chở đồng đội di chuyển tốc độ cao từ giữa game, tạo ra các pha bắt lẻ hoặc ép giao tranh bất ngờ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -12301,7 +12285,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Bắt đầu từ bùa xanh để hồi năng lượng. Kéo quái lại gần để dùng chiêu 2 trúng cả bùa và bọ cánh cứng. Tận dụng chiêu 1 tái kích hoạt hoặc chiêu 2 để nhảy vượt địa hình giúp dọn rừng nhanh nhất.",
+          "tip": "Bắt đầu từ bùa xanh để hồi năng lượng. Kéo quái lại gần để dùng chiêu 2 trúng cả bùa và bọ cánh cứng. Tận dụng chiêu 1 tái kích hoạt hoặc chiêu 2 để vượt địa hình, tối ưu tốc độ dọn rừng.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -12904,7 +12888,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng sức mạnh đầu và giữa game để đánh chủ động, ép đường liên tục. Nếu có lợi thế, hãy nhanh chóng đảo đường hỗ trợ các lane khác sau khi đã tạo đủ khoảng trống tại đường Tà thần.",
+          "tip": "Tận dụng sức mạnh đầu và giữa game để ép đường Tà thần. Đánh chủ động để hạ gục địch hoặc tạo khoảng trống đảo đường hỗ trợ đồng đội.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -13561,7 +13545,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm lính và quái ở đầu trận vì cần 3-4 món đồ mới phát huy sức mạnh. Sử dụng chiêu thức để kích hoạt đòn đánh thường cường hóa giúp dọn lính nhanh và lướt qua các bãi quái để tăng cơ động.",
+          "tip": "Tập trung farm lính và quái đến khi có 3-4 món đồ. Dùng chiêu thức để kích hoạt đòn đánh thường cường hóa giúp dọn lính nhanh và lướt qua các bãi quái để tăng cơ động.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -20034,7 +20018,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Nên giữ vị trí an toàn sau lính để buff máu bảo kê xạ thủ. Có thể buff sẵn chiêu 1 Trao Lương Duyên cho đồng đội để tối ưu hóa khả năng làm kinh tế và kiểm soát nhịp độ thay vì đánh quá hổ báo đầu game.",
+          "tip": "Tập trung làm kinh tế và giữ vị trí an toàn sau lính để buff máu bảo kê xạ thủ. Có thể buff sẵn chiêu 1 Trao Lương Duyên cho đồng đội để tối ưu khả năng hỗ trợ thay vì chơi quá hổ báo đầu game.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -20462,7 +20446,7 @@
           }
         },
         {
-          "tip": "Gồng chiêu 1 để lấy miễn khống khi lướt vào, sau đó dùng chiêu 2 rồi thả tay ngay để hồi máu và lấy đòn đánh cường hóa. Tận dụng nội tại để đánh xuyên thấu tầm xa và gây sát thương đau hơn.",
+          "tip": "Gồng chiêu 1 để lấy miễn khống khi lướt vào, sau đó dùng chiêu 2 rồi thả tay ngay để hồi máu và lấy đòn đánh cường hóa từ nội tại. Đòn đánh này có tầm xa và xuyên thấu mạnh hơn.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -21069,7 +21053,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Khi đi rừng, hãy đứng giữa bãi quái dùng chiêu 2 gây 2 lần sát thương phép diện rộng để dọn rừng nhanh. Tận dụng nội tại gây thêm sát thương sau mỗi lần tung chiêu phối hợp với trang bị Cung Bão Tố.",
+          "tip": "Khi đi rừng, hãy đứng giữa bãi quái dùng chiêu 2 gây 2 lần sát thương phép diện rộng để dọn rừng nhanh. Tận dụng Cung Bão Tố để cướp 30% tốc chạy của địch khi dùng Trừng Trị.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -25078,7 +25062,7 @@
             "difficulty": null,
             "laning_phase": [
               "Né cú nhảy Găng nổi loạn: Găng nổi loạn là cách áp sát duy nhất của Skud, trúng địch còn cho hắn tốc đánh và làm cú đấm cường hóa sau đó mạnh hơn. Né được cú nhảy này, hắn chỉ còn cách chạy bộ đuổi theo bạn.",
-              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
+              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
               "Lên thêm máu nếu là tướng đỡ đòn: Nội tại Sôi máu chỉ cộng sát thương phép khi mục tiêu có ít máu tối đa hơn Skud. Tướng đường Caesar có nhiều máu sẽ tránh được phần sát thương thêm này."
             ],
             "early_item_priority": []
@@ -25443,7 +25427,7 @@
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
-          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -25862,7 +25846,7 @@
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
-            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -26201,7 +26185,7 @@
         },
         {
           "source_url": "https://aov-builds.com/tuong/flowborn/",
-          "quote": "Lên Đồ Flowborn, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026"
+          "quote": "Lên Đồ Flowborn, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027"
         },
         {
           "source_url": "https://rovguide.com/th/heroes/flowborn-archer",
@@ -26362,7 +26346,7 @@
         "trending_region": [
           {
             "source_url": "https://aov-builds.com/tuong/flowborn/",
-            "quote": "Lên Đồ Flowborn, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026"
+            "quote": "Lên Đồ Flowborn, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027"
           }
         ],
         "regional_stats": [
@@ -26722,7 +26706,7 @@
         },
         {
           "source_url": "https://aov-builds.com/tuong/flowborn-phep/",
-          "quote": "Lên Đồ Flowborn Phép, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026"
+          "quote": "Lên Đồ Flowborn Phép, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027"
         },
         {
           "source_url": "https://rovguide.com/th/heroes/flowborn-mage",
@@ -26879,7 +26863,7 @@
         "trending_region": [
           {
             "source_url": "https://aov-builds.com/tuong/flowborn-phep/",
-            "quote": "Lên Đồ Flowborn Phép, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2026"
+            "quote": "Lên Đồ Flowborn Phép, Build Bảng Ngọc, Cách Chơi Mạnh Nhất S4 2027"
           }
         ],
         "regional_stats": [
@@ -28978,7 +28962,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng sải tay dài của chiêu 1 để cấu rỉa và tích nội tại Dấu Ấn giúp hồi máu. Khi dùng chiêu cuối, hãy cẩn thận vì Heino sẽ đứng bất động 1.5 giây, dễ bị các tướng như Lauriel trừng phạt bằng sát thương vùng.",
+          "tip": "Tận dụng sải tay dài của chiêu 1 để cấu rỉa và đè đường sớm. Xen kẽ đòn đánh thường để tích Dấu Ấn giúp hồi phục và tăng sát thương. Lưu ý Heino sẽ đứng yên 1.5 giây khi dùng chiêu cuối, dễ bị các tướng như Lauriel trừng phạt.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -29362,7 +29346,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đầu trận nên hỗ trợ đường giữa dọn lính và hồi máu trước khi quay lại bảo vệ xạ thủ. Sử dụng chiêu 2 để quấy rối quá trình farm của đối phương và liên tục dùng chiêu 1 để duy trì lượng máu cho đồng đội.",
+          "tip": "Đầu trận nên hỗ trợ đường giữa dọn lính và hồi máu trước khi về bảo vệ xạ thủ. Sử dụng chiêu 2 để quấy rối đối phương farm và liên tục dùng chiêu 1 để duy trì lượng máu cho đồng đội trong giai đoạn đi đường.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -29712,17 +29696,13 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dọn lính nhanh bằng chiêu 1 để đạt cấp 2 rồi đảo gank đường Caesar. Combo chiêu 2 tăng tốc kết hợp xả chiêu 1 liên tục tạo áp lực solo cực mạnh, nhưng cần giữ khoảng cách để tránh bị Raz áp sát nhanh.",
+          "tip": "Dọn lính nhanh bằng chiêu 1 để đạt cấp 2 rồi đảo gank đường Caesar. Tận dụng tốc độ từ chiêu 2 để trở lại đường giữa kịp thời. Combo chiêu 2 kết hợp xả chiêu 1 liên tục giúp Iggy áp đảo hầu hết đối thủ ở cấp độ đầu.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
               "source_url": "https://aov-builds.com/tuong/iggy/",
               "quote": "Mở đầu trận đấu bạn hãy dọn lính thật nhanh bằng chiêu 1 Hỏa Vũ để lên cấp độ 2 rồi đảo lane đi gank luôn vì chỉ cần combo 2 chiêu của Iggy đã rất mạnh. Tốt nhất là hãy đi gank top (đường Caesar) trước sẽ dễ có mạng hơn rồi tận dụng tốc độ di chuyển cao từ chiêu 2 Hỏa Tốc để trở về dọn lính mid nhanh. Trong những level đầu, chỉ cần combo chiêu 2 Hỏa Tốc rồi xả chiêu 1 Hỏa Vũ liên tục thì rất ít tướng nào có thể solo với Iggy . Cách chơi"
-            },
-            {
-              "source_url": "https://aov-builds.com/khac-che/iggy/",
-              "quote": "Raz, Tulen, Zata, D’Arcy, Preyta ở đường giữa, Paine, Aoi trong rừng và Helen, Enzo ở vị trí trợ thủ. Tướng Pháp Sư Đi Mid Khắc Chế Iggy Raz Tulen Zata D'arcy Preyta Raz Iggy an toàn chừng nào còn giữ được khoảng cách, và Raz là tướng xóa khoảng cách nhanh bậc nhất: một cú Cú Đấm Thăng Hoa áp sát kèm hất tung, một cú Tả Xung Hữu Đột xô hắn ra sau, xen giữa là bước lách tốc độ cao từ nội tại Đấm Và Lách . Cách chạy duy nhất của Iggy là p"
             }
           ]
         }
@@ -30281,7 +30261,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung dọn lính nhanh bằng Hỏa Cầu để đảo đường hỗ trợ đồng đội ăn Rồng và Caesar sớm. Trong giao tranh, hãy tận dụng khả năng gây sát thương diện rộng mạnh mẽ để áp đảo đội hình địch.",
+          "tip": "Tập trung dọn lính nhanh bằng chiêu 1 và đảo đường liên tục từ giữa game. Kiểm soát tốt khu vực Rồng và Caesar để tổ chức ăn mục tiêu sớm, tạo lợi thế áp đảo nhờ khả năng giao tranh tổng mạnh mẽ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -30743,17 +30723,13 @@
       ],
       "pro_tips": [
         {
-          "tip": "Ưu tiên farm đạt cấp 4 thay vì đảo lane sớm. Sử dụng chiêu cuối Thần trận để hỗ trợ giao tranh từ xa và lấy tầm nhìn. Cẩn thận với Lauriel vì cô ấy có thể lướt né Quả cầu ánh sáng dễ dàng.",
+          "tip": "Ưu tiên farm lính an toàn để đạt cấp 4. Khi có Thần trận, hãy tập trung quan sát bản đồ nhỏ để hỗ trợ giao tranh từ xa thay vì đảo lane sớm, giúp tối ưu hóa hiệu quả của chiêu cuối trong combat.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
               "source_url": "https://aov-builds.com/tuong/ilumia/",
               "quote": "Trong giai đoạn đầu game vì chất tướng của Ilumia mạnh mẽ trong combat nhưng lại không hiệu quả trong các pha gank lẻ nên bạn nên tập trung vào việc farm lính và kiểm soát đường để nhanh chóng lên level 4. Sau khi có chiêu 3 Thần trận thì bạn có thể vừa farm lính vừa tham gia các giao tranh từ xa sẽ tốt hơn việc bạn đảo lane sớm. Hãy luôn quan sát bản đồ nhỏ để phát hiện nơi nào có combat đề kịp thời hỗ trợ đồng đội bằng chiêu cuối. Các"
-            },
-            {
-              "source_url": "https://aov-builds.com/khac-che/ilumia/",
-              "quote": "Lauriel ở đường giữa, Rourke khi đi rừng, Richter, Kil’Groth ở đường Caesar, Chaugnar, Toro ở vị trí trợ thủ và Laville ở đường Rồng. Tướng Pháp Sư Đi Mid Khắc Chế Ilumia Lauriel Lauriel Ilumia gây khống chế chủ yếu bằng Quả cầu ánh sáng , một quả cầu bay theo hướng chỉ định, và Lauriel có Đôi Cánh Thuần Khiết để lướt khỏi đường bay đó. Chiêu lướt này trúng địch còn giảm hồi chiêu, và khi đứng trong pháp trận Đại Phán Xét Lauriel hồi ch"
             }
           ]
         }
@@ -31195,17 +31171,13 @@
       ],
       "pro_tips": [
         {
-          "tip": "Bắn chiêu 1 xuyên qua hàng lính để dọn đường nhanh nhất. Tí Nị sẽ vồ mục tiêu nếu chiêu 1 trúng tướng địch đứng lẻ. Tránh đối đầu trực diện với Arum vì cô ấy có thể khóa chặt Ishar, vô hiệu hóa khả năng điều khiển Tí Nị.",
+          "tip": "Dọn lính nhanh bằng cách bắn chiêu 1 xuyên qua cả hàng lính. Tận dụng Tí Nị để gây thêm sát thương khi chiêu thức trúng tướng địch đứng lẻ, lưu ý máu và giáp của Tí Nị tỷ lệ thuận với công phép của bạn.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
               "source_url": "https://aov-builds.com/tuong/ishar/",
               "quote": "Đi đường giữa, Ishar dọn lính chủ yếu bằng chiêu 1 Đá Ma Thuật : viên đá gây sát thương phép trên đường bay và dựng nấm hương phát nổ sau lưng mục tiêu đầu tiên. Hãy bắn sao cho viên đá đi xuyên qua cả hàng lính để dọn đợt lính nhanh hơn. Nội tại Tí Nị tự động triệu hồi Tí Nị trợ chiến bám theo bạn, với máu và giáp tính theo sát thương phép của chủ nhân. Khi viên đá trúng pháp sư địch đứng lẻ, Tí Nị sẽ nhảy vồ tới gây thêm sát thương ph"
-            },
-            {
-              "source_url": "https://aov-builds.com/khac-che/ishar/",
-              "quote": "Arum ở vị trí trợ thủ, Teeri, Fennik ở đường Rồng, Lauriel, Azzen’Ka, Zata ở đường giữa, Murad khi đi rừng và Errol ở đường Caesar. Tướng Hỗ Trợ Đi SP Khắc Chế Ishar Arum Arum Thú khốn cho Arum lướt tới trói buộc mục tiêu: suốt thời gian đó cả hai bất động hoàn toàn, và mọi sát thương một bên gánh chịu đều truyền sang bên còn lại. Nếu người bị trói là Ishar , cô không thể tung Sa Bàn Ma Thuật hay Khiên Ma Thuật , còn mỗi cú đấm Tí Nị gi"
             }
           ]
         }
@@ -33634,7 +33606,7 @@
             "difficulty": null,
             "laning_phase": [
               "Né cú nhảy Găng nổi loạn: Găng nổi loạn là cách áp sát duy nhất của Skud, trúng địch còn cho hắn tốc đánh và làm cú đấm cường hóa sau đó mạnh hơn. Né được cú nhảy này, hắn chỉ còn cách chạy bộ đuổi theo bạn.",
-              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
+              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
               "Lên thêm máu nếu là tướng đỡ đòn: Nội tại Sôi máu chỉ cộng sát thương phép khi mục tiêu có ít máu tối đa hơn Skud. Tướng đường Caesar có nhiều máu sẽ tránh được phần sát thương thêm này."
             ],
             "early_item_priority": []
@@ -33825,7 +33797,7 @@
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
-          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -34026,7 +33998,7 @@
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
-            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -36958,7 +36930,7 @@
           }
         },
         {
-          "tip": "Khi ở dạng người, nếu Chiêu 1 trúng từ hai tướng địch trở lên, hãy đánh thường ngay lập tức để kích hoạt đòn đánh cường hóa gây thêm sát thương theo phần trăm máu tối đa của mục tiêu.",
+          "tip": "Ở dạng người, nếu chiêu 1 trúng từ 2 tướng địch trở lên, hãy đánh thường ngay để kích hoạt sát thương theo phần trăm máu tối đa. Khi ở dạng cáo, đánh thường một lần sau khi áp sát để tối ưu hóa chuỗi sát thương.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -43407,7 +43379,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng chiêu 1 và 2 để lướt xuyên địa hình, giúp tối ưu thời gian dọn rừng và đạt cấp 4 sớm hơn đối thủ để đi gank hiệu quả.",
+          "tip": "Tận dụng tối đa độ cơ động từ chiêu 1 và chiêu 2 để lướt xuyên địa hình trong rừng, giúp rút ngắn thời gian di chuyển và tăng tốc độ dọn quái để đạt cấp độ 4 sớm hơn đối thủ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -44606,7 +44578,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Nên khởi đầu ở bùa xanh do tốn năng lượng. Giai đoạn đầu rất yếu nên cần đánh thấp, tập trung farm đạt cấp 4 trước khi đi gank.",
+          "tip": "Giai đoạn đầu trận nên khởi đầu ở bùa xanh để giải quyết vấn đề tiêu tốn năng lượng cao. Nếu đi đường, hãy giữ vị trí an toàn và tập trung farm cho đến khi đạt cấp độ 4 thay vì giao tranh sớm.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -47618,7 +47590,7 @@
             "difficulty": null,
             "laning_phase": [
               "Né cú nhảy Găng nổi loạn: Găng nổi loạn là cách áp sát duy nhất của Skud, trúng địch còn cho hắn tốc đánh và làm cú đấm cường hóa sau đó mạnh hơn. Né được cú nhảy này, hắn chỉ còn cách chạy bộ đuổi theo bạn.",
-              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
+              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
               "Lên thêm máu nếu là tướng đỡ đòn: Nội tại Sôi máu chỉ cộng sát thương phép khi mục tiêu có ít máu tối đa hơn Skud. Tướng đường Caesar có nhiều máu sẽ tránh được phần sát thương thêm này."
             ],
             "early_item_priority": []
@@ -47821,7 +47793,7 @@
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
-          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -48038,7 +48010,7 @@
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
-            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -50984,7 +50956,7 @@
             "difficulty": null,
             "laning_phase": [
               "Né cú nhảy Găng nổi loạn: Găng nổi loạn là cách áp sát duy nhất của Skud, trúng địch còn cho hắn tốc đánh và làm cú đấm cường hóa sau đó mạnh hơn. Né được cú nhảy này, hắn chỉ còn cách chạy bộ đuổi theo bạn.",
-              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
+              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
               "Lên thêm máu nếu là tướng đỡ đòn: Nội tại Sôi máu chỉ cộng sát thương phép khi mục tiêu có ít máu tối đa hơn Skud. Tướng đường Caesar có nhiều máu sẽ tránh được phần sát thương thêm này."
             ],
             "early_item_priority": []
@@ -51233,7 +51205,7 @@
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
-          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -51508,7 +51480,7 @@
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
-            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -64907,7 +64879,7 @@
             "difficulty": null,
             "laning_phase": [
               "Né cú nhảy Găng nổi loạn: Găng nổi loạn là cách áp sát duy nhất của Skud, trúng địch còn cho hắn tốc đánh và làm cú đấm cường hóa sau đó mạnh hơn. Né được cú nhảy này, hắn chỉ còn cách chạy bộ đuổi theo bạn.",
-              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
+              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
               "Lên thêm máu nếu là tướng đỡ đòn: Nội tại Sôi máu chỉ cộng sát thương phép khi mục tiêu có ít máu tối đa hơn Skud. Tướng đường Caesar có nhiều máu sẽ tránh được phần sát thương thêm này."
             ],
             "early_item_priority": []
@@ -65106,7 +65078,7 @@
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
-          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -65323,7 +65295,7 @@
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
-            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -68781,7 +68753,7 @@
             "difficulty": null,
             "laning_phase": [
               "Né cú nhảy Găng nổi loạn: Găng nổi loạn là cách áp sát duy nhất của Skud, trúng địch còn cho hắn tốc đánh và làm cú đấm cường hóa sau đó mạnh hơn. Né được cú nhảy này, hắn chỉ còn cách chạy bộ đuổi theo bạn.",
-              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
+              "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn.",
               "Lên thêm máu nếu là tướng đỡ đòn: Nội tại Sôi máu chỉ cộng sát thương phép khi mục tiêu có ít máu tối đa hơn Skud. Tướng đường Caesar có nhiều máu sẽ tránh được phần sát thương thêm này."
             ],
             "early_item_priority": []
@@ -68988,7 +68960,7 @@
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
-          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+          "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
         },
         {
           "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -69209,7 +69181,7 @@
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
-            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng dần tốc chạy đến 40% sau 3 giây rồi mới giảm. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
+            "quote": "Rút sớm khi thấy găng sáng: Găng cuồng bạo tăng ngay 20-40% tốc chạy (theo cấp chiêu), sau 3 giây mới giảm dần. Đừng đợi hắn chạy đến sát mới lùi; hãy giãn khoảng cách ngay khi hắn bật chiêu để cú đấm cường hóa kèm làm chậm không chạm tới bạn."
           },
           {
             "source_url": "https://aov-builds.com/khac-che/skud/",
@@ -69302,7 +69274,7 @@
       "kind": "synthesized",
       "provenance": "ai",
       "idea": "Tập trung farm lính thấp và ôm trụ trong giai đoạn đầu để chờ trang bị, tránh giao tranh trực diện khi chưa đủ sát thương.",
-      "counter": "Sử dụng Ryoma dùng Thần Hành Bách Biến để vừa lùi vừa gây sát thương khi Airi áp sát bằng Kiếm Vũ.",
+      "counter": "Sử dụng Ryoma để phản đòn bằng Thần Hành Bách Biến ngay khi Airi áp sát, giữ khoảng cách và cấu rỉa liên tục.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/airi/",
@@ -69315,42 +69287,42 @@
       ]
     },
     {
-      "hero_id": "aleister",
+      "hero_id": "amily",
       "region": "VN",
-      "lane": "mid",
-      "published_at": "2026-12-23T23:03:44+07:00",
+      "lane": "top",
+      "published_at": "2027-01-01T09:40:49+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Liên tục đảo đường gank bằng Giày Hermes sau khi dọn lính nhanh với Ma trận thống khổ.",
-      "counter": "Dùng Ilumia sử dụng Thần trận để làm choáng và ngắt chiêu cuối của Aleister từ khoảng cách xa.",
+      "idea": "Tận dụng khả năng hồi phục từ chiêu 1 và chiêu 2 để trụ đường, chỉ tham gia giao tranh lớn khi đã có chiêu cuối.",
+      "counter": "Chọn Florentino để gây sát thương chuẩn và miễn khống chế trong 5 giây, vô hiệu hóa cú đá hất văng của Amily.",
       "citations": [
         {
-          "source_url": "https://aov-builds.com/tuong/aleister/",
-          "quote": "Bạn hãy nâng cấp và sử dụng chiêu 2 Ma trận thống khổ để farm lính nhanh, liên tục đẩy cao đường để tạo khoảng trống đi gank cho các lane khác. Nếu lane của bạn khá thoải mái hãy lên Giày Hermes để đảo đường đi gank liên tục để tạo lợi thế cho team còn nếu bị đì lane thì hãy dùng chiêu 1 Vách ngăn hắc ám để chặn lính và farm bằng chiêu 2 Giày Hermes tránh trụ bị mất quá sớm. Cách chơi Aleister đi mid giai đoạn giữa game Sau khi Aleister"
+          "source_url": "https://aov-builds.com/tuong/amily/",
+          "quote": "Amily là một tướng khá yếu trong giai đoạn đầu trận đấu vì vậy bạn nên tập trung farm lính và đừng đẩy quá cao tránh bị rừng team địch gank. Hãy khéo léo sử dụng chiêu 1 Tàng đao kích để cấu rỉa, khống chế địch và phục hồi máu cho Amily . Nếu bạn farm xong lính có thể chạy khỏi giao tranh để tận dụng khả năng hồi máu đến từ chiêu 2 Liên hoàn cước rồi quay lại farm tiếp. Cách chơi Amily đi top giai đoạn giữa game Khi trận đấu đã tiến tới"
         },
         {
-          "source_url": "https://aov-builds.com/khac-che/aleister/",
-          "quote": "Ilumia, Dirak, Điêu Thuyền, Azzen’Ka ở đường giữa, Wonder Woman, Richter ở đường Caesar và Lumburr, Gildur, Zip ở vị trí trợ thủ. Tướng Pháp Sư Đi Mid Khắc Chế Aleister Ilumia Dirak Điêu Thuyền Azzen'Ka Ilumia Ngục tù vĩnh hằng buộc Aleister đứng yên niệm chú, và đó là lúc Ilumia trừng phạt hắn từ xa. Thần trận triệu hồi pháp trận ngay vị trí của tất cả tướng địch rồi làm choáng, nên dù Aleister đang nhốt đồng đội bạn ở đâu, Ilumia vẫn "
+          "source_url": "https://aov-builds.com/khac-che/amily/",
+          "quote": "Florentino, Bolt Baron, Bijan ở đường Caesar, Fennik khi đi rừng, Aleister, Liliana ở đường giữa, Thane, Y’bneth, Baldum ở vị trí trợ thủ và Hayate, Slimz ở đường Rồng. Tướng Đấu Sĩ Đi Top Khắc Chế Amily Florentino Bolt Baron Bijan Florentino Florentino thắng Amily nhờ hai thứ: khống chế không giữ được hắn và sát thương chuẩn. Trong 5 giây Quyết đấu của Tài hoa , Florentino miễn nhiễm mọi khống chế, nên cú đá hất văng thứ hai của Liên h"
         }
       ]
     },
     {
-      "hero_id": "alice",
+      "hero_id": "arum",
       "region": "VN",
       "lane": "support",
-      "published_at": "2026-12-23T22:24:25+07:00",
+      "published_at": "2027-01-01T09:40:49+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Kiểm soát tầm nhìn khu vực rừng đối phương sau khi dọn lính đường giữa để hỗ trợ đồng đội.",
-      "counter": "Sử dụng Toro với nội tại miễn khống để không bị ngắt chiêu bởi choáng hoặc câm lặng của Alice.",
+      "idea": "Chủ động xâm lăng rừng đối phương ngay từ cấp độ 1 nhờ khả năng hồi phục mạnh mẽ khi có 3 linh thú quanh người.",
+      "counter": "Sử dụng Zip để hút đồng đội bị Arum trói vào bụng, cung cấp lá chắn và miễn thương để hóa giải pha dồn sát thương.",
       "citations": [
         {
-          "source_url": "https://aov-builds.com/tuong/alice/",
-          "quote": "Ở đầu trận đấu thì Alice nên kiểm soát tốt đường giữa hoặc bảo vệ ad nếu đi hỗ trợ, sau khi dọn xong lính thì có thể đảo ra phần rừng nhằm kiểm soát tầm nhìn và xác định vị trí của rừng đối phương, bạn hãy tránh đi lẻ vì giai đoạn này máu của Alice khá giấy. Cách chơi Alice giai đoạn giữa game Trong giai đoạn này nếu chủ lực của team bạn bị săn nhiều hãy tiếp tục đi theo để hỗ trợ bảo vệ để chủ lực được farm. Còn nếu ad team bạn đã cứng"
+          "source_url": "https://aov-builds.com/tuong/arum/",
+          "quote": "Bước vào trận đấu Arum khá là cứng cáp và sở hữu một lượng sát thương ổn vì thế bạn nên đánh theo thế chủ động và tấn công, trao đổi chiêu thức với địch thủ liên tục. Hãy sử dụng chiêu 1 Thú kích để cấu rỉa địch và tích lũy linh thú, sau khi có được 3 linh thú hãy sử dụng chiêu 2 Thú sổng để công kích đối phương sẽ tạo ra lượng dame lớn và hiệu ứng cực khó chịu. Bạn cũng có thể tích lũy linh thú và dùng nó để hồi máu từ nội tại Linh thú"
         },
         {
-          "source_url": "https://aov-builds.com/khac-che/alice/",
-          "quote": "Toro, Chaugnar, Enzo ở vị trí trợ thủ, Violet, Laville ở đường Rồng, Krixi, Yue, Zata ở đường giữa, Aoi, Murad, Keera khi đi rừng và Rourke, Lữ Bố ở đường Caesar. Tướng Hỗ Trợ Đi SP Khắc Chế Alice Toro Chaugnar Enzo Toro Nội tại Mình đồng da sắt cho Toro miễn khống mỗi khi đang tung chiêu, nên cú choáng của Vụ nổ thời không hay vùng câm lặng của Dòng chảy thời không không thể cắt ngang pha húc của Sừng trâu hay chuỗi ba cú dậm của Đại đ"
+          "source_url": "https://aov-builds.com/khac-che/arum/",
+          "quote": "Zip, Baldum ở vị trí trợ thủ và Ilumia ở đường giữa. Tướng Hỗ Trợ Đi SP Khắc Chế Arum Zip Baldum Zip Khi Arum dùng Thú khốn trói một đồng đội, cả đội cô sẽ dồn sát thương vào người đang bị giữ. Zip đáp trả bằng Khí Thôn : sau 1 giây Zip mở không gian hút đồng đội lân cận trong 4 giây, đồng đội trong phạm vi được nhận lá chắn và miễn thương, còn sát thương Zip gánh chịu được truyền vào lá chắn đó. Trong lúc hút, Zip miễn khống chế nên cú"
         }
       ]
     },
@@ -69361,8 +69333,8 @@
       "published_at": "2026-12-26T19:21:37+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Khởi đầu vòng rừng tại bùa xanh để tối ưu năng lượng và giảm hồi chiêu, kết hợp chiêu 2 tấn công đa mục tiêu cùng lúc để đạt cấp độ 4 sớm nhất.",
-      "counter": "Sử dụng Triệu Vân để hóa giải các hiệu ứng làm chậm và đẩy lùi từ chiêu cuối của Billow nhờ nội tại giải khống liên tục.",
+      "idea": "Khởi đầu vòng rừng tại bùa xanh để tối ưu năng lượng, dùng chiêu 2 dọn hai mục tiêu cùng lúc và vượt địa hình bằng chiêu 1 để đạt cấp 4 sớm nhất.",
+      "counter": "Sử dụng Triệu Vân để giải khống chế từ chiêu cuối của Billow hoặc dùng Rourke, Enzo để đối đầu trực diện trong rừng.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/billow/",
@@ -69381,8 +69353,8 @@
       "published_at": "2026-12-23T23:03:44+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Phát huy lợi thế đấu sĩ mạnh đầu game để ép đường Tà thần, tạo áp lực buộc đối phương phải rút lui hoặc gọi viện trợ, mở ra cơ hội đảo đường gank.",
-      "counter": "Dùng Florentino để tận dụng hai lớp miễn khống chế từ nội tại và chiêu cuối, vô hiệu hóa chuỗi combo hất tung và làm choáng của Biron.",
+      "idea": "Phát huy lợi thế đấu sĩ mạnh đầu game tại đường Tà Thần, liên tục tạo sức ép để lấy trụ hoặc di chuyển hỗ trợ các đường khác khi đối phương bị găm cụm.",
+      "counter": "Sử dụng Florentino với khả năng miễn khống từ nội tại và chiêu cuối để né chuỗi combo hất tung, làm choáng của Biron.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/biron/",
@@ -69401,8 +69373,8 @@
       "published_at": "2026-12-24T00:45:20+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Lối chơi tập trung tích lũy tài nguyên đến cuối trận, sử dụng chiêu thức chủ yếu để kích hoạt nội tại đánh thường cường hóa nhằm tối ưu tốc độ farm.",
-      "counter": "Chọn Qi để khắc chế nhờ khả năng khống chế cứng liên tục, dễ dàng bắt bài Bolt Baron khi hắn hết 1.5 giây miễn khống từ chiêu cuối.",
+      "idea": "Lối chơi tập trung tích lũy tài nguyên đến cuối trận, sử dụng kỹ năng chủ yếu để kích hoạt nội tại đánh thường cường hóa nhằm tối ưu tốc độ farm.",
+      "counter": "Dùng Qi để hất tung và đẩy lùi Bolt Baron vào địa hình, tận dụng sơ hở khi hắn không trong trạng thái miễn khống của chiêu cuối.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/bolt-baron/",
@@ -69415,82 +69387,86 @@
       ]
     },
     {
-      "hero_id": "dyadia",
+      "hero_id": "elsu",
       "region": "VN",
-      "lane": "support",
-      "published_at": "2026-12-23T22:24:25+07:00",
-      "kind": "synthesized",
-      "provenance": "ai",
-      "idea": "Tập trung bảo kê xạ thủ và tích lũy kinh tế thay vì giao tranh sớm, sử dụng chiêu 1 buff sẵn cho đồng đội để duy trì nhịp độ.",
-      "counter": "Sử dụng các tướng có khả năng dồn sát thương nhanh để hạ gục Dyadia khi cô đang đứng sau buff máu cho đồng đội.",
-      "citations": [
-        {
-          "source_url": "https://aov-builds.com/tuong/dyadia/",
-          "quote": "Mặc dù Dyadia có thể chơi theo lối full sát thương phép nhưng vị trí phù hợp nhất vẫn là đi hỗ trợ vì nếu đi mid thì không biết dùng chiêu 1 Trao Lương Duyên vào đâu. Khi đi đường với xạ thủ, bạn nên tập trung vào việc kiểm soát nhịp độ trận đấu và làm kinh tế chứ không nên quá hổ báo vào thời điểm đầu game. Bạn hãy luôn giữ vị trí an toàn đằng sau lính rồi buff máu và bảo kê cho AD. Bạn có thể buff sẵn chiêu 1 Trao Lương Duyên cho xạ t"
-        }
-      ]
-    },
-    {
-      "hero_id": "edras",
-      "region": "VN",
-      "lane": "top",
-      "published_at": "2026-12-23T22:24:25+07:00",
-      "kind": "synthesized",
-      "provenance": "ai",
-      "idea": "Sử dụng chiêu 1 tích lực để lấy miễn khống lướt vào giao tranh, kết hợp chiêu 2 và đánh thường cường hóa để cấu rỉa tầm xa.",
-      "counter": "Sử dụng Marja để né tránh sát thương vật lý từ chiêu thức của Edras và đáp trả bằng khả năng hồi phục mạnh mẽ.",
-      "citations": [
-        {
-          "source_url": "https://aov-builds.com/tuong/edras/",
-          "quote": "Có chiêu nào dùng chiêu đó, miễn là chen đánh thường ở giữa. Combo 2: Lướt chém nhanh 1 2 Giữ chiêu 1 Quang minh thần bộ cho đủ lực rồi lướt vào mục tiêu, lúc gồng được miễn khống nên khó bị chặn. Vừa tới nơi chém chiêu 2 Thánh quang thần trảm đúng một nhát rồi thả tay, vừa hồi chút máu vừa có ngay đòn đánh cường hoá. Đánh thường luôn để xả đòn cường hoá của nội tại Thần khí Quang minh : tầm xa hơn, xuyên thấu và đau hơn, trúng địch còn"
-        },
-        {
-          "source_url": "https://aov-builds.com/khac-che/edras/",
-          "quote": "Marja, Florentino, Charlotte, Paine, Nakroth, Grakk ; khắc tinh của dạng Ma gồm Marja, Aleister, Violet, Hayate, Arum . Tướng Khắc Chế Edras dạng Thần Marja Florentino Charlotte Paine Nakroth Grakk Marja Ở dạng Quang minh, Edras đứng xa cấu rỉa bằng đòn đánh cường hóa từ Thần khí Quang minh và các đạo kiếm khí của Thánh quang thần trảm , tất cả đều là sát thương vật lý. Marja đáp trả bằng Xiềng xích hắc ám : chiêu này nối vào kẻ địch đầ"
-        }
-      ]
-    },
-    {
-      "hero_id": "elandorr",
-      "region": "VN",
-      "lane": "jungle",
-      "published_at": "2026-12-23T23:22:33+07:00",
-      "kind": "synthesized",
-      "provenance": "ai",
-      "idea": "Tận dụng chiêu 2 Điệp vũ khi đứng giữa bãi quái để dọn rừng nhanh, kết hợp nội tại Tinh linh để tối ưu sát thương đánh thường.",
-      "counter": "Sử dụng Ngộ Không tàng hình để áp sát bất ngờ, khiến Eland'orr không kịp phản ứng bằng các chiêu thức lướt đi.",
-      "citations": [
-        {
-          "source_url": "https://aov-builds.com/tuong/elandorr/",
-          "quote": "Khi đi rừng, Eland'orr lên Cung Bão Tố đầu tiên. Có trang bị rừng này, Trừng Trị dùng được lên tướng địch và cướp 30% tốc chạy của mục tiêu trong 2 giây, rất hợp với một tướng thích cấu rỉa rồi rút về. Để dọn quái nhanh, hãy đứng giữa bãi và dùng chiêu 2 Điệp vũ : hồ điệp bay quanh bản thân gây 2 lần sát thương phép lên mọi con quái trong phạm vi. Sau mỗi lần tung chiêu, đòn đánh thường kế tiếp gây thêm sát thương nhờ nội tại Tinh linh "
-        },
-        {
-          "source_url": "https://aov-builds.com/khac-che/elandorr/",
-          "quote": "Ngộ Không, Zill, Nakroth khi đi rừng, Ryoma ở đường Caesar, Aleister, Veera ở đường giữa, Arum ở vị trí trợ thủ và Stuart, Valhein ở đường Rồng. Tướng Sát Thủ Đi Rừng Khắc Chế Eland'orr Ngộ Không Zill Nakroth Ngộ Không Eland’orr sống sót nhờ nhìn thấy nguy hiểm sớm rồi lướt đi bằng Phi điệp hoặc quay về đèn tinh linh. Ngộ Không lấy mất khoảnh khắc phản ứng đó: chiêu 1 Phân Thân Thuật đưa Ngộ Không vào trạng thái tàng hình kèm tốc chạy, "
-        }
-      ]
-    },
-    {
-      "hero_id": "heino",
-      "region": "VN",
-      "lane": "mid",
+      "lane": "adc",
       "published_at": "2026-12-24T00:45:20+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tận dụng khả năng cấu rỉa mạnh đầu trận để đè đường, chiếm tầm nhìn và di chuyển hỗ trợ đồng đội sớm.",
-      "counter": "Sử dụng Lauriel để trừng phạt Heino bằng sát thương vùng khi hắn đứng yên tung chiêu cuối.",
+      "idea": "Tận dụng sải tay dài để liên tục cấu rỉa bằng chiêu 2 và đặt bẫy chiêu 1 ở bụi cỏ ven sông lấy tầm nhìn, ép đối thủ phải về tế đàn sớm.",
+      "counter": "Violet có thể dùng Đạn xuyên thấu để lộn tránh phát bắn của Elsu, đồng thời tận dụng tầm đánh cường hóa để phản công khi Elsu đang ngắm.",
       "citations": [
         {
-          "source_url": "https://aov-builds.com/tuong/heino/",
-          "quote": "Đầu trận đấu, bạn nên tập trung sử dụng chiêu 1 Ngân lam thánh giáo / Luân hồi trảm kích để liên tục cấu rỉa máu địch từ xa và kiểm soát đối thủ. Khéo léo xen kẽ kỹ năng và đòn đánh thường để tích “Dấu Ấn”, giúp gia tăng sát thương và nhận hồi máu cho bản thân. Ở giai đoạn này, khả năng cấu rỉa của Heino thực sự mạnh, do đó bạn cần tận dụng lợi thế này để đè đường, chiếm lấy tầm nhìn và di chuyển tới hỗ trợ đồng đội. Tuy nhiên, hãy nhớ "
+          "source_url": "https://aov-builds.com/tuong/elsu/",
+          "quote": "Cách chơi của Elsu không hoàn toàn giống với các xạ thủ khác bởi vì sải tay quá dài của vị tướng này. Giai đoạn đầu game mặc dù bạ cần farm lính nhưng hãy liên tục dùng chiêu 2 Viễn trình kích cấu rỉa địch kèm dùng chiêu 1 Ưng trạm đặt bẫy ở bụi cỏ bờ sông để có tầm nhìn. Chiêu 2 Viễn trình kích có lượng dame rất lớn nên chỉ cần trúng 2 đến 3 lần là tướng địch gần chết rồi, nếu có thể hãy Tốc Biến lên kết liễu hẵn, nếu không được thì đị"
         },
         {
-          "source_url": "https://aov-builds.com/khac-che/heino/",
-          "quote": "Lauriel, Yue, Raz ở đường giữa, Nakroth, Murad khi đi rừng, Marja ở đường Caesar, Grakk ở vị trí trợ thủ và Violet ở đường Rồng. Tướng Pháp Sư Đi Mid Khắc Chế Heino Lauriel Yue Raz Lauriel Trong lúc tung Thiên mệnh thời không , Heino không thể di chuyển suốt 1.5 giây, và Con Đường Sám Hối của Lauriel trừng phạt đúng điều đó: con đường ánh sáng gây sát thương phép, rồi bùng nổ thêm một lần nữa lên những ai còn trong vùng hiệu lực. Heino "
+          "source_url": "https://aov-builds.com/khac-che/elsu/",
+          "quote": "Violet, Slimz ở đường Rồng, Helen, Gildur ở vị trí trợ thủ, Paine, Aoi, Nakroth khi đi rừng, Yue, Iggy, Raz ở đường giữa và Max ở đường Caesar. Tướng Xạ Thủ Đường Rồng Khắc Chế Elsu Violet Slimz Violet Viễn trình kích cần 2 giây ngắm bắn để tăng tầm và độ chính xác, và chừng đó là quá đủ để Violet nhìn thấy hướng nòng súng. Đạn xuyên thấu cho Violet lộn tránh phát bắn, cường hóa đòn đánh kế tiếp và tăng tầm đánh trong thoáng chốc; lộn v"
+        }
+      ]
+    },
+    {
+      "hero_id": "enzo",
+      "region": "VN",
+      "lane": "jungle",
+      "published_at": "2026-12-24T00:45:19+07:00",
+      "kind": "synthesized",
+      "provenance": "ai",
+      "idea": "Khởi đầu ở bùa xanh để quản lý năng lượng, dùng chiêu 2 móc bùa hất về phía quái nhỏ để đánh thường trúng cả hai mục tiêu, tăng tốc độ dọn rừng.",
+      "counter": "Triệu Vân là khắc tinh cứng nhờ nội tại giải khống chế; chỉ cần dùng Long huyết là thoát khỏi cú trói từ Câu hồn của Enzo dễ dàng.",
+      "citations": [
+        {
+          "source_url": "https://aov-builds.com/tuong/enzo/",
+          "quote": "Trong giai đoạn đầu game bạn nên bắt đầu vòng rừng từ bùa xanh trước vì bộ chiêu thức của Enzo khá tốn năng lượng. Hãy khéo léo dùng chiêu 2 Câu hồn móc vào con bùa xanh và hất về sát con bọ cánh cứng để có thể đánh thường trúng 2 mục tiêu cùng lúc sẽ tăng đáng kể tốc độ đi rừng. Nếu phát hiện tướng địch đẩy cao có thể gank từ sớm vì chỉ cần móc trúng đối phương là rất dễ có mạng. Bạn cũng có thể quấy rối rừng đối phương bằng cách móc v"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/enzo/",
+          "quote": "Triệu Vân, Florentino, Richter ở rừng và đường Caesar, cùng Toro, Cresht, Gildur ở vị trí trợ thủ. Tướng Đấu Sĩ Đi Rừng/Top Khắc Chế Enzo Triệu Vân Florentino Richter Triệu Vân Mấu chốt của Enzo là cú trói từ Câu hồn , nhưng nội tại Long tướng cho phép mọi chiêu của Triệu Vân giải khống chế (trừ áp chế). Bị liềm trói, Triệu Vân chỉ cần bấm Long huyết là thoát ra, kèm tốc chạy và đòn đánh cường hóa, khiến pha kéo của Truy bức và cú đột k"
+        }
+      ]
+    },
+    {
+      "hero_id": "erin",
+      "region": "VN",
+      "lane": "adc",
+      "published_at": "2027-01-01T09:40:49+07:00",
+      "kind": "synthesized",
+      "provenance": "ai",
+      "idea": "Ưu tiên nâng chiêu 1 để dọn lính diện rộng và tích lũy điểm Nguyệt Quế từ xa, tập trung farm chờ đủ trang bị mới bắt đầu giao tranh mạnh.",
+      "counter": "Violet có thể lộn bắn từ ngoài tầm tay của Erin rồi lùi lại an toàn, khiến Erin khó lòng đáp trả hiệu quả trong giai đoạn đi đường.",
+      "citations": [
+        {
+          "source_url": "https://aov-builds.com/tuong/erin/",
+          "quote": "Trong giai đoạn mở đầu trận đấu thì bạn hãy tập trung farm lính làm kinh tế vì Erin sẽ mạnh khi có nhiều trang bị và đầy đủ các chiêu thức. Hãy nâng cấp chiêu 1 Diệp vũ kim quang trước để tận dụng khả năng gây dame diện rộng nhằm diệt lính nhanh đồng thời cấu rỉa tướng địch. Giữ khoảng cách tốt rồi spam các chiêu thức phối hợp đánh thường để farm, cấu rỉa địch cũng như tích lũy điểm Nguyệt Quế thật nhiều, khi quan sát thấy có cơ hội hãy"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/erin/",
+          "quote": "Violet, Tel’Annas ở đường Rồng, Grakk, Thane, Cresht ở vị trí trợ thủ, Ngộ Không, Aoi, Murad khi đi rừng, Krixi, Liliana ở đường giữa và Omen, Skud ở đường Caesar. Tướng Xạ Thủ Đường Rồng Khắc Chế Erin Violet Tel'Annas Violet Đạn xuyên thấu cho Violet lộn về phía trước và tăng tầm đánh trong thoáng chốc, nên Violet có thể bắn Erin từ ngoài tầm rồi lùi lại trước khi Erin kịp đáp trả. Mỗi đòn đánh thường trúng tướng giảm 0.5 giây hồi chiê"
+        }
+      ]
+    },
+    {
+      "hero_id": "ishar",
+      "region": "VN",
+      "lane": "mid",
+      "published_at": "2026-12-23T23:42:25+07:00",
+      "kind": "synthesized",
+      "provenance": "ai",
+      "idea": "Sử dụng chiêu 1 xuyên qua hàng lính để dọn đường nhanh. Khi đối đầu pháp sư đứng lẻ, hãy bắn trúng để Tí Nị nhảy vồ gây thêm sát thương.",
+      "counter": "Dùng Arum khóa chặt Ishar bằng Thú Khốn, khiến cô không thể tung chiêu và phải chịu sát thương phản lại từ chính Tí Nị.",
+      "citations": [
+        {
+          "source_url": "https://aov-builds.com/tuong/ishar/",
+          "quote": "Đi đường giữa, Ishar dọn lính chủ yếu bằng chiêu 1 Đá Ma Thuật : viên đá gây sát thương phép trên đường bay và dựng nấm hương phát nổ sau lưng mục tiêu đầu tiên. Hãy bắn sao cho viên đá đi xuyên qua cả hàng lính để dọn đợt lính nhanh hơn. Nội tại Tí Nị tự động triệu hồi Tí Nị trợ chiến bám theo bạn, với máu và giáp tính theo sát thương phép của chủ nhân. Khi viên đá trúng pháp sư địch đứng lẻ, Tí Nị sẽ nhảy vồ tới gây thêm sát thương ph"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/ishar/",
+          "quote": "Arum ở vị trí trợ thủ, Teeri, Fennik ở đường Rồng, Lauriel, Azzen’Ka, Zata ở đường giữa, Murad khi đi rừng và Errol ở đường Caesar. Tướng Hỗ Trợ Đi SP Khắc Chế Ishar Arum Arum Thú khốn cho Arum lướt tới trói buộc mục tiêu: suốt thời gian đó cả hai bất động hoàn toàn, và mọi sát thương một bên gánh chịu đều truyền sang bên còn lại. Nếu người bị trói là Ishar , cô không thể tung Sa Bàn Ma Thuật hay Khiên Ma Thuật , còn mỗi cú đấm Tí Nị gi"
         }
       ]
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2026-12-31T22:58:19+00:00"
+  "updated_at": "2027-01-01T04:40:16+00:00"
 }
