@@ -10,21 +10,17 @@
       "region": "VN",
       "kind": "youtube",
       "name": "Đấu Trường Danh Vọng",
-      "url": "https://www.youtube.com/watch?v=sZxe-Q6g_ck",
-      "title": "🎉 Chúc mừng năm mới 2027!",
-      "published_at": "2027-01-01T05:00:03+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/channel/UCpnQwjzvDm1MOMtZV2zkVpA",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
       "kind": "youtube",
       "name": "Lai Bâng",
-      "url": "https://www.youtube.com/watch?v=9ezEwsYndL0",
-      "title": "🔴 ĐẠI CHIẾN BÁC GẤU !!!",
-      "published_at": "2027-01-01T15:06:39+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@laibang2001",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "VN",
@@ -48,21 +44,17 @@
       "region": "TH",
       "kind": "youtube",
       "name": "Garena RoV Thailand",
-      "url": "https://www.youtube.com/watch?v=qVnSFkrr0xQ",
-      "title": "เหล่าคนดัง RoV ส่งคำอวยพรถึงแฟน ๆ ต้อนรับปีใหม่ มาดูกันว่าแต่ละคนจะฝากอะไรถึงทุกคนบ้าง! #RoV #Shorts",
-      "published_at": "2027-01-01T12:00:19+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@garenarovthai",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TH",
       "kind": "youtube",
       "name": "Erez",
-      "url": "https://www.youtube.com/watch?v=odD2trFUZpc",
-      "title": "rov ข้ากลับมาจากนรก",
-      "published_at": "2026-12-15T10:16:51+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@erez6368",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TH",
@@ -75,11 +67,9 @@
       "region": "TW",
       "kind": "youtube",
       "name": "Garena 傳說對決",
-      "url": "https://www.youtube.com/watch?v=BYTU0da480g",
-      "title": "《Garena 傳說對決》重點裝備改良介紹",
-      "published_at": "2027-01-01T11:00:16+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/@garenaaovtw",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
@@ -95,11 +85,9 @@
       "region": "TW",
       "kind": "youtube",
       "name": "Hanzo",
-      "url": "https://www.youtube.com/watch?v=cUynmrRoY_s",
-      "title": "12/27 ANK vs TEN 現代最強 vs 歷史最強 冠軍鹿死誰手!",
-      "published_at": "2026-12-27T14:53:18+00:00",
-      "status": "metadata_only",
-      "error": "YouTubeBlockedOrRateLimited"
+      "url": "https://www.youtube.com/channel/UCC8qQ29h6CZ_XaKzSw6STVA",
+      "status": "feed_unavailable",
+      "error": "HTTPError"
     },
     {
       "region": "TW",
@@ -4113,7 +4101,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng nội tại Sắc Lẻm để hút máu từ đòn đánh thường giúp trụ đường tốt hơn. Đầu game nên ôm trụ farm lính thấp vì Airi rất yếu và cần trang bị để gây sát thương.",
+          "tip": "Tận dụng nội tại Sắc Lẻm để hút máu trụ đường. Đầu game nên ôm trụ farm thấp vì Airi rất yếu, cần trang bị để gây sát thương và hồi phục hiệu quả.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -4656,7 +4644,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng Ma trận thống khổ để dọn lính nhanh và đảo đường gank liên tục. Nếu bị ép, dùng Vách ngăn hắc ám chặn lính từ xa để bảo vệ trụ.",
+          "tip": "Dùng chiêu 2 Ma trận thống khổ để dọn lính nhanh và đảo đường gank liên tục. Nếu bị ép, dùng chiêu 1 Vách ngăn hắc ám chặn lính để bảo vệ trụ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -5209,7 +5197,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đầu trận nên đi cùng Mid hoặc AD để kiểm soát tầm nhìn rừng địch, tránh đi lẻ do lượng máu thấp. Khi chủ lực đã xanh, hãy tích cực đảo đường hỗ trợ các lane khác.",
+          "tip": "Đầu trận nên đi cùng Mid hoặc AD để kiểm soát tầm nhìn, tránh đi lẻ do lượng máu thấp. Ưu tiên bảo vệ chủ lực để họ có không gian farm an toàn.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -5839,7 +5827,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tích lũy nội tại để tung chiêu 1 Kiếm lưu ngân cường hóa giúp gây sát thương diện rộng và hồi phục mạnh mẽ trong giao tranh.",
+          "tip": "Sử dụng chiêu 1 Kiếm lưu ngân khi đã tích đủ cường hóa để tối ưu sát thương diện rộng và hồi máu. Tận dụng sức mạnh đầu game để ép đường đối thủ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -6680,7 +6668,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng Tàng đao kích để cấu rỉa và hồi máu từ xa, kết hợp chiêu 2 Liên hoàn cước để hồi phục khi rời giao tranh tạm thời.",
+          "tip": "Cấu rỉa và hồi phục bằng chiêu 1 Tàng đao kích. Nếu thấp máu, hãy rời giao tranh dùng chiêu 2 Liên hoàn cước để tận dụng khả năng hồi phục tự thân.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -7228,7 +7216,19 @@
         "Cuối trận: Về late game thì bạn hãy tập trung đi theo cả đội để combat, bạn nên giữ vị trí ở tuyến sau, sát các chủ lực của team mình rồi sử dụng chiêu 1 Gió xoáy và chiêu 2 Gió nồm tấn công địch hoặc cản chúng tiếp cận đồng minh.",
         "Cuối trận: Khi thấy team địch áp sát tấn công hãy lập tức bật chiêu 3 Mắt bão để hất văng chúng, dựng tường gió ngăn chúng vượt qua và giúp đồng đội tăng tốc chạy, tốc đánh."
       ],
-      "pro_tips": [],
+      "pro_tips": [
+        {
+          "tip": "Dùng chiêu 2 Gió nồm để vượt địa hình tạo đột biến khi gank. Luôn giữ khoảng cách và dùng chiêu 1 cấu rỉa, check bụi để bảo vệ xạ thủ an toàn.",
+          "provenance": "ai",
+          "region": "VN",
+          "citations": [
+            {
+              "source_url": "https://aov-builds.com/tuong/annette/",
+              "quote": "Trong giai đoạn này bạn nên giữ khoảng cách với tướng địch và tận dụng tầm đánh xa của chiêu 1 Gió xoáy và chiêu 2 Gió nồm để cấu rỉa và check bụi nhằm tạo khoảng trống cũng như che chắn cho ad team bạn farm. Nếu bạn áp đảo được lane, hãy đảo đường sớm để gây áp lực cho team địch. Hãy tận dụng khả năng vượt địa hình của chiêu 2 Gió nồm để gây bất ngờ khi đi gank. Cách chơi Annette trợ thủ giai đoạn giữa game Khi game đến giai đoạn giữa,"
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/tro-thu/",
@@ -7573,7 +7573,8 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
-        "matchups.favorable_against": "source"
+        "matchups.favorable_against": "source",
+        "pro_tips": "ai"
       },
       "esports_stats": {
         "pick_rate": null,
@@ -7686,7 +7687,19 @@
         "Cuối trận: Nhiệm vụ chính của Aoi trong giai đoạn cuối game là tìm cách hạ gục chủ lực team địch hoặc đẩy lẻ trụ thật nhanh vì combat đông người không có lợi cho bạn.",
         "Cuối trận: Hãy sử dụng độ cơ động của chiêu 2 Long Trảo để đẩy lính cao ở cả 3 đường khiến cho team địch phải chia nhau ra thủ sau đó bạn hãy đi săn chủ lực và những tướng máu giấy của team địch, nếu team địch không chịu thủ thì tìm cách đẩy lẻ thắng luôn."
       ],
-      "pro_tips": [],
+      "pro_tips": [
+        {
+          "tip": "Tích 3 chấm nội tại Long Lực bằng cách dùng chiêu 1 vào không trung trước khi bùa xuất hiện để farm rừng nhanh nhất với 2 lần chí mạng liên tiếp.",
+          "provenance": "ai",
+          "region": "VN",
+          "citations": [
+            {
+              "source_url": "https://aov-builds.com/tuong/aoi/",
+              "quote": "Hãy bắt đầu trận đấu bằng bùa xanh trước để tăng tốc độ hồi chiêu cho Aoi . Bạn hãy đánh thường 2 lần rồi dùng chiêu 1 Long Trảm vào khoảng không để đẩy chấm cam nội tại Long Lực lên vị trí thứ 3 trong thanh nội tại. Sau khi bùa xanh hiện ra hãy đánh thường vào nó 1 cái rồi dùng chiêu rồi lại đánh thường. Cách này sẽ giúp bạn tận dụng được 2 lần chí mạng và hồi chiêu khiến tốc độ farm rừng đạt tối đa. Trong giai đoạn này hãy tập trung f"
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/rung/",
@@ -8079,7 +8092,8 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
-        "matchups.favorable_against": "source"
+        "matchups.favorable_against": "source",
+        "pro_tips": "ai"
       },
       "esports_stats": {
         "pick_rate": null,
@@ -8144,7 +8158,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chờ xạ thủ địch dâng cao ăn lính rồi mới tung Hồn trảm để làm chậm và hất văng, tạo tiền đề cho đồng đội dồn sát thương.",
+          "tip": "Đứng trước xạ thủ để nhận sát thương và nhặt vàng từ nội tại trang bị trợ thủ. Chỉ tung chiêu 1 Hồn trảm khi đối phương sơ hở để hất văng chính xác.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -8518,7 +8532,19 @@
         "Cuối trận: Càng kéo về cuối game thì Arthur càng giảm sức mạnh vì dame đến từ combo không còn đủ sức để uy hiếp những tướng chủ lực bên địch nữa.",
         "Cuối trận: Vì vậy nhiệm vụ chính của bạn lúc này là làm lớp lá chắn tanker cho team, sử dụng tốt chiêu 1 Gươm chính nghĩa để làm câm lặng tướng địch nào có ý định tấn công ad team mình hoặc tấn công trực tiếp nhằm quấy rối chủ lực team địch."
       ],
-      "pro_tips": [],
+      "pro_tips": [
+        {
+          "tip": "Cộng chiêu 2 Thần vật hộ thân đầu tiên để dọn lính nhanh và cấu rỉa. Tận dụng nội tại Uy dũng để chủ động trao đổi chiêu thức và quấy rối rừng địch.",
+          "provenance": "ai",
+          "region": "VN",
+          "citations": [
+            {
+              "source_url": "https://aov-builds.com/tuong/arthur/",
+              "quote": "Trong giai đoạn đầu game Arthur khá là mạnh vì có khả năng gây dame ổn cùng với khả năng chống chịu và hồi phục đến từ nội tại Uy dũng của mình vì thế lối chơi ở đầu trận đấu là tích cực trao đổi chiêu thức với tướng địch cũng như đẩy lính nhanh để đi gank cho các đường khác hoặc vào quấy rối rừng đối phương. Khi bước vào trận đấu, hãy cộng chiêu 2 Thần vật hộ thân và dùng nó để diệt đàn lính đầu thật nhanh kèm theo cấu rỉa đối phương n"
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/ta-than/",
@@ -8951,7 +8977,8 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
-        "matchups.favorable_against": "source"
+        "matchups.favorable_against": "source",
+        "pro_tips": "ai"
       },
       "esports_stats": {
         "pick_rate": null,
@@ -9044,7 +9071,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Luôn duy trì 3 linh thú quanh người để tối đa hóa sát thương từ Thú sổng và khả năng hồi phục liên tục từ nội tại.",
+          "tip": "Tích đủ 3 linh thú từ chiêu 1 để tối đa hóa sát thương và hiệu ứng khống chế từ chiêu 2 Thú sổng. Chủ động áp sát để hồi máu nhờ nội tại Linh thú.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -9450,7 +9477,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Kéo bùa và quái nhỏ lại gần nhau để tận dụng tầm đánh rộng của Bạt Kiếm, giúp đẩy nhanh tốc độ dọn rừng đạt cấp độ 4 sớm.",
+          "tip": "Khi farm rừng, hãy kéo bùa xanh và bọ lại gần nhau để chiêu 1 Bạt Kiếm trúng cả hai, giúp tăng tốc độ hoàn thành vòng rừng để đi gank sớm.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -9838,7 +9865,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chủ động đổi máu với đối thủ để tận dụng cơ chế hồi máu ảo từ nội tại Biển sâu chúc phúc thông qua các đòn đánh thường.",
+          "tip": "Chủ động đổi máu liên tục để kích hoạt máu ảo từ nội tại Biển sâu chúc phúc. Dùng chiêu 2 vào địa hình để lướt đi và kéo mục tiêu nếu chúng gần tường.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -10208,7 +10235,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng Nốt nhạc ánh sáng khi đang nhập thân để check bụi và cấu rỉa, giúp bảo vệ chủ lực an toàn trong giai đoạn đi đường.",
+          "tip": "Nên nhập vào rừng hoặc mid có chất tướng mạnh đầu game bằng chiêu 2 để lăn cầu tuyết. Dùng chiêu 1 hỗ trợ dọn lính và check bụi cho đồng minh.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -10629,7 +10656,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Giữ vị trí an toàn phía sau và sử dụng kỹ năng tầm xa để dọn lính, tránh dâng cao do lượng máu giấy dễ bị sát thủ bắt lẻ.",
+          "tip": "Giữ vị trí thấp và dùng chiêu thức tầm xa để farm do máu rất giấy. Tập trung tích lũy vàng lên trang bị vì Azzen’Ka khá yếu ở giai đoạn đầu.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -11074,17 +11101,17 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng khả năng dùng chiêu 1 xuyên tường để tạo đột biến và dùng Địa giam để khắc chế các chiêu thức tự giải khống chế.",
+          "tip": "Hỗ trợ Mid đẩy lính sớm rồi quấy rối rừng địch nhờ lượng máu lớn ban đầu. Hiện tại chiêu 1 đã có thể tấn công kẻ địch xuyên tường rất linh hoạt.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
-              "source_url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-10-12-2026/",
-              "quote": "Baldum Lý do chỉnh sửa: “ Baldum đã thể hiện khả năng chịu sát thương và khống chế rất tốt và lần này chúng tôi sẽ tăng nhẹ tiếp sát thương của chiêu 2. “ Chỉnh cụ thể: Chiêu 1: ST thêm: Tối ưu hóa trải nghiệm chiêu, giờ đây có thể dùng chiêu 1 tấn công kẻ địch xuyên tường. Chiêu 2: Sát thương cơ bản 50 (+10/cấp chiêu)(+0.4 công vật lý)(+0.15 giáp) -> 60 (+12/cấp chiêu"
+              "source_url": "https://aov-builds.com/tuong/baldum/",
+              "quote": "Trong giai đoạn đầu game nếu bạn đi sp hãy chạy ra mid trước hỗ trợ đẩy lính nhanh cũng như khống chế, hất ngược tướng đường giữa đối phương nhằm tạo lợi thế cho pháp sư bên mình ăn mạng cũng như đi gank sớm. Vì Baldum có lượng máu lớn ngay từ những cấp độ đầu nên bạn có thể thoải mái kiểm soát khu vực cánh sông và quấy rối hoặc gọi đội cướp bùa trong rừng địch. Cách chơi Baldum trợ thủ giai đoạn giữa game Khi tới giữa trận thì Baldum t"
             },
             {
-              "source_url": "https://aov-builds.com/khac-che/baldum/",
-              "quote": "Thane, Toro ở đường trên, Gildur, Alice, Arum khi trợ thủ, Aleister ở đường giữa và Violet, Slimz, Lindis ở đường rồng. Tướng Đi Top Khắc Chế Baldum Thane Toro Thane Thane là cái tên xuất hiện ở cả ba bảng khắc chế khi nhắc tới Baldum . Chiêu cuối Excalibur gây sát thương chuẩn kèm 15% máu đã mất của mục tiêu, nên lượng giáp dày của Baldum không giúp được gì. Trong lúc tung chiêu, Thane nhận 20% miễn thương, không thể bị ngăn cản và hồi"
+              "source_url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-10-12-2026/",
+              "quote": "Baldum Lý do chỉnh sửa: “ Baldum đã thể hiện khả năng chịu sát thương và khống chế rất tốt và lần này chúng tôi sẽ tăng nhẹ tiếp sát thương của chiêu 2. “ Chỉnh cụ thể: Chiêu 1: ST thêm: Tối ưu hóa trải nghiệm chiêu, giờ đây có thể dùng chiêu 1 tấn công kẻ địch xuyên tường. Chiêu 2: Sát thương cơ bản 50 (+10/cấp chiêu)(+0.4 công vật lý)(+0.15 giáp) -> 60 (+12/cấp chiêu"
             }
           ]
         }
@@ -11708,7 +11735,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng Sa mạc thần thú để chở đồng đội di chuyển tốc độ cao từ giữa game, tạo ra các pha bắt lẻ hoặc ép giao tranh bất ngờ.",
+          "tip": "Tận dụng chiêu cuối Sa mạc thần thú để chở đồng đội đi gank với tốc độ cao. Đầu game Bijan rất khỏe, hãy ép đường và xâm lăng rừng nếu có thể.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -12258,7 +12285,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Bắt đầu từ bùa xanh để hồi năng lượng. Kéo bọ cánh cứng lại gần để dùng chiêu 2 tấn công cả hai mục tiêu cùng lúc. Tận dụng chiêu 1 và 2 để vượt địa hình giúp dọn rừng nhanh nhất.",
+          "tip": "Bắt đầu từ bùa xanh để lấy hồi năng lượng. Kéo bọ cánh cứng lại gần để dùng chiêu 2 tấn công cả hai mục tiêu cùng lúc. Tận dụng chiêu 1 và 2 để vượt địa hình giúp dọn rừng nhanh nhất.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -13518,7 +13545,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm lính và quái ở đầu trận, tránh giao tranh vì cần 3-4 món đồ mới mạnh. Dùng chiêu thức để kích hoạt đòn đánh thường cường hóa giúp dọn lính nhanh hơn.",
+          "tip": "Tập trung farm giai đoạn đầu vì cần 3-4 món đồ mới mạnh. Dùng chiêu thức để kích hoạt đòn đánh thường cường hóa giúp dọn lính nhanh và lướt qua các bãi quái để tăng độ cơ động.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -19978,7 +20005,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Ưu tiên bảo kê xạ thủ và làm kinh tế thay vì đánh hổ báo đầu game. Hãy buff sẵn chiêu 1 Trao Lương Duyên cho xạ thủ để tối ưu khả năng hỗ trợ.",
+          "tip": "Giữ vị trí an toàn sau lính để buff máu bảo kê xạ thủ. Có thể buff sẵn chiêu 1 Trao Lương Duyên cho đồng đội để tối ưu khả năng làm kinh tế và kiểm soát nhịp độ trận đấu thay vì chơi quá hổ báo ở đầu game.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -20406,7 +20433,7 @@
           }
         },
         {
-          "tip": "Gồng chiêu 1 để lấy miễn khống khi lướt vào, sau đó dùng chiêu 2 và đánh thường ngay để xả đòn cường hóa tầm xa từ nội tại Thần khí Quang minh.",
+          "tip": "Gồng chiêu 1 để lấy miễn khống rồi lướt vào, tung chiêu 2 ngay để hồi máu và lấy đòn đánh cường hóa. Tận dụng nội tại Thần khí Quang minh để đánh thường xuyên thấu với tầm xa vượt trội.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -21013,7 +21040,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Khi đi rừng, hãy đứng giữa bãi quái và dùng chiêu 2 Điệp vũ để gây 2 lần sát thương phép diện rộng, giúp dọn rừng nhanh hơn.",
+          "tip": "Khi đi rừng, đứng giữa bãi quái dùng chiêu 2 Điệp vũ để gây 2 lần sát thương phép diện rộng. Tận dụng Cung Bão Tố để Trừng Trị cướp 30% tốc chạy của địch, hỗ trợ cấu rỉa và rút lui an toàn.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -28856,17 +28883,13 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng sải tay dài của chiêu 1 để cấu rỉa và tích nội tại Dấu Ấn giúp hồi phục. Khi dùng chiêu cuối, hãy cẩn thận vì bạn sẽ bất động trong 1.5 giây, dễ bị các tướng như Lauriel đặt vòng trừng phạt.",
+          "tip": "Tận dụng sải tay dài của chiêu 1 để cấu rỉa và tích nội tại Dấu Ấn từ sớm. Việc xen kẽ đòn đánh thường giúp Heino vừa tối ưu sát thương vừa được hồi phục để đè đường hiệu quả.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
               "source_url": "https://aov-builds.com/tuong/heino/",
               "quote": "Đầu trận đấu, bạn nên tập trung sử dụng chiêu 1 Ngân lam thánh giáo / Luân hồi trảm kích để liên tục cấu rỉa máu địch từ xa và kiểm soát đối thủ. Khéo léo xen kẽ kỹ năng và đòn đánh thường để tích “Dấu Ấn”, giúp gia tăng sát thương và nhận hồi máu cho bản thân. Ở giai đoạn này, khả năng cấu rỉa của Heino thực sự mạnh, do đó bạn cần tận dụng lợi thế này để đè đường, chiếm lấy tầm nhìn và di chuyển tới hỗ trợ đồng đội. Tuy nhiên, hãy nhớ "
-            },
-            {
-              "source_url": "https://aov-builds.com/khac-che/heino/",
-              "quote": "Lauriel, Yue, Raz ở đường giữa, Nakroth, Murad khi đi rừng, Marja ở đường Caesar, Grakk ở vị trí trợ thủ và Violet ở đường Rồng. Tướng Pháp Sư Đi Mid Khắc Chế Heino Lauriel Yue Raz Lauriel Trong lúc tung Thiên mệnh thời không , Heino không thể di chuyển suốt 1.5 giây, và Con Đường Sám Hối của Lauriel trừng phạt đúng điều đó: con đường ánh sáng gây sát thương phép, rồi bùng nổ thêm một lần nữa lên những ai còn trong vùng hiệu lực. Heino "
             }
           ]
         }
@@ -29240,7 +29263,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đầu trận nên hỗ trợ đường giữa dọn lính nhanh để lấy áp lực, sau đó mới quay về bảo vệ xạ thủ. Sử dụng chiêu 2 để quấy rối đối phương và chiêu 1 để duy trì lượng máu cho đồng đội.",
+          "tip": "Đầu trận nên hỗ trợ đường giữa dọn lính nhanh để lấy tầm nhìn, sau đó mới quay về bảo vệ xạ thủ. Dùng chiêu 2 để quấy rối đối phương và chiêu 1 để duy trì lượng máu cho đồng đội.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -29590,7 +29613,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dọn lính nhanh bằng chiêu 1 để đạt cấp 2 sớm, sau đó dùng chiêu 2 tăng tốc độ di chuyển để đảo gank đường Caesar. Combo chiêu 2 kết hợp xả chiêu 1 liên tục giúp áp đảo hầu hết đối thủ ở đầu trận.",
+          "tip": "Dọn lính nhanh bằng chiêu 1 để đạt cấp 2 sớm, sau đó dùng tốc độ từ chiêu 2 để đảo gank đường Caesar. Combo chiêu 2 kết hợp xả chiêu 1 liên tục giúp Iggy áp đảo hầu hết đối thủ đầu game.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -30155,7 +30178,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tập trung farm và kiểm soát đường ở đầu trận vì Ignis mạnh nhất trong giao tranh tổng. Hãy dọn lính nhanh rồi đảo đường liên tục để hỗ trợ đồng đội chiếm mục tiêu lớn.",
+          "tip": "Tập trung farm và kiểm soát đường đầu trận thay vì gank lẻ. Khi có chiêu cuối, hãy đảo đường liên tục để tham gia giao tranh tổng, nơi bộ kỹ năng của Ignis phát huy sức mạnh lớn nhất.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -30615,7 +30638,19 @@
         "Cuối trận: Giai đoạn cuối game bạn hãy luôn đi theo team vì Ilumia có ảnh hưởng rất lớn đến những trận giao tranh tổng. Hạn chế đi lẻ vì vị tướng này rất thiếu cơ động nên dễ trở thành mục tiêu đi săn của team địch.",
         "Cuối trận: Nên giữ vị trí ở cạnh xạ thủ team mình để sẵn sàng dùng chiêu 2 Trục xuất đẩy lùi địch bảo kê cho vị tướng đó và chính bản thân mình."
       ],
-      "pro_tips": [],
+      "pro_tips": [
+        {
+          "tip": "Ưu tiên farm đạt cấp 4 thay vì đảo lane sớm. Khi có Thần trận, hãy quan sát bản đồ nhỏ để hỗ trợ giao tranh từ xa, giúp đồng đội lấy lợi thế mà không cần rời vị trí quá xa.",
+          "provenance": "ai",
+          "region": "VN",
+          "citations": [
+            {
+              "source_url": "https://aov-builds.com/tuong/ilumia/",
+              "quote": "Trong giai đoạn đầu game vì chất tướng của Ilumia mạnh mẽ trong combat nhưng lại không hiệu quả trong các pha gank lẻ nên bạn nên tập trung vào việc farm lính và kiểm soát đường để nhanh chóng lên level 4. Sau khi có chiêu 3 Thần trận thì bạn có thể vừa farm lính vừa tham gia các giao tranh từ xa sẽ tốt hơn việc bạn đảo lane sớm. Hãy luôn quan sát bản đồ nhỏ để phát hiện nơi nào có combat để kịp thời hỗ trợ đồng đội bằng chiêu cuối. Các"
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/giua/",
@@ -30964,7 +30999,8 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
-        "matchups.lane_guides": "source"
+        "matchups.lane_guides": "source",
+        "pro_tips": "ai"
       },
       "esports_stats": {
         "pick_rate": null,
@@ -31052,7 +31088,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dùng chiêu 1 bắn xuyên qua hàng lính để dọn đường nhanh nhất. Tí Nị sẽ tự động vồ lấy mục tiêu nếu bạn dùng chiêu trúng tướng địch đứng lẻ, giúp gia tăng áp lực cấu rỉa.",
+          "tip": "Dùng chiêu 1 bắn xuyên qua hàng lính để dọn đường nhanh nhất. Tí Nị sẽ tự động vồ lấy mục tiêu nếu bạn dùng chiêu trúng tướng địch đứng lẻ, giúp tối ưu hóa sát thương cấu rỉa.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -31470,17 +31506,13 @@
       ],
       "pro_tips": [
         {
-          "tip": "Hạn chế đi lẻ ở khu vực sông do độ cơ động kém. Trong giao tranh, hãy cố gắng đứng giữa càng nhiều tướng địch càng tốt khi bật chiêu cuối để tối đa hóa lượng giảm sát thương nhận vào.",
+          "tip": "Hạn chế đi lẻ ở khu vực sông do độ cơ động kém. Sử dụng chiêu 1 để cấu rỉa từ xa và giữ chiêu 2 để làm chậm kẻ địch nếu bị áp sát, chờ đạt cấp 4 để bùng nổ trong giao tranh.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
               "source_url": "https://aov-builds.com/tuong/jinna/",
               "quote": "Trong giai đoạn đầu game Jinna với lượng máu giấy và độ cơ động kém rất dễ trở thành mục tiêu săn đuổi của địch nên bạn hãy hạn chế đi lẻ ra khu vực sông. Hãy giữ khoảng cách an toàn với tướng địch và sử dụng chiêu 1 Loạn hạt để cấu rỉa cũng như dọn lính từ xa. Nếu bị địch áp sát hãy dùng chiêu 2 Hàng Yêu Phục Ma làm chậm hắn và lùi lại. Cách chơi Jinna giai đoạn giữa game Khi đã lên level 4 và có chiêu 3 Kết Giới Xá Lợi thì Jinna đã mạ"
-            },
-            {
-              "source_url": "https://aov-builds.com/khac-che/jinna/",
-              "quote": "Azzen'Ka Bonnie Yue Azzen'Ka Jinna cần đứng giữa đội hình địch để Kết Giới Xá Lợi phát huy, vì lượng giảm thương của chiêu này tăng theo số tướng địch cạnh bên. Azzen'Ka phá vỡ điều đó bằng Thần phạt vĩnh hằng : Thần trảo đẩy lùi kẻ địch trên đường đi rồi tạo vùng cát lún làm chậm, đưa Jinna ra khỏi đám đông và lấy đi phần giảm thương cộng thêm. Nếu hắn vẫn lao vào, Nghi thức Sa Ngưng hất tung và làm chậm liên tục, còn Azzen’Ka đứng tro"
             }
           ]
         }
@@ -31916,17 +31948,13 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng tầm đánh xa và nội tại đánh thường xuyên thấu để dọn lính nhanh. Khi dùng chiêu cuối, hãy giữ vị trí thật xa và xả đạn liên tục vào hướng di chuyển của kẻ địch.",
+          "tip": "Tận dụng tầm đánh xa và sát thương tay lớn đầu trận để dọn lính bằng chiêu 1 kết hợp đánh thường. Khi có chiêu cuối, Kahlii có thể ép trụ hoặc phòng ngự từ khoảng cách cực kỳ an toàn.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
               "source_url": "https://aov-builds.com/tuong/kahlii/",
               "quote": "Kahlii là vị tướng thiếu cơ động nhưng bù lại tầm đánh rất xa và lượng dame khá lớn ở đầu game. Vì vậy cách chơi hiệu quả là giữ vị trí xa và dùng chiêu 1 Tụ linh trận kèm đánh thường liên tục dọn lính và cấu rỉa địch. Khi có khoảng trống hãy gọi rừng phối hợp ăn Rồng và Caesar để lấy lợi thế từ đầu sẽ dễ tạo thế lăn cầu tuyết. Cách chơi Kahlii giai đoạn giữa game Giai đoạn giữa game khi đã có chiêu 3 Binh đoàn linh hồn thì Kahlii trở n"
-            },
-            {
-              "source_url": "https://aov-builds.com/khac-che/kahlii/",
-              "quote": "Zata, Raz, Liliana, The Flash ở đường giữa, Bolt Baron ở đường Caesar, Nakroth, Paine, Aoi, Eland’orr khi đi rừng, Enzo, Grakk ở vị trí trợ thủ và Violet ở đường Rồng. Tướng Pháp Sư Đi Mid Khắc Chế Kahlii Zata Raz Liliana The Flash Zata Chiêu cuối Binh đoàn linh hồn của Kahlii bắn liên tục vào kẻ địch phía trước trong 5 giây, còn Tụ linh trận phủ vùng làm chậm. Zata biến chính những chiêu đó thành bàn đạp: khi Thiên dực lướt qua chiêu c"
             }
           ]
         }
@@ -32482,7 +32510,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Khởi đầu ở bùa xanh để đảm bảo năng lượng. Kéo bùa ra gần quái nhỏ để dùng chiêu 1 trúng cả hai, giúp tối ưu tốc độ vòng rừng và sớm đạt cấp 4 để đi gank.",
+          "tip": "Khởi đầu ở bùa xanh để giải quyết vấn đề năng lượng. Kéo bùa ra gần quái nhỏ để dùng chiêu 1 trúng cả hai, giúp tăng tốc độ dọn rừng và sớm đạt cấp 4 để đi săn mồi.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -32938,7 +32966,19 @@
         "Cuối trận: Nếu trận đấu kéo quá dài về cuối game thì độ ảnh hưởng của Keera sẽ giảm dần nên bạn hãy đánh chậm lại một chút.",
         "Cuối trận: Nhiệm vụ chính của bạn trong giai đoạn này là kiểm soát để ăn ngay bùa lợi từ Rồng và Caesar cấp 3 khi chúng xuất hiện và tìm cách tiêu diệt chủ lực đối phương khi combat."
       ],
-      "pro_tips": [],
+      "pro_tips": [
+        {
+          "tip": "Bắt đầu vòng rừng tại bùa xanh để lấy hồi chiêu. Keera rất mạnh khi có đủ 2 kỹ năng đầu, có thể chủ động xâm lăng rừng đối phương hoặc gank sớm nếu địch dâng cao.",
+          "provenance": "ai",
+          "region": "VN",
+          "citations": [
+            {
+              "source_url": "https://aov-builds.com/tuong/keera/",
+              "quote": "Khi bắt đầu vào trận đấu bạn hãy bắt đầu vòng rừng từ con bùa xanh trước để nhận hồi chiêu và năng lượng. Sau đó hãy dọn rừng nhanh hoặc đi gank sớm nếu thấy tướng địch đẩy đường lên quá cao vì Keera đã khá mạnh chỉ với 2 chiêu thức đầu. Khi có chiêu 3 Truy sát bạn có thể sang tranh cướp rừng đối phương nhằm tạo áp lực lên đối phương và tạo khoảng trống để ăn mục tiêu. Lưu ý trong 4 phút đầu trận, khi xâm nhập rừng đối phương bạn sẽ bị "
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/rung/",
@@ -33287,7 +33327,8 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.favorable_against": "source",
-        "matchups.lane_guides": "source"
+        "matchups.lane_guides": "source",
+        "pro_tips": "ai"
       },
       "esports_stats": {
         "pick_rate": null,
@@ -33453,7 +33494,19 @@
         "Cuối trận: Về đến giai đoạn cuối game bạn vẫn có thể đi đẩy lẻ nhưng đừng di chuyển quá xa khỏi đồng đội để có thể dễ dàng quay trở về tham gia combat tổng.",
         "Cuối trận: Đừng lao vào ngay khi combat tổng sẽ rất dễ bốc hơi, hãy di chuyển thấp tấn công những kẻ địch có ý định lao vào."
       ],
-      "pro_tips": [],
+      "pro_tips": [
+        {
+          "tip": "Chủ động trao đổi chiêu thức nhờ khả năng hồi phục từ chiêu 2. Hãy dùng đòn đánh thường thứ 3 vào tướng địch để tối ưu sát thương, và dùng chiêu 1 để làm chậm khi muốn kết liễu.",
+          "provenance": "ai",
+          "region": "VN",
+          "citations": [
+            {
+              "source_url": "https://aov-builds.com/tuong/kilgroth/",
+              "quote": "Trong giai đoạn đầu trận Kil’Groth khá là khỏe với lượng dame tay lớn và hồi phục mạnh nên bạn hãy chơi theo phong cách chủ động. Hãy giữ cự li gần với tướng địch và đánh thường farm lính, chú ý hãy dùng lần đánh thường thứ 3 vào tướng địch hoặc con lính đứng ngay sát hắn. Khi máu bạn xuống thấp bật chiêu 2 Mâu thần lực rồi quạt liên tục để hồi máu, nếu thấy đủ dame hãy lướt chiêu 1 Sóng tử vong lên làm chậm rồi hạ gục địch. Cách chơi K"
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/ta-than/",
@@ -33882,7 +33935,8 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
-        "matchups.favorable_against": "source"
+        "matchups.favorable_against": "source",
+        "pro_tips": "ai"
       },
       "esports_stats": {
         "pick_rate": null,
@@ -34016,7 +34070,19 @@
         "Cuối trận: Về đến cuối game bạn cần đánh chậm lại một chút vì các chủ lực địch thường đi chung và đã lên các trang bị giữ mạng như Giáp hộ mệnh hoặc Quả cầu băng sương …",
         "Cuối trận: Hãy đẩy lính thật cao để ép địch phải chia ra thủ sẽ thuận lợi cho Kriknak tấn công. Nếu ép buộc phải combat thì cần chờ đợi thời cơ tốt để lao vào hạ gục chủ lực đối phương."
       ],
-      "pro_tips": [],
+      "pro_tips": [
+        {
+          "tip": "Ưu tiên bùa xanh để đảm bảo mana. Tốc độ dọn rừng nhanh giúp Kriknak sớm đạt cấp 4; lúc này chỉ cần đáp chiêu cuối chính xác là có thể dồn sát thương hạ gục mục tiêu nhanh chóng.",
+          "provenance": "ai",
+          "region": "VN",
+          "citations": [
+            {
+              "source_url": "https://aov-builds.com/tuong/kriknak/",
+              "quote": "Khi bước vào trận đấu bạn hãy bắt đầu vòng rừng bằng cách ăn con bùa xanh trước vì bộ chiêu thức của Kriknak khá tốn mana. Sau đó hãy dọn rừng một cách nhanh chóng để lên level 4 càng sớm càng tốt rồi bắt đầu đi gank. Lượng sát thương của vị tướng này là cực kì to nên chỉ cần dùng chiêu 3 Hiểm Họa Không Trung đáp trúng tướng địch là rất dễ có mạng trong giai đoạn này. Cách chơi Kriknak giai đoạn giữa game Giai đoạn giữa game Kriknak vẫn"
+            }
+          ]
+        }
+      ],
       "evidence": [
         {
           "source_url": "https://tierlq.com/duong/rung/",
@@ -34445,7 +34511,8 @@
         "regional_stats": "source",
         "matchups.hard_counters": "source",
         "matchups.lane_guides": "source",
-        "matchups.favorable_against": "source"
+        "matchups.favorable_against": "source",
+        "pro_tips": "ai"
       },
       "esports_stats": {
         "pick_rate": null,
@@ -34577,7 +34644,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng chiêu 1 ở tầm tối đa để cấu rỉa hiệu quả nhất. Luôn giữ chiêu 2 Bão lá để ngắt nhịp lao vào của đối phương hoặc phối hợp với rừng khi họ tiến hành gank.",
+          "tip": "Sử dụng sải tay dài của chiêu 1 để cấu rỉa liên tục. Giữ chiêu 2 để hất tung khi rừng đồng đội vào gank hoặc để tự vệ khi bị áp sát, giúp kiểm soát thế trận ngay từ đầu.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -35067,7 +35134,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng trạng thái tàng hình từ chiêu 1 để kiểm soát tầm nhìn trong rừng địch và quấy rối hướng di chuyển của chúng trước khi quay lại hỗ trợ xạ thủ.",
+          "tip": "Dùng khả năng tàng hình để kiểm soát sông và quấy rối rừng địch. Khi thấy đối phương sơ hở, hãy dùng chiêu 1 tiếp cận bất ngờ và dùng khống chế để đồng đội dồn sát thương.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -35476,7 +35543,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Trước cấp 4 cần chơi an toàn, dùng chiêu 1 dọn lính từ xa. Chú ý tích đủ dấu ấn nội tại để gây sát thương chuẩn và hồi máu, giúp trụ đường tốt hơn trước khi có chiêu cuối.",
+          "tip": "Giữ vị trí an toàn và dùng chiêu 1 dọn lính trước cấp 4. Chú ý tích đủ dấu ấn nội tại để gây sát thương chuẩn và hồi máu, giúp Lauriel trụ đường và lật kèo trong các pha bị gank.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -36201,7 +36268,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tích đủ 3 điểm nội tại Đạn liên châu trước khi bật chiêu 1 để tối đa hóa sát thương. Luôn giữ chiêu 2 để phản ứng lại các kỹ năng khống chế bất ngờ từ đối thủ.",
+          "tip": "Tích nội tại Đạn liên châu lên 3 điểm trước khi bật chiêu 1 để tối đa tốc độ farm và cấu rỉa. Luôn giữ chiêu 2 để hóa giải khống chế và tăng tốc chạy khi bị đối phương áp sát.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -37287,7 +37354,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đặt bẫy Nguyệt Vực hai lần tại bãi quái ngay khi bắt đầu để dọn rừng nhanh hơn. Sử dụng Nguyệt Quang để soi bụi và phát hiện vị trí rừng đối phương nhằm quấy rối hoặc cướp bóc hiệu quả.",
+          "tip": "Đặt bẫy Nguyệt Vực hai lần tại bãi quái ngay khi bắt đầu để dọn rừng nhanh hơn. Sử dụng Nguyệt Quang để soi bụi và phát hiện vị trí rừng đối phương nhằm quấy rối hoặc cướp bùa hiệu quả.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -37738,7 +37805,7 @@
           }
         },
         {
-          "tip": "Luôn điều lôi cầu sát địch khi dùng chiêu 2 hoặc 3 để tối đa sát thương. Kéo cầu về hoặc lướt đến cầu khi có mục tiêu xung quanh để hồi phục lượng máu lớn. Theo dõi thanh nội tại để kiểm soát số lượng cầu.",
+          "tip": "Luôn điều lôi cầu sát kẻ địch khi dùng chiêu 2 hoặc 3 để tối đa sát thương. Kéo cầu về hoặc lướt đến cầu khi có mục tiêu xung quanh để hồi phục lượng máu lớn; chú ý thanh nội tại để kiểm soát số lượng cầu.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -38298,17 +38365,13 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng sát thương diện rộng để đạt cấp 4 sớm. Khi có Chiến thần, Lữ Bố có thể tự tin trao đổi chiêu thức nhờ khả năng hồi phục mạnh mẽ. Lưu ý chiêu 1 và chiêu cuối vừa được giảm hồi chiêu và tăng hồi máu.",
+          "tip": "Tận dụng sát thương diện rộng để đạt cấp 4 sớm. Khi có Chiến thần, hãy chủ động trao đổi chiêu thức vì khả năng hồi phục và kháng hiệu ứng rất mạnh, giúp áp đảo đối thủ trong các pha giao tranh trực diện.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
               "source_url": "https://aov-builds.com/tuong/lu-bo/",
               "quote": "Trong giai đoạn đầu game bạn nên tận dụng khả năng gây dame phạm vi rộng từ bộ chiêu thức của Lữ Bố để dọn lính nhanh nhằm lên cấp độ 4 càng sớm càng tốt. Với lượng sát thương tương đối lớn và độ cơ động khá ngay từ sớm nên bạn nên tích cực trao đổi chiêu thức với tướng địch và tìm cách hạ gục hắn khi thấy cơ hội. Cách chơi Lữ Bố đi top giai đoạn giữa game Khi đã lên level 4 và có chiêu 3 Chiến thần thì Lữ Bố cực kỳ khỏe trong cả giao t"
-            },
-            {
-              "source_url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-10-12-2026/",
-              "quote": "Lữ Bố Lý do chỉnh sửa: “Tăng sức mạnh chiêu 1 và chiêu cuối hợp lý để cải thiện trải nghiệm của tướng. “ Chỉnh cụ thể: Chiêu 1: Hồi chiêu 11(-0.6s/cấp chiêu) → 10(-0.4s/cấp chiêu) Chiêu 3: Hồi chiêu：42(-6s/cấp chiêu) → 40(-5s/cấp chiêu) Hồi máu 130(+65/cấp chiêu)(+0.35 công vật lý) → 150(+75/cấp chiêu)(+0.45 công vật lý) Skud Lý do chỉnh sửa: ” Tối ưu hóa cảm giác tha"
             }
           ]
         }
@@ -38823,7 +38886,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Nấp bụi đường giữa sớm, dùng chiêu 1 đẩy lùi địch về phía đồng đội để lấy chiến công đầu. Bạn cũng có thể vào rừng đối phương dùng chiêu 1 đẩy bùa ra xa để quấy phá nhịp ăn rừng của kẻ địch.",
+          "tip": "Nấp bụi đường giữa sớm, dùng chiêu 1 đẩy lùi kẻ địch về phía đồng đội để lấy chiến công đầu. Sau đó, có thể vào rừng đối phương dùng chiêu thức đẩy bùa ra xa để quấy phá nhịp farm của rừng địch.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -39205,7 +39268,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chủ động dùng Quỷ Kiếm trúng tướng để vào trạng thái Ma Vương, giúp đòn đánh thường gây sát thương chuẩn và hồi phục. Tận dụng lợi thế này để ép đường và lấy trụ sớm ngay từ giai đoạn đầu trận.",
+          "tip": "Sử dụng Quỷ Kiếm chính xác để vào trạng thái Ma Vương, giúp đòn đánh thường gây sát thương chuẩn và hồi phục. Tận dụng lợi thế này để ép đường và lấy trụ sớm ngay từ giai đoạn đầu trận.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -39848,7 +39911,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Trước cấp 4 nên giữ vị trí thấp và dọn lính an toàn. Sử dụng Xiềng xích hắc ám để hút máu khi trao đổi chiêu thức. Marja chỉ thực sự mạnh và có khả năng đột biến cao khi đã có chiêu cuối.",
+          "tip": "Trước cấp 4 nên giữ vị trí thấp và dùng chiêu 2 Xiềng xích hắc ám để hút máu trụ đường. Khi đã có chiêu cuối, Marja trở nên rất mạnh mẽ, cho phép băng xả giao tranh hoặc thoát hiểm an toàn.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -40531,7 +40594,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Giai đoạn đầu nên tập trung farm và cấu rỉa bằng Tay bán dẫn rồi lùi về để nội tại Điện tích đốt máu địch. Do thiếu cơ động khi chưa có chiêu cuối, tránh đẩy đường quá cao để hạn chế bị gank.",
+          "tip": "Giai đoạn đầu nên tập trung farm bằng chiêu 1 và lùi về để nội tại Điện tích cấu rỉa máu địch dần dần. Do thiếu cơ động khi chưa có chiêu cuối, tránh đẩy đường quá cao để giảm thiểu rủi ro bị gank.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -40918,7 +40981,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Chơi theo phong cách nhấp nhả để tích nội tại độc. Giữ khoảng cách an toàn, liên tục spam chiêu 2 để vừa hồi máu cho bản thân vừa gây áp lực lên kẻ địch. Tránh đi gank lẻ do độ cơ động kém.",
+          "tip": "Chơi theo phong cách nhấp nhả, giữ khoảng cách an toàn để rải độc và spam chiêu 2 hồi máu. Hạn chế gank lẻ do kém cơ động, tập trung tích tầng độc để tối ưu hóa sát thương từ chiêu cuối.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -41368,7 +41431,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Đầu trận có thể di chuyển ra mid hoặc rừng địch để kéo mục tiêu bằng Lưỡi hái tử thần nhằm quấy rối. Trong giao tranh, ưu tiên gom lính cho xạ thủ farm và sử dụng Ma lực bóng tối để khống chế diện rộng.",
+          "tip": "Đầu trận có thể di chuyển vào rừng địch kéo quái để phá nhịp farm. Trong lane, dùng chiêu 2 gom lính giúp xạ thủ dọn lính nhanh hơn và tập trung sử dụng chiêu cuối khống chế nhiều mục tiêu ở giữa trận.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -41653,7 +41716,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng Bí thuật cường hóa kết nối với xạ thủ và di chuyển khéo léo để sợi dây cán qua kẻ địch gây sát thương. Tận dụng nội tại hồi phục từ chiêu 3 để bám trụ đường mà không cần biến về thường xuyên.",
+          "tip": "Sử dụng chiêu 1 kết nối với xạ thủ và di chuyển khéo léo để sợi dây cán qua kẻ địch gây sát thương. Tận dụng nội tại hồi phục từ đòn đánh thường và chiêu cuối để duy trì sự hiện diện trên bản đồ.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -41980,7 +42043,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Sử dụng Siêu đạn công phá khi các mục tiêu đứng gần nhau để gây sát thương lan, giúp dọn lính và cấu rỉa hiệu quả hơn. Đầu trận Moren khá yếu nên cần giữ vị trí an toàn tuyệt đối.",
+          "tip": "Dùng chiêu 1 khi các mục tiêu đứng gần nhau để gây sát thương lan, giúp dọn lính và cấu rỉa hiệu quả hơn. Đầu trận Moren khá yếu nên cần giữ vị trí an toàn tuyệt đối trước khi có đủ trang bị.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -42500,7 +42563,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Ưu tiên khởi đầu ở bùa xanh để lấy giảm hồi chiêu. Mục tiêu quan trọng nhất là đạt cấp 4 nhanh nhất có thể, vì Ảo Ảnh Trảm là nguồn sát thương chủ lực không thể thiếu của Murad.",
+          "tip": "Ưu tiên đạt cấp 4 nhanh nhất có thể vì Ảo Ảnh Trảm là nguồn sát thương chính. Nếu đi rừng, hãy bắt đầu từ bùa xanh để có giảm hồi chiêu, giúp tích nội tại và tung chiêu liên tục.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -43145,17 +43208,13 @@
       ],
       "pro_tips": [
         {
-          "tip": "Tận dụng tối đa các lần lướt từ chiêu 1 và 2 để băng địa hình, giúp tối ưu tốc độ dọn rừng. Cố gắng đạt cấp 4 trước đối phương để tạo lợi thế gank sớm. Lưu ý sát thương chiêu 3 đã bị điều chỉnh giảm.",
+          "tip": "Tận dụng chiêu 1 và 2 để lướt xuyên địa hình, giúp tối ưu hóa tốc độ dọn rừng và đạt cấp 4 trước đối thủ. Giữa trận, hãy liên tục gank và tận dụng độ cơ động để gây áp lực lên các đường.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
             {
               "source_url": "https://aov-builds.com/tuong/nakroth/",
               "quote": "Trong giai đoạn đầu trận bạn nên tập trung vào việc hoàn thành vòng rừng càng nhanh càng tốt để lên được cấp độ 4 trước địch sẽ dễ dàng lấy mạng đầu khi đi gank hơn. Hãy tận dụng tốt độ cơ động từ chiêu 1 Bồi thẩm đoàn và chiêu 2 Nguồn cơn rắc rối để lướt vượt địa hình qua các bờ tường trong rừng sẽ giúp tốc độ farm nhanh hơn nhiều. Cách chơi Nakroth giai đoạn giữa game Trong giai đoạn này thì cách đánh tốt nhất của Nakroth là gank, gan"
-            },
-            {
-              "source_url": "https://lienquan.garena.vn/dieu-chinh-giua-mua-pb-vet-nut-thoi-khong-10-12-2026/",
-              "quote": "Nakroth Lý do chỉnh sửa: “ Giảm sát thương của chiêu 3 “ Chỉnh cụ thể: Chiêu 3: Sát thương cơ bản 220 (+50/cấp chiêu) (+1.0 công vật lý thêm) -> 200 (+50/cấp chiêu) (+0.85 công vật lý thêm). SỬA LỖI VÀ TỐI ƯU Sửa lỗi nội tại của Valhein tiếp tục kích hoạt đánh thường cường hóa trong quá trình suy giảm sau khi đã đầy tầng Sửa lỗi tướng bị hệ thống nhận định nhầm là “hạ g"
             }
           ]
         }
@@ -43802,7 +43861,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Dọn lính nhanh bằng Ác Quỷ Tụ Hội rồi chủ động sang cướp rừng hoặc rình rập tướng rừng địch. Dù sát thương rất lớn nhưng kỹ năng yêu cầu độ chính xác cao, cần căn chỉnh kỹ để áp đảo đường.",
+          "tip": "Dùng chiêu 1 dọn lính nhanh rồi chủ động sang cướp rừng hoặc phục kích rừng địch. Cần căn chỉnh chiêu thức thật chuẩn vì dù khó trúng nhưng lượng sát thương Natalya gây ra là cực kỳ đột biến.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -44340,7 +44399,7 @@
       ],
       "pro_tips": [
         {
-          "tip": "Nên khởi đầu ở bùa xanh do bộ kỹ năng rất tốn năng lượng. Giai đoạn đầu Ngộ Không rất yếu, cần đánh thấp và tập trung farm đạt cấp 4 trước khi bắt đầu đi gank liên tục các mục tiêu đi lẻ.",
+          "tip": "Bắt đầu vòng rừng từ bùa xanh để đảm bảo năng lượng. Giai đoạn đầu rất yếu nên cần tập trung farm đạt cấp 4, sau đó mới tích cực đi gank và bắt các mục tiêu đi lẻ hoặc đẩy đường cao.",
           "provenance": "ai",
           "region": "VN",
           "citations": [
@@ -68881,14 +68940,34 @@
   ],
   "trending": [
     {
+      "hero_id": "airi",
+      "region": "VN",
+      "lane": "top",
+      "published_at": "2027-01-01T21:38:27+07:00",
+      "kind": "synthesized",
+      "provenance": "ai",
+      "idea": "Tập trung farm lính thấp và ôm trụ trong giai đoạn đầu để chờ trang bị, tránh giao tranh sớm do khả năng phòng thủ kém.",
+      "counter": "Sử dụng Ryoma dùng chiêu 1 lùi lại giãn khoảng cách và phản đòn ngay khi Airi định áp sát bằng Kiếm Vũ.",
+      "citations": [
+        {
+          "source_url": "https://aov-builds.com/tuong/airi/",
+          "quote": "Airi rất yếu ở giai đoạn đầu game vì vị tướng này cần đồ để có thể gây nhiều sát thương cũng như khả năng hồi phục vì vậy sự lựa chọn tốt nhất là anh em nên chọn đi solo đường tà thần Caesar. Airi rất khó để đi gank hoặc phòng thủ trước những pha tấn công trong giai đoạn này nên anh em hãy tập trung farm lính thấp và ôm trụ tránh giao tranh. Hãy tận dụng nội tại Sắc Lẻm để trụ đường: mọi đòn đánh trúng đích đều hút máu, riêng đòn đánh t"
+        },
+        {
+          "source_url": "https://aov-builds.com/khac-che/airi/",
+          "quote": "Ryoma, Lữ Bố, Omen ở đường Caesar, Murad, Keera, Nakroth khi đi rừng, Aleister, Liliana ở đường giữa và Arum, Baldum, Gildur ở vị trí trợ thủ. Tướng Đấu Sĩ Đi Top Khắc Chế Airi Ryoma Lữ Bố Omen Ryoma Airi phải áp sát bằng Kiếm Vũ rồi mới tung được Long Kiếm , và đó chính là lúc Ryoma phản đòn tốt nhất. Chiêu 1 Thần Hành Bách Biến cho Ryoma nhảy lùi lại rồi chém một đường mạnh, vừa giãn khoảng cách vừa gây sát thương, trúng tướng địch cò"
+        }
+      ]
+    },
+    {
       "hero_id": "aoi",
       "region": "VN",
       "lane": "jungle",
       "published_at": "2027-01-01T22:09:50+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tối ưu tốc độ farm rừng bằng cách đánh thường 2 lần rồi dùng Long Trảm vào không trung để tích 3 điểm nội tại Long Lực trước khi bùa xuất hiện, giúp kích hoạt chí mạng liên tục.",
-      "counter": "Sử dụng Wonder Woman để khắc chế nhờ khả năng tăng miễn thương liên tục từ bộ chiêu thức, giúp chống chọi tốt trước các pha dồn sát thương nhanh của Aoi.",
+      "idea": "Khởi đầu tại bùa xanh để giảm hồi chiêu, dùng chiêu 1 vào không trung tích nội tại giúp farm rừng đạt tốc độ tối đa.",
+      "counter": "Chọn Wonder Woman để tăng miễn thương liên tục khi giao tranh, khiến Aoi khó dồn sát thương kết liễu nhanh.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/aoi/",
@@ -68907,8 +68986,8 @@
       "published_at": "2027-01-01T21:44:39+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tận dụng sức mạnh đầu game để ép đường và cướp rừng địch. Giữa game, dùng Sa mạc thần thú chở đồng đội đi gank bất ngờ với tốc độ cực cao.",
-      "counter": "Chọn Bolt Baron để đối đầu vì sát thương phép từ nội tại Thiên lôi chưởng sẽ xuyên qua lớp giáp vật lý mà Sa mạc thần lực cung cấp cho Bijan.",
+      "idea": "Sử dụng Sa mạc thần thú chở chủ lực đi gank bất ngờ ở giữa trận, tận dụng sức mạnh áp đảo đầu game để ép đường.",
+      "counter": "Dùng Bolt Baron gây sát thương phép khiến lớp giáp cộng thêm từ nội tại của Bijan trở nên vô dụng.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/bijan/",
@@ -68921,34 +69000,14 @@
       ]
     },
     {
-      "hero_id": "amily",
-      "region": "VN",
-      "lane": "top",
-      "published_at": "2027-01-01T21:44:39+07:00",
-      "kind": "synthesized",
-      "provenance": "ai",
-      "idea": "Sử dụng Tàng đao kích để cấu rỉa và hồi phục trong giai đoạn đi đường. Tận dụng khả năng hồi máu của Liên hoàn cước khi rời giao tranh để duy trì sự hiện diện tại đường.",
-      "counter": "Sử dụng Florentino để khắc chế nhờ sát thương chuẩn và khả năng miễn nhiễm khống chế trong 5 giây của chiêu cuối, vô hiệu hóa cú đá hất văng của Amily.",
-      "citations": [
-        {
-          "source_url": "https://aov-builds.com/tuong/amily/",
-          "quote": "Amily là một tướng khá yếu trong giai đoạn đầu trận đấu vì vậy bạn nên tập trung farm lính và đừng đẩy quá cao tránh bị rừng team địch gank. Hãy khéo léo sử dụng chiêu 1 Tàng đao kích để cấu rỉa, khống chế địch và phục hồi máu cho Amily . Nếu bạn farm xong lính có thể chạy khỏi giao tranh để tận dụng khả năng hồi máu đến từ chiêu 2 Liên hoàn cước rồi quay lại farm tiếp. Cách chơi Amily đi top giai đoạn giữa game Khi trận đấu đã tiến tới"
-        },
-        {
-          "source_url": "https://aov-builds.com/khac-che/amily/",
-          "quote": "Florentino, Bolt Baron, Bijan ở đường Caesar, Fennik khi đi rừng, Aleister, Liliana ở đường giữa, Thane, Y’bneth, Baldum ở vị trí trợ thủ và Hayate, Slimz ở đường Rồng. Tướng Đấu Sĩ Đi Top Khắc Chế Amily Florentino Bolt Baron Bijan Florentino Florentino thắng Amily nhờ hai thứ: khống chế không giữ được hắn và sát thương chuẩn. Trong 5 giây Quyết đấu của Tài hoa , Florentino miễn nhiễm mọi khống chế, nên cú đá hất văng thứ hai của Liên h"
-        }
-      ]
-    },
-    {
       "hero_id": "billow",
       "region": "VN",
       "lane": "jungle",
       "published_at": "2027-01-01T21:43:30+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Khởi đầu vòng rừng tại bùa xanh, dùng chiêu 2 Cuồng bạo truy kích dọn đồng thời bùa và bọ cánh cứng để tối ưu tốc độ đạt cấp 4.",
-      "counter": "Sử dụng Triệu Vân với chiêu Long huyết để hóa giải đẩy lùi từ Nộ hải sa ngư và phản công bằng sát thương chuẩn.",
+      "idea": "Tận dụng khả năng dọn rừng nhanh bằng cách kéo quái lại gần để dùng chiêu 2 trúng nhiều mục tiêu và dùng chiêu 1 vượt địa hình.",
+      "counter": "Sử dụng Triệu Vân với chiêu Long huyết để giải hiệu ứng đẩy lùi từ chiêu cuối của Billow và phản công bằng sát thương chuẩn.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/billow/",
@@ -68961,42 +69020,42 @@
       ]
     },
     {
-      "hero_id": "butterfly",
+      "hero_id": "biron",
       "region": "VN",
-      "lane": "jungle",
-      "published_at": "2027-01-01T21:44:39+07:00",
+      "lane": "top",
+      "published_at": "2027-01-01T21:43:30+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Xác định đường có xạ thủ kém cơ động để kết thúc vòng rừng tại đó, đạt cấp 4 và gank sớm lấy lợi thế mục tiêu lớn.",
-      "counter": "Chọn Rourke hoặc Murad để đối đầu trực diện hoặc né tránh chuỗi combo sát thương phép từ chiêu 2 của Butterfly.",
+      "idea": "Phát huy lợi thế đấu sĩ mạnh đầu game để ép đường liên tục, tạo áp lực buộc đối phương phải rút lui hoặc gọi hỗ trợ.",
+      "counter": "Sử dụng Florentino để tận dụng khả năng miễn khống từ chiêu cuối, né tránh chuỗi khống chế hất tung và làm choáng của Biron.",
       "citations": [
         {
-          "source_url": "https://aov-builds.com/tuong/butterfly/",
-          "quote": "Bắt đầu vào trận đấu, hãy xem xét tướng địch phía nào dễ gank nhất để kết thúc vòng rừng tại hướng đó ví dụ bạn thấy xạ thủ team địch không có chiêu chạy trốn thì hãy bắt đầu vòng rừng ở đường Tà Thần Caesar và kết thúc ở đường Rồng, khi đó Butterfly đã đạt cấp độ 4 và bạn sẽ xuống gank xạ thủ team địch. Giai đoạn này Butterfly cũng đã có lượng dame khá ổn nên nếu có khoảng trống hãy ăn các mục tiêu lớn sớm để giành lợi thế. Cách chơi B"
+          "source_url": "https://aov-builds.com/tuong/biron/",
+          "quote": "Biron là một tướng đấu sĩ thiên về hướng tấn công với lượng sát thương lớn, hồi phục mạnh, và khả năng chống chịu cũng tương đối nên vị tướng này rất mạnh trong giai đoạn đầu và giữa game. Thường Biron sẽ là lợi thế trong khá nhiều trận đối đầu nên bạn hãy tận dụng điều đó bằng cách đi đường tà thần và đánh chủ động tạo sức ép liên tục lên đối phương nhằm hạ gục địch hoặc ít nhất là tạo khoảng trống để đảo đường đi hỗ trợ các lane khác."
         },
         {
-          "source_url": "https://aov-builds.com/khac-che/butterfly/",
-          "quote": "Triệu Vân, Rourke, Murad khi đi rừng, Florentino, Allain ở đường Caesar, Veera, Bonnie, Raz ở đường giữa, Gildur, Thane, Enzo ở vị trí trợ thủ và Stuart ở đường Rồng. Tướng Đấu Sĩ - Sát Thủ Đi Rừng Khắc Chế Butterfly Triệu Vân Rourke Murad Triệu Vân Butterfly chỉ có Quét Kiếm để xoá làm chậm, còn choáng hay hất văng thì cô không có cách nào gỡ. Long kích của Triệu Vân nhắm thẳng một mục tiêu, gây sát thương chuẩn kèm hất văng, rồi trong"
+          "source_url": "https://aov-builds.com/khac-che/biron/",
+          "quote": "Florentino, Allain, Ryoma ở đường Caesar, Triệu Vân, Volkath khi đi rừng, Aleister ở đường giữa, Baldum ở vị trí trợ thủ và Hayate ở đường Rồng. Tướng Đấu Sĩ Đi Top Khắc Chế Biron Florentino Allain Ryoma Florentino Bản cường hóa của Đột kích vũ bão là con bài tay đôi của Biron: hất tung, làm choáng rồi dồn đòn đánh thường. Florentino có hai lớp miễn khống chế để vô hiệu nó. Kiếm bộ trong nội tại Xuất chúng giúp Florentino lướt ngắn và m"
         }
       ]
     },
     {
-      "hero_id": "bright",
+      "hero_id": "bolt-baron",
       "region": "VN",
-      "lane": "jungle",
-      "published_at": "2027-01-01T21:43:30+07:00",
+      "lane": "top",
+      "published_at": "2027-01-01T13:08:35+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Lên Kiếm truy hồn sớm để lấy hiệu ứng cướp tốc chạy từ Trừng Trị. Tích nội tại 5 tầng bằng đánh xa trước khi áp sát dọn quái.",
-      "counter": "Sử dụng Florentino để tận dụng miễn khống từ chiêu cuối, vô hiệu hóa khả năng gây choáng của Tốc độ quang minh.",
+      "idea": "Chủ động farm hòa hoãn đầu trận, sử dụng kỹ năng chủ yếu để kích hoạt nội tại đánh thường cường hóa nhằm tối ưu tốc độ dọn lính.",
+      "counter": "Chọn Qi để khắc chế nhờ khả năng hất tung và đẩy lui liên tục, vượt qua khoảng thời gian miễn khống ngắn ngủi của Bolt Baron.",
       "citations": [
         {
-          "source_url": "https://aov-builds.com/tuong/bright/",
-          "quote": "Khi cầm Bright đi rừng, hãy lên Kiếm truy hồn đầu tiên. Có món đồ rừng này, Trừng Trị dùng được lên tướng địch và cướp 30% tốc chạy của mục tiêu trong 2 giây, rất cần cho một vị tướng chưa có nhiều sát thương ở những phút đầu như Bright. Để dọn quái nhanh, hãy đứng xa đánh thường cho nội tại Thần lực ánh sáng cộng dồn lên quái, tối đa 5 lần, đồng thời ném chiêu 1 Tốc độ quang minh để tích thêm tầng rồi mới áp sát đánh gần. Chiêu 2 Quang"
+          "source_url": "https://aov-builds.com/tuong/bolt-baron/",
+          "quote": "Đây là vị tướng mạnh về cuối game và cần ít nhất 3 đến 4 món đồ để thấy được sức mạnh của hắn nên giai đoạn đầu trận đấu bạn hãy hoàn toàn tập trung vào việc farm lính, quái và tránh giao tranh với địch quá nhiều. Trong giai đoạn early game thì bạn nên sử dụng tất cả các chiêu thức như là công cụ để kích hoạt đòn đánh thường cường hóa giúp tốc độ dọn lính nhanh hơn và một chút độ cơ động để lướt qua các bãi quái, sau đó là farm, farm và"
         },
         {
-          "source_url": "https://aov-builds.com/khac-che/bright/",
-          "quote": "Florentino, Omen, Allain ở đường Caesar, Murad khi đi rừng, Aleister, Lauriel ở đường giữa, Arum, Lumburr, Thane ở vị trí trợ thủ và Stuart ở đường Rồng. Tướng Đấu Sĩ Đi Top Khắc Chế Bright Florentino Omen Allain Florentino Cú choáng của Tốc độ quang minh chỉ xảy ra khi cả hai mũi giáo cùng trúng, nhưng khi Florentino dùng Tài hoa để Quyết đấu với Bright, Florentino miễn nhiễm mọi khống chế trong 5 giây, đồng thời giảm giáp và gây thêm "
+          "source_url": "https://aov-builds.com/khac-che/bolt-baron/",
+          "quote": "Qi, Florentino, Marja ở đường Caesar, Triệu Vân, Billow, Biron khi đi rừng, Aleister, Lauriel, Raz ở đường giữa và Gildur, Enzo ở vị trí trợ thủ. Tướng Đấu Sĩ Đi Top Khắc Chế Bolt Baron Qi Florentino Marja Qi Bolt Baron chỉ miễn khống trong 1.5 giây bay lên của Ngạo khung thiên ; ngoài khoảng đó, Qi có đủ công cụ để giữ chân hắn. Truy tinh chưởng vừa là cú lướt vừa hất tung kẻ địch trên đường, còn Hạo nhiên chưởng đánh lui hắn và nếu hắ"
         }
       ]
     },
@@ -69007,8 +69066,8 @@
       "published_at": "2027-01-01T21:43:30+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tập trung kiểm soát nhịp độ và tích lũy vàng thay vì giao tranh sớm; giữ vị trí an toàn sau lính để buff máu và bảo kê chủ lực.",
-      "counter": "Sử dụng các tướng có khả năng dồn sát thương nhanh hoặc khống chế cứng để bắt Dyadia trước khi cô kịp hồi phục cho đồng đội.",
+      "idea": "Tập trung bảo kê xạ thủ và tích lũy kinh tế thay vì giao tranh sớm; sử dụng chiêu 1 Trao Lương Duyên lên đồng đội để duy trì nhịp độ.",
+      "counter": "Áp sát và dồn sát thương nhanh khi Dyadia chưa kịp hồi các kỹ năng bảo hộ hoặc khi cô đứng quá cao so với lính.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/dyadia/",
@@ -69023,8 +69082,8 @@
       "published_at": "2027-01-01T21:36:39+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tận dụng trạng thái miễn khống khi gồng chiêu 1 để mở giao tranh, kết hợp chiêu 2 và đòn đánh nội tại xuyên thấu để cấu rỉa từ xa.",
-      "counter": "Sử dụng Marja để nối chiêu 2 vào Edras khi hắn đang ở dạng Quang minh nhằm đáp trả lượng sát thương vật lý tầm xa.",
+      "idea": "Sử dụng chiêu 1 Quang minh thần bộ để tiếp cận nhờ khả năng miễn khống khi gồng, sau đó dùng chiêu 2 và đánh thường cường hóa để cấu rỉa từ xa.",
+      "counter": "Sử dụng Marja với Xiềng xích hắc ám để nối vào Edras khi hắn đang ở dạng Quang minh, khắc chế các đòn cấu rỉa vật lý.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/edras/",
@@ -69043,8 +69102,8 @@
       "published_at": "2027-01-01T21:36:40+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Sử dụng Cung Bão Tố để cướp tốc chạy đối thủ, kết hợp chiêu 2 gây sát thương phép diện rộng để tối ưu tốc độ dọn quái rừng.",
-      "counter": "Chọn Ngộ Không để tận dụng khả năng tàng hình, dồn sát thương bất ngờ khiến Eland’orr không kịp dùng chiêu lướt để tẩu thoát.",
+      "idea": "Tối ưu tốc độ rừng bằng cách dùng chiêu 2 giữa bãi quái và tận dụng nội tại Tinh linh sau mỗi lần tung chiêu để dồn sát thương.",
+      "counter": "Sử dụng Ngộ Không tàng hình để áp sát bất ngờ, khiến Eland'orr không kịp phản ứng bằng các chiêu lướt hoặc quay về đèn.",
       "citations": [
         {
           "source_url": "https://aov-builds.com/tuong/elandorr/",
@@ -69057,26 +69116,26 @@
       ]
     },
     {
-      "hero_id": "ignis",
+      "hero_id": "heino",
       "region": "VN",
       "lane": "mid",
       "published_at": "2027-01-01T21:44:39+07:00",
       "kind": "synthesized",
       "provenance": "ai",
-      "idea": "Tập trung farm lính và kiểm soát đường để tổ chức ăn mục tiêu lớn sớm, tận dụng sức mạnh giao tranh tổng thay vì đi gank lẻ.",
-      "counter": "Sử dụng Liliana để né Hỏa Cầu bằng Biến ảnh hoán hình, đồng thời tận dụng trạng thái miễn khống khi hóa hồ ly để thoát choáng.",
+      "idea": "Tận dụng khả năng cấu rỉa mạnh đầu trận để đè đường và chiếm tầm nhìn hỗ trợ đồng đội.",
+      "counter": "Sử dụng Lauriel để trừng phạt Heino bằng sát thương phép vùng khi hắn đứng yên tung chiêu cuối.",
       "citations": [
         {
-          "source_url": "https://aov-builds.com/tuong/ignis/",
-          "quote": "Trong giai đoạn đầu game bạn hãy tập trung vào việc farm lính và đẩy đường vì bộ kỹ năng của Ignis không thực sự dành cho đi gank lẻ nhưng combat lại rất mạnh. Vì vậy hãy kiểm soát tốt đường của bạn và tạo khoảng trống để tổ chức ăn Rồng và Caesar sớm nhằm tạo lợi thế áp đảo team địch ngay từ đầu. Cách chơi Ignis giai đoạn giữa game Giai đoạn giữa game bạn hãy dọn lính thật nhanh rồi đảo đường liên tục để tham gia hoặc tự mình ping đồng"
+          "source_url": "https://aov-builds.com/tuong/heino/",
+          "quote": "Đầu trận đấu, bạn nên tập trung sử dụng chiêu 1 Ngân lam thánh giáo / Luân hồi trảm kích để liên tục cấu rỉa máu địch từ xa và kiểm soát đối thủ. Khéo léo xen kẽ kỹ năng và đòn đánh thường để tích “Dấu Ấn”, giúp gia tăng sát thương và nhận hồi máu cho bản thân. Ở giai đoạn này, khả năng cấu rỉa của Heino thực sự mạnh, do đó bạn cần tận dụng lợi thế này để đè đường, chiếm lấy tầm nhìn và di chuyển tới hỗ trợ đồng đội. Tuy nhiên, hãy nhớ "
         },
         {
-          "source_url": "https://aov-builds.com/khac-che/ignis/",
-          "quote": "Liliana, Lauriel ở đường giữa, Florentino ở đường Caesar, Ngộ Không khi đi rừng, Violet ở đường Rồng và Enzo ở vị trí trợ thủ. Tướng Pháp Sư Đi Mid Khắc Chế Ignis Liliana Lauriel Liliana Ignis phải ném trúng Hỏa Cầu mới gắn được Hỏa Hồn , còn Liliana có Biến ảnh hoán hình để lướt đi và đổi dạng, trong lúc lướt thành hồ ly được miễn khống và miễn thương 50%, nên cú choáng 0.75 giây của Hỏa Hoạn không giữ được cô, còn một phát Hỏa trận đú"
+          "source_url": "https://aov-builds.com/khac-che/heino/",
+          "quote": "Lauriel, Yue, Raz ở đường giữa, Nakroth, Murad khi đi rừng, Marja ở đường Caesar, Grakk ở vị trí trợ thủ và Violet ở đường Rồng. Tướng Pháp Sư Đi Mid Khắc Chế Heino Lauriel Yue Raz Lauriel Trong lúc tung Thiên mệnh thời không , Heino không thể di chuyển suốt 1.5 giây, và Con Đường Sám Hối của Lauriel trừng phạt đúng điều đó: con đường ánh sáng gây sát thương phép, rồi bùng nổ thêm một lần nữa lên những ai còn trong vùng hiệu lực. Heino "
         }
       ]
     }
   ],
   "esports_tournaments": [],
-  "updated_at": "2027-01-01T23:00:53+00:00"
+  "updated_at": "2027-01-02T04:05:16+00:00"
 }
